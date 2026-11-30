@@ -1,7 +1,175 @@
 {
  "v": 1,
- "generado": "2026-11-30T05:13:15.209Z",
+ "generado": "2026-11-30T05:45:27.289Z",
  "miembros": [
+  {
+   "pid": "1fjpb7z1rbgyq7",
+   "nombre": "Riky Tirado",
+   "rango": "RAW",
+   "estrellas": 0,
+   "record": {
+    "v": 0,
+    "e": 0,
+    "d": 0,
+    "total": 0,
+    "pct": 0
+   },
+   "racha": 0,
+   "mejorRacha": 0,
+   "puntosMerito": 0,
+   "ultimos": [],
+   "predator": false,
+   "tier": "oro",
+   "insignias": [],
+   "sparring": {
+    "v": 1,
+    "e": 0,
+    "d": 0,
+    "total": 1,
+    "pct": 100,
+    "puntos": 3
+   }
+  },
+  {
+   "pid": "0qk4eb312bw1tb",
+   "nombre": "Yair Carrera",
+   "rango": "RAW",
+   "estrellas": 0,
+   "record": {
+    "v": 0,
+    "e": 0,
+    "d": 0,
+    "total": 0,
+    "pct": 0
+   },
+   "racha": 0,
+   "mejorRacha": 0,
+   "puntosMerito": 0,
+   "ultimos": [],
+   "predator": false,
+   "tier": "oro",
+   "insignias": [],
+   "sparring": {
+    "v": 0,
+    "e": 0,
+    "d": 1,
+    "total": 1,
+    "pct": 0,
+    "puntos": 0
+   }
+  },
+  {
+   "pid": "1m8vshz1y0ng07",
+   "nombre": "Keyler Carrera",
+   "rango": "RAW",
+   "estrellas": 0,
+   "record": {
+    "v": 0,
+    "e": 0,
+    "d": 0,
+    "total": 0,
+    "pct": 0
+   },
+   "racha": 0,
+   "mejorRacha": 0,
+   "puntosMerito": 0,
+   "ultimos": [],
+   "predator": false,
+   "tier": "oro",
+   "insignias": [],
+   "sparring": {
+    "v": 0,
+    "e": 0,
+    "d": 1,
+    "total": 1,
+    "pct": 0,
+    "puntos": 0
+   }
+  },
+  {
+   "pid": "0d7zn7b0ozrapj",
+   "nombre": "Cleyder Rodriguez",
+   "rango": "RAW",
+   "estrellas": 0,
+   "record": {
+    "v": 0,
+    "e": 0,
+    "d": 0,
+    "total": 0,
+    "pct": 0
+   },
+   "racha": 0,
+   "mejorRacha": 0,
+   "puntosMerito": 0,
+   "ultimos": [],
+   "predator": false,
+   "tier": "oro",
+   "insignias": [],
+   "sparring": {
+    "v": 1,
+    "e": 0,
+    "d": 0,
+    "total": 1,
+    "pct": 100,
+    "puntos": 3
+   }
+  },
+  {
+   "pid": "1gu4i811slw5q9",
+   "nombre": "Jhon  Olano",
+   "rango": "RAW",
+   "estrellas": 0,
+   "record": {
+    "v": 0,
+    "e": 0,
+    "d": 0,
+    "total": 0,
+    "pct": 0
+   },
+   "racha": 0,
+   "mejorRacha": 0,
+   "puntosMerito": 0,
+   "ultimos": [],
+   "predator": false,
+   "tier": "oro",
+   "insignias": [],
+   "sparring": {
+    "v": 1,
+    "e": 0,
+    "d": 0,
+    "total": 1,
+    "pct": 100,
+    "puntos": 3
+   }
+  },
+  {
+   "pid": "1ul2zbk07bqkuo",
+   "nombre": "Nilson Sánchez",
+   "rango": "RAW",
+   "estrellas": 0,
+   "record": {
+    "v": 0,
+    "e": 0,
+    "d": 0,
+    "total": 0,
+    "pct": 0
+   },
+   "racha": 0,
+   "mejorRacha": 0,
+   "puntosMerito": 0,
+   "ultimos": [],
+   "predator": false,
+   "tier": "oro",
+   "insignias": [],
+   "sparring": {
+    "v": 0,
+    "e": 0,
+    "d": 0,
+    "total": 0,
+    "pct": 0,
+    "puntos": 0
+   }
+  },
   {
    "pid": "0zmyd6w1beq0p4",
    "nombre": "MAX CASTAÑEDA",
@@ -236,7 +404,7 @@
      "pid": "1rc6og7042u9zb",
      "nombre": "JULIO SMITH CHOLAN CARRERA",
      "rango": "RAW",
-     "valor": "4 asist.",
+     "valor": "5 asist.",
      "detalle": "últimos 30 días"
     },
     {
@@ -244,7 +412,7 @@
      "pid": "0lb6itl0x2y6bt",
      "nombre": "Jhan Carlos Cotrina Z",
      "rango": "RAW",
-     "valor": "3 asist.",
+     "valor": "4 asist.",
      "detalle": "últimos 30 días"
     },
     {
@@ -252,7 +420,7 @@
      "pid": "0zmyd6w1beq0p4",
      "nombre": "MAX CASTAÑEDA",
      "rango": "RAW",
-     "valor": "2 asist.",
+     "valor": "3 asist.",
      "detalle": "últimos 30 días"
     },
     {
@@ -265,17 +433,49 @@
     },
     {
      "pos": 5,
-     "pid": "0cp41nq0ogvp5y",
-     "nombre": "Alexander Velazquez",
-     "rango": "APEX",
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
      "valor": "1 asist.",
      "detalle": "últimos 30 días"
     },
     {
      "pos": 6,
-     "pid": "0tgzcah158qzsp",
-     "nombre": "HAROLD OSPINO",
-     "rango": "APEX",
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
+     "rango": "RAW",
+     "valor": "1 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 7,
+     "pid": "1m8vshz1y0ng07",
+     "nombre": "Keyler Carrera",
+     "rango": "RAW",
+     "valor": "1 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 8,
+     "pid": "0d7zn7b0ozrapj",
+     "nombre": "Cleyder Rodriguez",
+     "rango": "RAW",
+     "valor": "1 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 9,
+     "pid": "1gu4i811slw5q9",
+     "nombre": "Jhon  Olano",
+     "rango": "RAW",
+     "valor": "1 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 10,
+     "pid": "1ul2zbk07bqkuo",
+     "nombre": "Nilson Sánchez",
+     "rango": "RAW",
      "valor": "1 asist.",
      "detalle": "últimos 30 días"
     }
@@ -342,8 +542,16 @@
     "tipo": "invitado"
    },
    "azul": {
+    "pid": "1gu4i811slw5q9",
     "nombre": "Jhon  Olano",
-    "tipo": "invitado"
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
    },
    "resultado": "azul"
   },
@@ -353,12 +561,28 @@
    "tipo": "sparring",
    "puntua": false,
    "rojo": {
-    "nombre": "Yefferson Yair Carrera Cerdán",
-    "tipo": "invitado"
+    "pid": "0qk4eb312bw1tb",
+    "nombre": "Yair Carrera",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
    },
    "azul": {
+    "pid": "0d7zn7b0ozrapj",
     "nombre": "Cleyder Rodriguez",
-    "tipo": "invitado"
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
    },
    "resultado": "azul"
   },
@@ -414,12 +638,28 @@
    "tipo": "sparring",
    "puntua": false,
    "rojo": {
+    "pid": "1fjpb7z1rbgyq7",
     "nombre": "Riky Tirado",
-    "tipo": "invitado"
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
    },
    "azul": {
+    "pid": "1m8vshz1y0ng07",
     "nombre": "Keyler Carrera",
-    "tipo": "invitado"
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
    },
    "resultado": "rojo"
   },
@@ -457,89 +697,62 @@
  ],
  "pases": [
   {
-   "desde": 1796010039587,
-   "hasta": 1796614839587
-  },
-  {
-   "desde": 1796010028735,
-   "hasta": 1796614828735
-  },
-  {
-   "desde": 1796010021041,
-   "hasta": 1796614821041
-  },
-  {
-   "desde": 1796010016941,
-   "hasta": 1796614816941
-  },
-  {
    "desde": 1796010012261,
    "hasta": 1796614812261
   },
   {
-   "desde": 1796010000396,
-   "hasta": 1796614800396
-  },
-  {
-   "desde": 1796009993406,
-   "hasta": 1796614793406
-  },
-  {
-   "desde": 1796009986387,
-   "hasta": 1796614786387
-  },
-  {
-   "desde": 1795832514207,
-   "hasta": 1796437314207
-  },
-  {
-   "desde": 1795728730283,
-   "hasta": 1796333530283
-  },
-  {
-   "desde": 1795728723487,
-   "hasta": 1796333523487
-  },
-  {
    "desde": 1795728240812,
    "hasta": 1796333040812
-  },
-  {
-   "desde": 1795132395901,
-   "hasta": 1795737195901
-  },
-  {
-   "desde": 1795132155823,
-   "hasta": 1795736955823
-  },
-  {
-   "desde": 1794804505747,
-   "hasta": 1795409305747
-  },
-  {
-   "desde": 1794678700350,
-   "hasta": 1795283500350
-  },
-  {
-   "desde": 1794608639890,
-   "hasta": 1795213439890
-  },
-  {
-   "desde": 1794532468273,
-   "hasta": 1795137268273
-  },
-  {
-   "desde": 1794248104399,
-   "hasta": 1794852904399
-  },
-  {
-   "desde": 1794247827227,
-   "hasta": 1794852627227
   }
  ],
  "cupoPases": 10,
  "cambios": [],
  "novedades": [
+  {
+   "t": 1796017502482,
+   "tipo": "resultado",
+   "texto": "Sparring: Riky Tirado vs Keyler Carrera · ganó Riky Tirado"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "resultado",
+   "texto": "Sparring: Yair Carrera vs Cleyder Rodriguez · ganó Cleyder Rodriguez"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "resultado",
+   "texto": "Sparring: Jamer Nilson Sánchez vs Jhon  Olano · ganó Jhon  Olano"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Nilson Sánchez"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Jhon  Olano"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Cleyder Rodriguez"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Keyler Carrera"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Yair Carrera"
+  },
+  {
+   "t": 1796017502482,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Riky Tirado"
+  },
   {
    "t": 1796015589393,
    "tipo": "resultado",
