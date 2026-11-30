@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-11-30T05:46:33.020Z",
+ "generado": "2026-11-30T18:18:57.346Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -200,7 +200,7 @@
   },
   {
    "pid": "1rc6og7042u9zb",
-   "nombre": "JULIO SMITH CHOLAN CARRERA",
+   "nombre": "JULIO CHOLAN",
    "rango": "RAW",
    "estrellas": 1,
    "record": {
@@ -228,7 +228,7 @@
   },
   {
    "pid": "1l391j81wv0p1g",
-   "nombre": "Ever Jhanpol Carrera Portal",
+   "nombre": "Jhanpol Carrera",
    "rango": "RAW",
    "estrellas": 1,
    "record": {
@@ -256,7 +256,7 @@
   },
   {
    "pid": "0lb6itl0x2y6bt",
-   "nombre": "Jhan Carlos Cotrina Z",
+   "nombre": "Jhan Cotrina",
    "rango": "RAW",
    "estrellas": 2,
    "record": {
@@ -402,7 +402,7 @@
     {
      "pos": 1,
      "pid": "1rc6og7042u9zb",
-     "nombre": "JULIO SMITH CHOLAN CARRERA",
+     "nombre": "JULIO CHOLAN",
      "rango": "RAW",
      "valor": "5 asist.",
      "detalle": "últimos 30 días"
@@ -410,7 +410,7 @@
     {
      "pos": 2,
      "pid": "0lb6itl0x2y6bt",
-     "nombre": "Jhan Carlos Cotrina Z",
+     "nombre": "Jhan Cotrina",
      "rango": "RAW",
      "valor": "4 asist.",
      "detalle": "últimos 30 días"
@@ -426,7 +426,7 @@
     {
      "pos": 4,
      "pid": "1l391j81wv0p1g",
-     "nombre": "Ever Jhanpol Carrera Portal",
+     "nombre": "Jhanpol Carrera",
      "rango": "RAW",
      "valor": "2 asist.",
      "detalle": "últimos 30 días"
@@ -501,7 +501,7 @@
     {
      "pos": 2,
      "pid": "0lb6itl0x2y6bt",
-     "nombre": "Jhan Carlos Cotrina Z",
+     "nombre": "Jhan Cotrina",
      "rango": "RAW",
      "valor": "165 PM",
      "detalle": "★ 2 de 3"
@@ -509,7 +509,7 @@
     {
      "pos": 3,
      "pid": "1rc6og7042u9zb",
-     "nombre": "JULIO SMITH CHOLAN CARRERA",
+     "nombre": "JULIO CHOLAN",
      "rango": "RAW",
      "valor": "65 PM",
      "detalle": "★ 1 de 3"
@@ -517,7 +517,7 @@
     {
      "pos": 4,
      "pid": "1l391j81wv0p1g",
-     "nombre": "Ever Jhanpol Carrera Portal",
+     "nombre": "Jhanpol Carrera",
      "rango": "RAW",
      "valor": "5 PM",
      "detalle": "★ 1 de 3"
@@ -593,7 +593,7 @@
    "puntua": false,
    "rojo": {
     "pid": "0lb6itl0x2y6bt",
-    "nombre": "Jhan Carlos Cotrina Z",
+    "nombre": "Jhan Cotrina",
     "rango": "RAW",
     "record": {
      "v": 0,
@@ -670,7 +670,7 @@
    "puntua": false,
    "rojo": {
     "pid": "1l391j81wv0p1g",
-    "nombre": "Ever Jhanpol Carrera Portal",
+    "nombre": "Jhanpol Carrera",
     "rango": "RAW",
     "record": {
      "v": 0,
@@ -682,7 +682,7 @@
    },
    "azul": {
     "pid": "1rc6og7042u9zb",
-    "nombre": "JULIO SMITH CHOLAN CARRERA",
+    "nombre": "JULIO CHOLAN",
     "rango": "RAW",
     "record": {
      "v": 0,
