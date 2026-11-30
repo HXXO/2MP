@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-11-30T21:20:14.520Z",
+ "generado": "2026-11-30T21:48:50.364Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -854,7 +854,7 @@
   {
    "k": "mx3o7it6f9q9",
    "titulo": "Guerra de 10 asaltos",
-   "desc": "10 asaltos de sparring duro en una sola sesión. Mantener el ritmo y lucides hasta el final.",
+   "desc": "10 asaltos de sparring duro en una sola sesión. Mantener el ritmo y lucidez hasta el final.",
    "pts": 65,
    "due": "",
    "cumplidos": 0,
@@ -863,7 +863,7 @@
   {
    "k": "mx3oa23ewz4n",
    "titulo": "FANTASMA",
-   "desc": "Un salto completo sin devolver un solo golpe, solo defensa, quite y movimiento. Un golpe limpio anula la misión.",
+   "desc": "Un sparring completo sin devolver un solo golpe, solo defensa, quite y movimiento. Un golpe limpio anula la misión.",
    "pts": 60,
    "due": "",
    "cumplidos": 0,
