@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-11-30T18:18:57.346Z",
+ "generado": "2026-11-30T20:49:19.071Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -706,6 +706,184 @@
   }
  ],
  "cupoPases": 10,
+ "misiones": [
+  {
+   "k": "mx3lfckanexo",
+   "titulo": "Referido",
+   "desc": "Invita a un amigo a unirse al club",
+   "pts": 50,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3lgwssmp43",
+   "titulo": "Ganar 2 sparrings seguidos",
+   "desc": "Sparrings evaluados por el entrenador, sin derrota ni empate entre ellos.",
+   "pts": 20,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3lhi0ktopz",
+   "titulo": "50 flexiones en menos de 2 minutos",
+   "desc": "Se comprueba en la arena, delante del entrenador.",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3lk0tg6375",
+   "titulo": "Llegar 10 - 5 minutos antes a los entrenamientos",
+   "desc": "A todos los entrenamientos presentarte 10 - 5 minutos antes de la hora.",
+   "pts": 10,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3lnme57q6t",
+   "titulo": "Cumplir con entrenamientos en casa",
+   "desc": "Envía las pruebas que comprueben  tu entrenamiento en casa",
+   "pts": 10,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3lxjcn7tuy",
+   "titulo": "SUPER CORE",
+   "desc": "Mantener plancha abdominal por 4 minutos",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3m088pwtsd",
+   "titulo": "Resistencia",
+   "desc": "Corre y completa 3 kilómetros, valido 1 vez por semana (velocidad constante y sin descanso)",
+   "pts": 20,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3m1azxo6jw",
+   "titulo": "Reclutamiento exitoso",
+   "desc": "Tu candidato referido gana su combate de selección",
+   "pts": 25,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3m4yn8msdd",
+   "titulo": "Inteligencia tactica",
+   "desc": "Redacta un informe escrito por ti de un combate profesional, donde analices a detalle esa pelea. (Golpe, esquivos, movimiento de pies, tácticas  y etc)\nY envíalo al grupo de miembros",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3nc78dmuws",
+   "titulo": "Sobrecarga",
+   "desc": "300 Flexiones completas acumuladas en un día ( puede ser en distintas horas pero debe existir evidencia para que sea valido)",
+   "pts": 25,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3nfmdlbf7z",
+   "titulo": "SUPER CORE PARTE 2",
+   "desc": "Recibir 20 golpes secos al abdomen sin bajar guardia ni retroceder ni un solo paso",
+   "pts": 25,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3nhizstltp",
+   "titulo": "Instinto asesino",
+   "desc": "Asalto de dos minutos enfocado solo a golpes al cuerpo",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3njwiqeija",
+   "titulo": "El verdugo",
+   "desc": "Participa en un sparring de un miembro de más alto rango, estatura, peso o experiencia y sobrevive sin quejarte o parar el sparring.",
+   "pts": 30,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3nlci4iqgd",
+   "titulo": "Mente fria",
+   "desc": "10 minutos de meditación en completo silencio, y la mente en blanco",
+   "pts": 10,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3non0ykdt4",
+   "titulo": "Inteligencia táctica V2",
+   "desc": "Entrega un resumen técnico y táctico de un combate de un compañero, mientras más completo más puntos.",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3o533jii7e",
+   "titulo": "THE VOID",
+   "desc": "15 minutos de inmovilidad absoluta, bajo castigo físico y presión psicológica, con cero reacciones y sin  pausas o cancelar.\n\n(La prueba del prisionero - solo dado por HAXOP)",
+   "pts": 60,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3o7it6f9q9",
+   "titulo": "Guerra de 10 asaltos",
+   "desc": "10 asaltos de sparring duro en una sola sesión. Mantener el ritmo y lucides hasta el final.",
+   "pts": 70,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3oa23ewz4n",
+   "titulo": "FANTASMA",
+   "desc": "Un salto completo sin devolver un solo golpe, solo defensa, quite y movimiento. Un golpe limpio anula la misión.",
+   "pts": 60,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3obnosgsdj",
+   "titulo": "Mano derecha",
+   "desc": "Actuar como esquina de un peleador durante su prueba de combate y  asegurar la victoria.",
+   "pts": 60,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3oe773gwuu",
+   "titulo": "CRISOL",
+   "desc": "40 minutos de golpes al saco sin descansos, la técnica no debe decaer en ningún golpe. Descanso o mala técnica anula la misión.",
+   "pts": 60,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3og4xirov4",
+   "titulo": "Prueba de voluntad",
+   "desc": "100 burpees en menos de 8 minutos, sin pausas",
+   "pts": 50,
+   "due": "",
+   "cumplidos": 0
+  },
+  {
+   "k": "mx3oj6w55uhi",
+   "titulo": "El silencio de los corderos",
+   "desc": "Sesión de sparring duro sin emitir ningún quejido, jadeo, o palabra. Solo respiración controlada",
+   "pts": 40,
+   "due": "",
+   "cumplidos": 0
+  }
+ ],
  "cambios": [],
  "novedades": [
   {
