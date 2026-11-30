@@ -1084,13 +1084,13 @@ html.modal-open :is(header.hero,section,footer,.cta-section,.quote-section) *,ht
 .ms-pin-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:240px}
 
 /* Pantalla */
-.modal.ms-modal{padding:0;background:rgba(5,5,7,.92);overflow:hidden}
-.modal.ms-modal.show{display:block}
+.modal.ms-modal{padding:0;background:rgba(5,5,7,.92)}
+.modal.ms-modal.show{display:block;overflow-x:hidden;overflow-y:scroll;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y}
 html.ms-lock{overflow:hidden}
-.ms-box{position:relative;display:flex;flex-direction:column;width:min(1120px,100%);height:100vh;height:100dvh;max-height:100%;margin:0 auto;background:radial-gradient(90% 50% at 85% 0%,oklch(.62 .23 27 / .14),transparent 70%),radial-gradient(70% 45% at 10% 0%,oklch(.87 .17 92 / .1),transparent 70%),var(--void);border-inline:1px solid rgba(242,237,226,.07);animation:msIn .55s var(--ms-ease) both;outline:none}
-@media(min-width:900px){.ms-box{height:94vh;height:94dvh;margin:3vh auto;border:1px solid rgba(242,237,226,.09);border-radius:var(--r-lg);box-shadow:0 40px 90px -30px #000;overflow:hidden}}
+.ms-box{position:relative;display:block;width:min(1120px,100%);min-height:100%;margin:0 auto;background:radial-gradient(90% 50% at 85% 0%,oklch(.62 .23 27 / .14),transparent 70%),radial-gradient(70% 45% at 10% 0%,oklch(.87 .17 92 / .1),transparent 70%),var(--void);border-inline:1px solid rgba(242,237,226,.07);animation:msIn .55s var(--ms-ease) backwards;outline:none}
+@media(min-width:900px){.ms-box{min-height:calc(100% - 6vh);margin:3vh auto;border:1px solid rgba(242,237,226,.09);border-radius:var(--r-lg);box-shadow:0 40px 90px -30px #000}.ms-head{border-radius:var(--r-lg) var(--r-lg) 0 0}}
 @keyframes msIn{from{opacity:0;transform:translateY(28px) scale(.985)}}
-.ms-head{flex:none;position:relative;z-index:2;padding:max(18px,env(safe-area-inset-top)) clamp(16px,4vw,40px) 16px;background:linear-gradient(var(--void) 70%,transparent);border-bottom:1px solid rgba(242,237,226,.06)}
+.ms-head{position:-webkit-sticky;position:sticky;top:0;z-index:2;padding:max(18px,env(safe-area-inset-top)) clamp(16px,4vw,40px) 16px;background:var(--void);border-bottom:1px solid rgba(242,237,226,.08);box-shadow:0 12px 24px -16px #000}
 .ms-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
 .ms-kicker{font:700 11px/1 var(--f-mono);letter-spacing:.28em;color:var(--muted);margin:0 0 8px}
 .ms-h{margin:0;font-family:var(--f-display);font-weight:400;font-size:clamp(40px,7vw,68px);line-height:.9;letter-spacing:.04em;background:linear-gradient(95deg,var(--ms-y),oklch(.75 .2 55),var(--ms-r));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1109,7 +1109,7 @@ html.ms-lock{overflow:hidden}
 .ms-sort{min-height:44px;padding:0 14px;border-radius:999px;background:var(--void-2);color:var(--ink);border:1px solid rgba(242,237,226,.12);font:600 13px var(--f-ui)}
 .ms-legend{display:flex;align-items:center;gap:10px;font:700 10px/1 var(--f-mono);letter-spacing:.16em;color:var(--muted)}
 .ms-legend i{display:block;width:110px;height:6px;border-radius:9px;background:linear-gradient(90deg,var(--ms-y),oklch(.75 .2 55),var(--ms-r))}
-.ms-body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:22px clamp(16px,4vw,40px) max(40px,env(safe-area-inset-bottom));scrollbar-width:thin}
+.ms-body{padding:22px clamp(16px,4vw,40px) max(40px,env(safe-area-inset-bottom));scrollbar-width:thin}
 .ms-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;margin:0;padding:0;list-style:none}
 .ms-card{--heat:var(--ms-y);position:relative;display:flex;flex-direction:column;gap:12px;min-height:190px;padding:20px 20px 18px;border-radius:var(--r-md);background:linear-gradient(165deg,color-mix(in oklch,var(--heat) 13%,var(--void-2)),var(--void-2) 60%);border:1px solid color-mix(in oklch,var(--heat) 30%,transparent);overflow:hidden;animation:msCard .5s var(--ms-ease) both;animation-delay:calc(var(--i,0) * 40ms);transition:transform .35s var(--ms-ease),border-color .3s,box-shadow .35s}
 .ms-card::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--heat);box-shadow:0 0 18px var(--heat)}
@@ -1142,7 +1142,7 @@ html.ms-lock{overflow:hidden}
 .ms-empty b{font-family:var(--f-display);font-weight:400;font-size:30px;letter-spacing:.08em;color:var(--ink)}
 .ms-empty svg{width:64px;height:64px;opacity:.6}
 .ms-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media(max-width:560px){.ms-head{padding-bottom:12px}.ms-stats{margin-top:10px}.ms-stats dd{font-size:24px}.ms-bar{margin-top:10px}.ms-trigger{font-size:15px;letter-spacing:.16em}.ms-legend{display:none}.ms-pts b{font-size:40px}.ms-card{min-height:0}}
+@media(max-width:560px){.ms-head{padding-top:max(14px,env(safe-area-inset-top));padding-bottom:12px}.ms-kicker{margin-bottom:4px;font-size:10px}.ms-h{font-size:38px}.ms-x{width:44px;height:44px}.ms-stats{gap:6px 16px;margin-top:8px}.ms-stats dd{font-size:21px}.ms-stats dt{font-size:9.5px;letter-spacing:.12em}.ms-bar{flex-wrap:nowrap;gap:8px;margin-top:10px}.ms-tab{padding:0 12px;font-size:10.5px}.ms-sort{min-width:0;flex:1;padding:0 10px;font-size:12.5px}.ms-trigger{font-size:15px;letter-spacing:.16em}.ms-legend{display:none}.ms-pts b{font-size:40px}.ms-card{min-height:0}}
 @media(prefers-reduced-motion:reduce){.ms-box,.ms-card{animation:none}.ms-trigger,.ms-card,.ms-x,.ms-pinbtn svg{transition:none}}
 @media(forced-colors:active){.ms-card::before{background:CanvasText}.ms-h{color:CanvasText;background:none}}
 </style>
@@ -1629,8 +1629,8 @@ html.ms-lock{overflow:hidden}
         <div class="ms-legend" aria-hidden="true">MENOS PM<i></i>MÁS PM</div>
         <label class="ms-live" for="msSort">Ordenar misiones</label>
         <select class="ms-sort" id="msSort">
-          <option value="pts-desc">Más puntos primero</option>
-          <option value="pts-asc">Menos puntos primero</option>
+          <option value="pts-desc">Más puntos</option>
+          <option value="pts-asc">Menos puntos</option>
           <option value="due">Vencen antes</option>
         </select>
       </div>
@@ -2870,8 +2870,8 @@ const Misiones = (() => {
   const render = () => { renderDock(); if (modal.classList.contains("show")) renderBody(); };
   function open() {
     lastFocus = document.activeElement;
-    renderBody(); body.scrollTop = 0;
-    modal.classList.add("show"); document.documentElement.classList.add("ms-lock");
+    renderBody();
+    modal.classList.add("show"); modal.scrollTop = 0; document.documentElement.classList.add("ms-lock");
     requestAnimationFrame(() => { const x = $("#msClose"); if (x) x.focus(); });
   }
   /* Restaura foco y scroll al cerrar por cualquier vía (✕, fondo, Escape) */
@@ -2892,7 +2892,7 @@ const Misiones = (() => {
   });
   modal.addEventListener("click", e => {
     const tab = e.target.closest("[data-msf]");
-    if (tab) { filter = tab.dataset.msf === "pin" ? "pin" : "all"; renderBody(); tab.focus(); live.textContent = filter === "pin" ? "Mostrando misiones fijadas" : "Mostrando todas las misiones"; }
+    if (tab) { filter = tab.dataset.msf === "pin" ? "pin" : "all"; renderBody(); modal.scrollTop = 0; tab.focus({preventScroll: true}); live.textContent = filter === "pin" ? "Mostrando misiones fijadas" : "Mostrando todas las misiones"; }
   });
   $$(".ms-tab", modal).forEach(t => t.addEventListener("keydown", e => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
