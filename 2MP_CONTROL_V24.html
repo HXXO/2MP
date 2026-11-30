@@ -1985,7 +1985,7 @@ async function openShare(title,subtitle,bodyHTML,filename,H){ H=H||1080;
   catch(err){ console.error(err); prev.innerHTML='<div style="color:#e4574f;font-weight:700;padding:20px;text-align:center">No se pudo generar la imagen.<br>Intenta en Chrome o Edge.</div>'; return; }
   const url=URL.createObjectURL(blob);
   prev.innerHTML='<img src="'+url+'" alt="Previsualización">';
-  $('#shareDownload').onclick=()=>{ const a=document.createElement('a'); a.href=url; a.download=filename; document.body.appendChild(a); a.click(); a.remove(); toast('PNG descargado','ok'); };
+  $('#shareDownload').onclick=()=>{ saveFile(filename,blob,'image/png'); };
   $('#shareNative').onclick=async()=>{ try{
     const file=new File([blob],filename,{type:'image/png'});
     if(navigator.canShare&&navigator.canShare({files:[file]})){ await navigator.share({files:[file],title}); toast('Compartido','ok'); }
@@ -2485,24 +2485,43 @@ async function addResult(id,k){ if(gated()){ openGate(); return; }
 /* Entrega de archivos: intenta la descarga automática y SIEMPRE muestra un panel con botón propio
    (un toque real del usuario, que ningún navegador bloquea) + compartir + abrir. */
 let _dlUrl='';
-function deliverFile(name,data,type){ type=type||'text/html';
+const IS_MOBILE=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints||0)>1;
+const IS_FRAMED=(()=>{ try{ return window.self!==window.top; }catch(e){ return true; } })();
+const IS_WV=/; wv\)|WebView|FBAN|FBAV|Instagram|Line\//i.test(navigator.userAgent);
+function clickDl(url,name){ try{ const a=document.createElement('a'); a.href=url; a.download=name; a.rel='noopener'; a.style.display='none'; document.body.appendChild(a); a.click(); a.remove(); }catch(e){ console.error(e); } }
+/* UNA sola puerta para guardar cualquier archivo (tarjetas, PNG, CSV, backups, datos del sitio).
+   En PC descarga directo. En celular o dentro de otra app/visor muestra un panel con botones propios:
+   DESCARGAR, COMPARTIR (guardar en archivos), ABRIR y COPIAR. Los visores que bloquean descargas dejan COMPARTIR como opción principal. */
+function saveFile(name,data,type){ type=type||'application/octet-stream';
   const blob=data instanceof Blob?data:new Blob([data],{type}); if(_dlUrl){ try{ URL.revokeObjectURL(_dlUrl); }catch(e){} }
-  const url=_dlUrl=URL.createObjectURL(blob);
-  try{ const a=document.createElement('a'); a.href=url; a.download=name; a.rel='noopener'; a.style.display='none'; document.body.appendChild(a); a.click(); a.remove(); }catch(e){ console.error(e); }
+  const url=_dlUrl=URL.createObjectURL(blob), limited=IS_FRAMED||IS_WV, isText=/^text\/|json/.test(type);
+  if(!IS_MOBILE&&!limited){ clickDl(url,name); toast('Descargado: '+name,'ok'); return; }
+  if(!limited) clickDl(url,name);
   let dlg=document.getElementById('dlReady');
   if(!dlg){ dlg=document.createElement('div'); dlg.className='modal'; dlg.id='dlReady';
-    dlg.innerHTML='<div class="box" style="width:min(460px,100%)"><h3>TARJETA LISTA</h3><p class="hint" id="dlName" style="word-break:break-all"></p>'+
-      '<p class="hint">Si la descarga automática no se guardó, toca el botón de abajo.</p>'+
-      '<div class="row" style="flex-direction:column;gap:10px"><a class="btn primary" id="dlGo" style="display:block;text-align:center;text-decoration:none">⬇ DESCARGAR TARJETA</a>'+
-      '<button class="btn ghost" id="dlShare" type="button">📤 COMPARTIR / GUARDAR EN…</button>'+
-      '<a class="btn ghost" id="dlOpen" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">↗ ABRIR EN OTRA PESTAÑA</a>'+
+    dlg.innerHTML='<div class="box" style="width:min(460px,100%)"><h3>ARCHIVO LISTO</h3><p class="hint" id="dlName" style="word-break:break-all"></p><p class="hint" id="dlNote"></p>'+
+      '<div class="row" style="flex-direction:column;gap:10px"><a id="dlGo" style="display:block;text-align:center;text-decoration:none">⬇ DESCARGAR</a>'+
+      '<button id="dlShare" type="button">📤 COMPARTIR / GUARDAR EN ARCHIVOS</button>'+
+      '<a id="dlOpen" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">↗ ABRIR EN OTRA PESTAÑA</a>'+
+      '<button id="dlCopy" type="button">⧉ COPIAR CONTENIDO</button>'+
       '<button class="btn ghost" id="dlClose" type="button">CERRAR</button></div></div>';
     document.body.appendChild(dlg); dlg.addEventListener('click',e=>{ if(e.target===dlg||e.target.id==='dlClose')dlg.classList.remove('show'); }); }
-  $('#dlName').textContent=name; const go=$('#dlGo'); go.href=url; go.setAttribute('download',name); $('#dlOpen').href=url;
-  $('#dlShare').onclick=async()=>{ try{ const f=new File([blob],name,{type:blob.type||type}); if(navigator.canShare&&navigator.canShare({files:[f]})){ await navigator.share({files:[f],title:name}); } else { go.click(); } }catch(e){ if(e&&e.name!=='AbortError')go.click(); } };
+  $('#dlName').textContent=name;
+  $('#dlNote').textContent=limited?'Esta vista bloquea las descargas directas. Toca COMPARTIR y elige «Guardar en archivos» (o abre este archivo en Chrome para descargar directo).':'Si la descarga no se guardó, toca DESCARGAR o usa COMPARTIR.';
+  const go=$('#dlGo'), sh=$('#dlShare'), op=$('#dlOpen'), cp=$('#dlCopy');
+  go.href=url; go.setAttribute('download',name); op.href=url;
+  go.className='btn '+(limited?'ghost':'primary'); sh.className='btn '+(limited?'primary':'ghost'); op.className='btn ghost'; cp.className='btn ghost';
+  const row=go.parentNode; if(limited)row.insertBefore(sh,go); else row.insertBefore(go,sh);
+  op.style.display=IS_FRAMED?'none':'block'; cp.style.display=isText?'block':'none';
+  sh.onclick=async()=>{ try{ const f=new File([blob],name,{type:blob.type||type});
+      if(navigator.canShare&&navigator.canShare({files:[f]})){ await navigator.share({files:[f],title:name}); }
+      else if(navigator.share&&isText){ await navigator.share({title:name,text:await blob.text()}); }
+      else { go.click(); toast('Este navegador no permite compartir archivos','warn'); } }
+    catch(e){ if(e&&e.name!=='AbortError')toast('No se pudo compartir: '+(e.message||e),'bad'); } };
+  cp.onclick=async()=>{ try{ await navigator.clipboard.writeText(await blob.text()); toast('Contenido copiado','ok'); }catch(e){ toast('No se pudo copiar','bad'); } };
   dlg.classList.add('show'); }
-function dl(name,data,type){ if(type==='text/html'){ deliverFile(name,data,type); return; }
-  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([data],{type})); a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),60000); }
+function deliverFile(name,data,type){ saveFile(name,data,type||'text/html'); }
+function dl(name,data,type){ saveFile(name,data,type); }
 function cardFromEntry(e){ return {v:e.v||10,id:e.id,type:e.type,name:e.name,rank:e.type==='miembro'?e.rank:null,tier:e.type==='miembro'?e.tier:null,stars:e.type==='miembro'?e.stars:null,medals:e.type==='miembro'?e.medals:null,record:e.type==='miembro'?e.record:null,emitida:e.emitida,expira:e.expira||null,kid:e.kid,ts:typeof e.ts==='number'?e.ts:null,firma:e.firma}; }
 function downloadFromLedger(id){ const e=ledGet().find(x=>x.id===id); if(!e)return;
   try{ audit('export','TARJETA '+id); deliverFile('credencial-'+id+'.html',cardFileHTML(cardFromEntry(e)),'text/html'); }catch(err){ console.error(err); toast('No se pudo generar la tarjeta: '+(err&&err.message||err),'bad'); } }
@@ -3175,15 +3194,11 @@ async function decJSON(str,pass){ const o=JSON.parse(str);
   return JSON.parse(new TextDecoder().decode(pt)); }
 $('#btnBackup').addEventListener('click',async()=>{ const pass=await passDlg('CIFRAR BACKUP','Con esta frase se cifra todo: ledger, clave, anulaciones y auditoría.');
   if(!pass)return; const blob=await encJSON({ledger:ledGet(),rev:revGet(),keyring:KEYRING,key:KEYHEX,audit:audGet(),missions:misGet(),pin:LS.get('2mp_pin',null)},pass);
-  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([blob],{type:'application/json'}));
-  a.download='2mp-backup-'+fmt(new Date()).replace(/\//g,'')+'.json'; document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href),10000);
-  LS.set('2mp_lastbackup',Date.now()); audit('backup','export cifrado'); bkStat(); toast('Backup cifrado descargado','ok'); });
+  saveFile('2mp-backup-'+fmt(new Date()).replace(/\//g,'')+'.json',blob,'application/json');
+  LS.set('2mp_lastbackup',Date.now()); audit('backup','export cifrado'); bkStat(); toast('Backup cifrado listo','ok'); });
 $('#btnKeyDl').addEventListener('click',async()=>{ const pass=await passDlg('CIFRAR COPIA DE CLAVE','Frase para cifrar solo la clave de firma.');
   if(!pass)return; const blob=await encJSON({key:KEYHEX,kid:KID},pass);
-  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([blob],{type:'application/json'}));
-  a.download='2mp-clave-cifrada.json'; document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href),10000); audit('keyexport','copia cifrada'); toast('Copia cifrada lista','ok'); });
+  saveFile('2mp-clave-cifrada.json',blob,'application/json'); audit('keyexport','copia cifrada'); toast('Copia cifrada lista','ok'); });
 $('#fileKey').addEventListener('change',e=>{ const f=e.target.files[0]; if(!f)return; e.target.value='';
   f.text().then(async t=>{ const pass=await passDlg('DESCIFRAR','Frase con la que se cifró esta copia.'); if(!pass)return;
     try{ const o=await decJSON(t,pass);
@@ -3405,7 +3420,7 @@ $('#cbDecide').addEventListener('click',async e=>{ const b=e.target.closest('[da
   else toast(tr?'Entrenamiento registrado: no puntúa en el récord oficial':'Combate registrado y tarjetas actualizadas','ok'); });
 function cbDownload(){ const m=[cbEnt(B.a),cbEnt(B.b)].filter(e=>e&&e.type==='miembro'&&(!B.tr||(B.conv||[]).includes(e.id))); if(!m.length)return;
   const cards=m.map(e=>({v:10,id:e.id,type:e.type,name:e.name,rank:e.rank,tier:e.tier,stars:e.stars,medals:e.medals,record:e.record,emitida:e.emitida,expira:e.expira,kid:e.kid,ts:e.ts,firma:e.firma}));
-  dl('combate-'+cards.map(c=>c.id).join('_')+'.html',cardFileHTML(cards[0],cards.slice(1)),'text/html'); toast('Tarjetas actualizadas descargadas','ok'); }
+  dl('combate-'+cards.map(c=>c.id).join('_')+'.html',cardFileHTML(cards[0],cards.slice(1)),'text/html'); toast('Tarjetas actualizadas listas','ok'); }
 function cbLog(){ const L=LS.get('2mp_bouts',[]).slice(0,10); const box=$('#cbLog'); if(!box)return;
   box.innerHTML=L.length?L.map(x=>{ const w=x.r==='E'?null:(x.r==='A'?x.a:x.b); let c=w?'87,199,133':'159,180,199';
     if(x.tr)c='120,170,230'; return '<div class="arow hb" style="--c:'+c+'"><span class="atag">'+(x.tr?'ENTRENO':w?'VICTORIA':'EMPATE')+'</span><span class="adet"><b>'+esc(x.a.name)+'</b> vs <b>'+esc(x.b.name)+'</b>'+(w?' · gana '+esc(w.name):'')+'</span><time>'+esc(cbDMY(x.date))+'</time><button type="button" class="mini-btn rv" data-bd="'+x.t+'|'+esc(x.a.id)+'|'+esc(x.b.id)+'" aria-label="Eliminar este combate">ELIMINAR</button></div>'; }).join(''):'<span class="empty">AÚN NO HAY COMBATES.</span>'; }
