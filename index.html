@@ -1084,12 +1084,13 @@ html.modal-open :is(header.hero,section,footer,.cta-section,.quote-section) *,ht
 .ms-pin-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:240px}
 
 /* Pantalla */
-.modal.ms-modal{padding:0;place-items:stretch;background:rgba(5,5,7,.92)}
+.modal.ms-modal{padding:0;background:rgba(5,5,7,.92);overflow:hidden}
+.modal.ms-modal.show{display:block}
 html.ms-lock{overflow:hidden}
-.ms-box{position:relative;display:flex;flex-direction:column;width:min(1120px,100%);height:100%;margin:0 auto;background:radial-gradient(90% 50% at 85% 0%,oklch(.62 .23 27 / .14),transparent 70%),radial-gradient(70% 45% at 10% 0%,oklch(.87 .17 92 / .1),transparent 70%),var(--void);border-inline:1px solid rgba(242,237,226,.07);animation:msIn .55s var(--ms-ease) both;outline:none}
-@media(min-width:900px){.ms-box{height:calc(100% - 6vh);margin:3vh auto;border:1px solid rgba(242,237,226,.09);border-radius:var(--r-lg);box-shadow:0 40px 90px -30px #000;overflow:hidden}}
+.ms-box{position:relative;display:flex;flex-direction:column;width:min(1120px,100%);height:100vh;height:100dvh;max-height:100%;margin:0 auto;background:radial-gradient(90% 50% at 85% 0%,oklch(.62 .23 27 / .14),transparent 70%),radial-gradient(70% 45% at 10% 0%,oklch(.87 .17 92 / .1),transparent 70%),var(--void);border-inline:1px solid rgba(242,237,226,.07);animation:msIn .55s var(--ms-ease) both;outline:none}
+@media(min-width:900px){.ms-box{height:94vh;height:94dvh;margin:3vh auto;border:1px solid rgba(242,237,226,.09);border-radius:var(--r-lg);box-shadow:0 40px 90px -30px #000;overflow:hidden}}
 @keyframes msIn{from{opacity:0;transform:translateY(28px) scale(.985)}}
-.ms-head{position:sticky;top:0;z-index:2;padding:max(18px,env(safe-area-inset-top)) clamp(16px,4vw,40px) 16px;background:linear-gradient(var(--void) 70%,transparent);border-bottom:1px solid rgba(242,237,226,.06)}
+.ms-head{flex:none;position:relative;z-index:2;padding:max(18px,env(safe-area-inset-top)) clamp(16px,4vw,40px) 16px;background:linear-gradient(var(--void) 70%,transparent);border-bottom:1px solid rgba(242,237,226,.06)}
 .ms-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
 .ms-kicker{font:700 11px/1 var(--f-mono);letter-spacing:.28em;color:var(--muted);margin:0 0 8px}
 .ms-h{margin:0;font-family:var(--f-display);font-weight:400;font-size:clamp(40px,7vw,68px);line-height:.9;letter-spacing:.04em;background:linear-gradient(95deg,var(--ms-y),oklch(.75 .2 55),var(--ms-r));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1108,7 +1109,7 @@ html.ms-lock{overflow:hidden}
 .ms-sort{min-height:44px;padding:0 14px;border-radius:999px;background:var(--void-2);color:var(--ink);border:1px solid rgba(242,237,226,.12);font:600 13px var(--f-ui)}
 .ms-legend{display:flex;align-items:center;gap:10px;font:700 10px/1 var(--f-mono);letter-spacing:.16em;color:var(--muted)}
 .ms-legend i{display:block;width:110px;height:6px;border-radius:9px;background:linear-gradient(90deg,var(--ms-y),oklch(.75 .2 55),var(--ms-r))}
-.ms-body{flex:1;overflow:auto;overscroll-behavior:contain;padding:22px clamp(16px,4vw,40px) max(40px,env(safe-area-inset-bottom));scrollbar-width:thin}
+.ms-body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:22px clamp(16px,4vw,40px) max(40px,env(safe-area-inset-bottom));scrollbar-width:thin}
 .ms-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;margin:0;padding:0;list-style:none}
 .ms-card{--heat:var(--ms-y);position:relative;display:flex;flex-direction:column;gap:12px;min-height:190px;padding:20px 20px 18px;border-radius:var(--r-md);background:linear-gradient(165deg,color-mix(in oklch,var(--heat) 13%,var(--void-2)),var(--void-2) 60%);border:1px solid color-mix(in oklch,var(--heat) 30%,transparent);overflow:hidden;animation:msCard .5s var(--ms-ease) both;animation-delay:calc(var(--i,0) * 40ms);transition:transform .35s var(--ms-ease),border-color .3s,box-shadow .35s}
 .ms-card::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--heat);box-shadow:0 0 18px var(--heat)}
@@ -1119,6 +1120,8 @@ html.ms-lock{overflow:hidden}
 .ms-pts{display:flex;flex-direction:column;line-height:1}
 .ms-pts b{font-family:var(--f-display);font-weight:400;font-size:46px;color:var(--heat);text-shadow:0 0 24px color-mix(in oklch,var(--heat) 40%,transparent)}
 .ms-pts small{font:700 9.5px/1 var(--f-mono);letter-spacing:.2em;color:var(--muted);margin-top:4px}
+.ms-pinbadge{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:999px;background:var(--heat);color:#140a05;font:700 10.5px/1 var(--f-mono);letter-spacing:.14em}
+.ms-pinbadge svg{width:14px;height:14px;transform:rotate(-30deg)}
 .ms-pinbtn{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid rgba(242,237,226,.14);background:rgba(0,0,0,.25);color:var(--muted);font:700 10.5px/1 var(--f-mono);letter-spacing:.14em;cursor:pointer;transition:all .25s}
 .ms-pinbtn svg{width:15px;height:15px;transition:transform .35s var(--ms-ease)}
 .ms-pinbtn:hover{color:var(--ink);border-color:var(--heat)}
@@ -1139,7 +1142,7 @@ html.ms-lock{overflow:hidden}
 .ms-empty b{font-family:var(--f-display);font-weight:400;font-size:30px;letter-spacing:.08em;color:var(--ink)}
 .ms-empty svg{width:64px;height:64px;opacity:.6}
 .ms-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media(max-width:560px){.ms-trigger{font-size:15px;letter-spacing:.16em}.ms-legend{display:none}.ms-pts b{font-size:40px}.ms-card{min-height:0}}
+@media(max-width:560px){.ms-head{padding-bottom:12px}.ms-stats{margin-top:10px}.ms-stats dd{font-size:24px}.ms-bar{margin-top:10px}.ms-trigger{font-size:15px;letter-spacing:.16em}.ms-legend{display:none}.ms-pts b{font-size:40px}.ms-card{min-height:0}}
 @media(prefers-reduced-motion:reduce){.ms-box,.ms-card{animation:none}.ms-trigger,.ms-card,.ms-x,.ms-pinbtn svg{transition:none}}
 @media(forced-colors:active){.ms-card::before{background:CanvasText}.ms-h{color:CanvasText;background:none}}
 </style>
@@ -2785,20 +2788,17 @@ function normMisiones(src) {
       const due0 = String(m.due ?? m.vence ?? m.limite ?? "").trim();
       const due = DAY.test(due0) && Number.isFinite(end(due0)) ? due0 : "";
       const k = String(m.k ?? m.id ?? ("m" + i + "-" + titulo)).slice(0, 80);
-      return {k, titulo, desc: String(m.desc ?? m.descripcion ?? m.d ?? "").trim().slice(0, 240), pts, due, end: end(due), cumplidos: Math.max(0, Math.min(9999, parseInt(m.cumplidos, 10) || 0))};
+      return {k, titulo, desc: String(m.desc ?? m.descripcion ?? m.d ?? "").trim().slice(0, 240), pts, due, end: end(due), cumplidos: Math.max(0, Math.min(9999, parseInt(m.cumplidos, 10) || 0)), fijada: m.fijada === true || m.pin === true};
     })
     .filter(m => m.titulo && m.pts >= 1 && m.pts <= 100 && m.end >= Date.now() && !seen.has(m.k) && seen.add(m.k))
     .slice(0, 200);
 }
 const Misiones = (() => {
-  const PIN_KEY = "2mp_mis_pins_v1";
   const modal = $("#misionesModal"), body = $("#msBody"), live = $("#msLive"), trigger = $("#btnMisiones");
   const PIN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l-1 6 4 4H6l4-4z"/><path d="M12 14v7"/></svg>';
   const EMPTY_SVG = '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="32" cy="32" r="26"/><circle cx="32" cy="32" r="15"/><circle cx="32" cy="32" r="4"/></svg>';
   let filter = "all", sort = "pts-desc", lastFocus = null;
-  const readPins = () => { try { const a = JSON.parse(localStorage.getItem(PIN_KEY) || "[]"); return new Set(Array.isArray(a) ? a.filter(x => typeof x === "string").slice(0, 200) : []); } catch (e) { return new Set(); } };
-  let pins = readPins();
-  const savePins = () => { try { localStorage.setItem(PIN_KEY, JSON.stringify([...pins])); } catch (e) {} };
+  const isPin = m => m.fijada === true;
   const list = () => (APP_DATA && Array.isArray(APP_DATA.misiones)) ? APP_DATA.misiones.filter(m => m.end >= Date.now()) : [];
 
   /* Calor: mezcla del rango absoluto (1–100, escala log) y la posición relativa entre las misiones actuales */
@@ -2823,11 +2823,11 @@ const Misiones = (() => {
     "due": (a, b) => a.end - b.end || b.pts - a.pts
   };
   function card(m, i, min, max) {
-    const h = heatOf(m.pts, min, max), on = pins.has(m.k), l = left(m), k = esc(m.k);
+    const h = heatOf(m.pts, min, max), on = isPin(m), l = left(m);
     return `<li class="ms-card${on ? " pinned" : ""}" style="--heat:${h.color};--i:${Math.min(i, 14)}">
       <div class="ms-c-top">
         <div class="ms-pts"><b>+${m.pts}</b><small>PUNTOS DE MÉRITO</small></div>
-        <button type="button" class="ms-pinbtn" data-pin="${k}" aria-pressed="${on}" aria-label="${on ? "Desfijar" : "Fijar"} misión: ${esc(m.titulo)}">${PIN_SVG}<span>${on ? "FIJADA" : "FIJAR"}</span></button>
+        ${on ? `<span class="ms-pinbadge">${PIN_SVG}<span>FIJADA</span></span>` : ""}
       </div>
       <h3 class="ms-t">${esc(m.titulo)}</h3>
       ${m.desc ? `<p class="ms-d">${esc(m.desc)}</p>` : ""}
@@ -2845,23 +2845,23 @@ const Misiones = (() => {
     if (trigger) trigger.setAttribute("aria-label", all.length ? `Misiones: ${all.length} activas` : "Misiones");
     if (!dock) return;
     const pts = all.map(m => m.pts), min = Math.min(...pts), max = Math.max(...pts);
-    const fixed = all.filter(m => pins.has(m.k)).sort(sorter["pts-desc"]);
+    const fixed = all.filter(isPin).sort(sorter["pts-desc"]);
     dock.hidden = !fixed.length;
     dock.innerHTML = fixed.slice(0, 6).map(m => `<li><button type="button" class="ms-pin-chip" data-open-mis style="--heat:${heatOf(m.pts, min, max).color}" aria-label="Misión fijada: ${esc(m.titulo)}, ${m.pts} puntos. Abrir misiones"><b>+${m.pts}</b><span>${esc(m.titulo)}</span></button></li>`).join("")
       + (fixed.length > 6 ? `<li><button type="button" class="ms-pin-chip" data-open-mis style="--heat:var(--muted)"><span>+${fixed.length - 6} fijadas</span></button></li>` : "");
   }
   function renderBody() {
     const all = list(), pts = all.map(m => m.pts), min = Math.min(...pts), max = Math.max(...pts);
-    const fixedAll = all.filter(m => pins.has(m.k));
+    const fixedAll = all.filter(isPin);
     $("#msStats").innerHTML = [["ACTIVAS", all.length], ["PM EN JUEGO", all.reduce((s, m) => s + m.pts, 0)], ["FIJADAS", fixedAll.length]]
       .map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("");
     $$(".ms-tab", modal).forEach(t => t.setAttribute("aria-selected", String(t.dataset.msf === filter)));
     if (!all.length) { body.innerHTML = `<div class="ms-empty">${EMPTY_SVG}<b>SIN MISIONES ACTIVAS</b><p>Pronto habrá nuevas misiones. Vuelve más tarde.</p></div>`; return; }
     const S = sorter[sort] || sorter["pts-desc"];
-    const fixed = fixedAll.slice().sort(S), rest = all.filter(m => !pins.has(m.k)).sort(S);
+    const fixed = fixedAll.slice().sort(S), rest = all.filter(m => !isPin(m)).sort(S);
     if (filter === "pin") {
       body.innerHTML = fixed.length ? `<ul class="ms-grid">${fixed.map((m, i) => card(m, i, min, max)).join("")}</ul>`
-        : `<div class="ms-empty">${EMPTY_SVG}<b>NADA FIJADO</b><p>Toca «FIJAR» en una misión para tenerla siempre a mano, aquí y debajo del roster.</p></div>`;
+        : `<div class="ms-empty">${EMPTY_SVG}<b>SIN MISIONES FIJADAS</b><p>Aquí aparecerán las misiones que 2MP destaque.</p></div>`;
       return;
     }
     body.innerHTML = (fixed.length ? `<h3 class="ms-sec">📌 FIJADAS</h3><ul class="ms-grid">${fixed.map((m, i) => card(m, i, min, max)).join("")}</ul><h3 class="ms-sec">TODAS LAS MISIONES</h3>` : "")
@@ -2892,17 +2892,7 @@ const Misiones = (() => {
   });
   modal.addEventListener("click", e => {
     const tab = e.target.closest("[data-msf]");
-    if (tab) { filter = tab.dataset.msf === "pin" ? "pin" : "all"; renderBody(); tab.focus(); return; }
-    const pb = e.target.closest("[data-pin]");
-    if (!pb) return;
-    const k = pb.dataset.pin, m = list().find(x => x.k === k);
-    if (!m) return;
-    const on = !pins.has(k);
-    if (on) pins.add(k); else pins.delete(k);
-    savePins(); renderDock(); renderBody();
-    live.textContent = (on ? "Misión fijada: " : "Misión desfijada: ") + m.titulo;
-    const again = $$("[data-pin]", modal).find(b => b.dataset.pin === k);
-    if (again) again.focus({preventScroll: true});
+    if (tab) { filter = tab.dataset.msf === "pin" ? "pin" : "all"; renderBody(); tab.focus(); live.textContent = filter === "pin" ? "Mostrando misiones fijadas" : "Mostrando todas las misiones"; }
   });
   $$(".ms-tab", modal).forEach(t => t.addEventListener("keydown", e => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
@@ -2913,8 +2903,6 @@ const Misiones = (() => {
   if (trigger) trigger.addEventListener("click", () => { filter = "all"; open(); });
   const dock = $("#misPinsDock");
   if (dock) dock.addEventListener("click", e => { if (e.target.closest("[data-open-mis]")) { filter = "pin"; open(); } });
-  /* Si otra pestaña fija o desfija, se sincroniza */
-  window.addEventListener("storage", e => { if (e.key === PIN_KEY) { pins = readPins(); render(); } });
   return {render, open};
 })();
 function renderMisiones() { Misiones.render(); }
@@ -2972,7 +2960,7 @@ const CO_PASES_FN = `const PASES_CUPO=10;
 function pubPases(now){ return ledGet().filter(e=>e.type==='invitado'&&stateOf(e)[0]!=='REVOCADA').map(e=>{ const h=invitadoEnd(e); return h?{desde:h-7*864e5,hasta:h}:null; }).filter(x=>x&&x.hasta>now-14*864e5); }
 `;
 /* Misiones activas → datos-2mp.json (sin nombres ni IDs de quienes las cumplieron) */
-const CO_MIS_EXPORT = "misiones:(typeof misActive==='function'?misActive().map(m=>({k:m.k,titulo:m.title,desc:m.desc,pts:m.pts,due:m.due||'',cumplidos:(m.done||[]).length})):[])";
+const CO_MIS_EXPORT = "misiones:(typeof misActive==='function'?misActive().map(m=>({k:m.k,titulo:m.title,desc:m.desc,pts:m.pts,due:m.due||'',cumplidos:(m.done||[]).length,fijada:!!m.pin})):[])";
 function coPatch(html) {
   let h = html;
   if (!h.includes("function pubPases")) {
@@ -2986,7 +2974,18 @@ function coPatch(html) {
   if (!h.includes("misiones:(typeof misActive")) {
     h = h
       .replace("cupoPases:PASES_CUPO,cambios", () => "cupoPases:PASES_CUPO," + CO_MIS_EXPORT + ",cambios")
-      .replace("para el contador de pases del sitio.", () => "para el contador de pases del sitio. Las misiones activas se publican con título, descripción, puntos, vencimiento y número de cumplimientos (sin nombres).");
+      .replace("para el contador de pases del sitio.", () => "para el contador de pases del sitio. Las misiones activas se publican con título, descripción, puntos, vencimiento, si están fijadas y número de cumplimientos (sin nombres).");
+  }
+  if (!h.includes("data-mk=\"pin\"")) {
+    h = h
+      /* el campo pin sobrevive a la sincronización entre dispositivos */
+      .replace("del:!!x.del,", () => "del:!!x.del,pin:!!x.pin,")
+      /* fijadas primero en la lista de la consola */
+      .replace("act=all.filter(m=>!misExpired(m)).sort(misCmp)", () => "act=all.filter(m=>!misExpired(m)).sort((a,b)=>((b.pin?1:0)-(a.pin?1:0))||misCmp(a,b))")
+      .replace("'<article class=\"mis-card'+(ex?' exp':'')+'\"", () => "'<article class=\"mis-card'+(ex?' exp':'')+(m.pin&&!ex?' pin':'')+'\"")
+      .replace("'<div class=\"mis-btns\"><button class=\"mini-btn open\" data-mk=\"mark\"", () => "'<div class=\"mis-btns\">'+(ex?'':'<button class=\"mini-btn'+(m.pin?' open':'')+'\" data-mk=\"pin\" data-k=\"'+k+'\" type=\"button\" aria-pressed=\"'+(m.pin?'true':'false')+'\">'+(m.pin?'📌 FIJADA':'📌 FIJAR')+'</button>')+'<button class=\"mini-btn open\" data-mk=\"mark\"")
+      .replace("if(b.dataset.mk==='mark'){ openMark(m.k); return; }", () => "if(b.dataset.mk==='pin'){ const L=misGet(), q=L.find(x=>x.k===m.k&&!x.del); if(!q)return; q.pin=!q.pin; q.u=nowSafe(); misSet(L); audit('mission',(q.pin?'FIJADA · ':'DESFIJADA · ')+q.title); misRender(); toast(q.pin?'Misión fijada · publica el sitio para que todos la vean':'Misión desfijada · publica el sitio para aplicarlo','ok'); return; }if(b.dataset.mk==='mark'){ openMark(m.k); return; }")
+      .replace(".mis-card.exp{", () => ".mis-card.pin{border-left-color:#e4574f;box-shadow:0 0 0 1px rgba(228,87,79,.35) inset,0 10px 30px -18px rgba(228,87,79,.6)}.mis-card.exp{");
   }
   return h
     .replace(/env\(\s*safe-area-inset-(?:top|bottom|left|right)\s*(?:,[^()]*)?\)/g, "0px")
