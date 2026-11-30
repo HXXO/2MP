@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-11-28T02:22:50.344Z",
+ "generado": "2026-11-30T05:13:09.393Z",
  "miembros": [
   {
    "pid": "0zmyd6w1beq0p4",
@@ -22,12 +22,12 @@
    "tier": "bronce",
    "insignias": [],
    "sparring": {
-    "v": 0,
+    "v": 1,
     "e": 0,
     "d": 0,
-    "total": 0,
-    "pct": 0,
-    "puntos": 0
+    "total": 1,
+    "pct": 100,
+    "puntos": 3
    }
   },
   {
@@ -50,12 +50,12 @@
    "tier": "bronce",
    "insignias": [],
    "sparring": {
-    "v": 0,
+    "v": 1,
     "e": 0,
     "d": 0,
-    "total": 0,
-    "pct": 0,
-    "puntos": 0
+    "total": 1,
+    "pct": 100,
+    "puntos": 3
    }
   },
   {
@@ -80,8 +80,8 @@
    "sparring": {
     "v": 0,
     "e": 0,
-    "d": 0,
-    "total": 0,
+    "d": 1,
+    "total": 1,
     "pct": 0,
     "puntos": 0
    }
@@ -108,8 +108,8 @@
    "sparring": {
     "v": 0,
     "e": 0,
-    "d": 0,
-    "total": 0,
+    "d": 1,
+    "total": 1,
     "pct": 0,
     "puntos": 0
    }
@@ -330,22 +330,102 @@
    "lista": []
   }
  },
- "cartelera": [
+ "cartelera": [],
+ "resultados": [
   {
-   "t": 1796000100000,
+   "t": 1796010534211,
+   "fecha": "2026-11-29",
    "tipo": "sparring",
    "puntua": false,
    "rojo": {
-    "nombre": "Jhon  Olano",
+    "nombre": "Jamer Nilson Sánchez",
     "tipo": "invitado"
    },
    "azul": {
-    "nombre": "Jamer Nilson Sánchez",
+    "nombre": "Jhon  Olano",
     "tipo": "invitado"
-   }
+   },
+   "resultado": "azul"
   },
   {
-   "t": 1796000700000,
+   "t": 1796010483091,
+   "fecha": "2026-11-29",
+   "tipo": "sparring",
+   "puntua": false,
+   "rojo": {
+    "nombre": "Yefferson Yair Carrera Cerdán",
+    "tipo": "invitado"
+   },
+   "azul": {
+    "nombre": "Cleyder Rodriguez",
+    "tipo": "invitado"
+   },
+   "resultado": "azul"
+  },
+  {
+   "t": 1796010413246,
+   "fecha": "2026-11-29",
+   "tipo": "sparring",
+   "puntua": false,
+   "rojo": {
+    "pid": "0lb6itl0x2y6bt",
+    "nombre": "Jhan Carlos Cotrina Z",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "0zmyd6w1beq0p4",
+    "nombre": "MAX CASTAÑEDA",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "resultado": "azul"
+  },
+  {
+   "t": 1796010378771,
+   "fecha": "2026-11-29",
+   "tipo": "sparring",
+   "puntua": false,
+   "rojo": {
+    "nombre": "Jhair Pérez",
+    "tipo": "invitado"
+   },
+   "azul": {
+    "nombre": "Santiago Castillo",
+    "tipo": "invitado"
+   },
+   "resultado": "azul"
+  },
+  {
+   "t": 1796010265188,
+   "fecha": "2026-11-29",
+   "tipo": "sparring",
+   "puntua": false,
+   "rojo": {
+    "nombre": "Riky Tirado",
+    "tipo": "invitado"
+   },
+   "azul": {
+    "nombre": "Keyler Carrera",
+    "tipo": "invitado"
+   },
+   "resultado": "rojo"
+  },
+  {
+   "t": 1796010229753,
+   "fecha": "2026-11-29",
    "tipo": "sparring",
    "puntua": false,
    "rojo": {
@@ -371,79 +451,43 @@
      "total": 0,
      "pct": 0
     }
-   }
-  },
-  {
-   "t": 1796001000000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "nombre": "Riky Maykiu Tirado Paredes",
-    "tipo": "invitado"
    },
-   "azul": {
-    "nombre": "Renan keyler carrera acosta",
-    "tipo": "invitado"
-   }
-  },
-  {
-   "t": 1796001600000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "nombre": "Esnayder Jhair Pérez",
-    "tipo": "invitado"
-   },
-   "azul": {
-    "nombre": "Paris Santiago Castillo Caruajulca",
-    "tipo": "invitado"
-   }
-  },
-  {
-   "t": 1796002200000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "pid": "0zmyd6w1beq0p4",
-    "nombre": "MAX CASTAÑEDA",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "0lb6itl0x2y6bt",
-    "nombre": "Jhan Carlos Cotrina Z",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  },
-  {
-   "t": 1796002800000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "nombre": "Yefferson Yair Carrera Cerdán",
-    "tipo": "invitado"
-   },
-   "azul": {
-    "nombre": "Cleyder Rodriguez",
-    "tipo": "invitado"
-   }
+   "resultado": "azul"
   }
  ],
- "resultados": [],
  "pases": [
+  {
+   "desde": 1796010039587,
+   "hasta": 1796614839587
+  },
+  {
+   "desde": 1796010028735,
+   "hasta": 1796614828735
+  },
+  {
+   "desde": 1796010021041,
+   "hasta": 1796614821041
+  },
+  {
+   "desde": 1796010016941,
+   "hasta": 1796614816941
+  },
+  {
+   "desde": 1796010012261,
+   "hasta": 1796614812261
+  },
+  {
+   "desde": 1796010000396,
+   "hasta": 1796614800396
+  },
+  {
+   "desde": 1796009993406,
+   "hasta": 1796614793406
+  },
+  {
+   "desde": 1796009986387,
+   "hasta": 1796614786387
+  },
   {
    "desde": 1795832514207,
    "hasta": 1796437314207
@@ -473,10 +517,6 @@
    "hasta": 1795409305747
   },
   {
-   "desde": 1794778279222,
-   "hasta": 1795383079222
-  },
-  {
    "desde": 1794678700350,
    "hasta": 1795283500350
   },
@@ -487,10 +527,6 @@
   {
    "desde": 1794532468273,
    "hasta": 1795137268273
-  },
-  {
-   "desde": 1794260779464,
-   "hasta": 1794865579464
   },
   {
    "desde": 1794248104399,
@@ -504,17 +540,107 @@
  "cupoPases": 10,
  "cambios": [
   {
-   "t": 1795832570344,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Yefferson Yair Carrera Cerdán vs Cleyder Rodriguez"
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "MAX CASTAÑEDA: sparring V/E/D 0/0/0 → 1/0/0"
   },
   {
-   "t": 1795832570344,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "JULIO SMITH CHOLAN CARRERA: sparring V/E/D 0/0/0 → 1/0/0"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "Ever Jhanpol Carrera Portal: sparring V/E/D 0/0/0 → 0/0/1"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "Jhan Carlos Cotrina Z: sparring V/E/D 0/0/0 → 0/0/1"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Jamer Nilson Sánchez vs Jhon  Olano · ganó Jhon  Olano"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Yefferson Yair Carrera Cerdán vs Cleyder Rodriguez · ganó Cleyder Rodriguez"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Jhan Carlos Cotrina Z vs MAX CASTAÑEDA · ganó MAX CASTAÑEDA"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Jhair Pérez vs Santiago Castillo · ganó Santiago Castillo"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Riky Tirado vs Keyler Carrera · ganó Riky Tirado"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Ever Jhanpol Carrera Portal vs JULIO SMITH CHOLAN CARRERA · ganó JULIO SMITH CHOLAN CARRERA"
   }
  ],
  "novedades": [
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Ever Jhanpol Carrera Portal vs JULIO SMITH CHOLAN CARRERA · ganó JULIO SMITH CHOLAN CARRERA"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Riky Tirado vs Keyler Carrera · ganó Riky Tirado"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Jhair Pérez vs Santiago Castillo · ganó Santiago Castillo"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Jhan Carlos Cotrina Z vs MAX CASTAÑEDA · ganó MAX CASTAÑEDA"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Yefferson Yair Carrera Cerdán vs Cleyder Rodriguez · ganó Cleyder Rodriguez"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "resultado",
+   "texto": "Sparring: Jamer Nilson Sánchez vs Jhon  Olano · ganó Jhon  Olano"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "Jhan Carlos Cotrina Z: sparring V/E/D 0/0/0 → 0/0/1"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "Ever Jhanpol Carrera Portal: sparring V/E/D 0/0/0 → 0/0/1"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "JULIO SMITH CHOLAN CARRERA: sparring V/E/D 0/0/0 → 1/0/0"
+  },
+  {
+   "t": 1796015589393,
+   "tipo": "sparring",
+   "texto": "MAX CASTAÑEDA: sparring V/E/D 0/0/0 → 1/0/0"
+  },
   {
    "t": 1795832570344,
    "tipo": "cartelera",
