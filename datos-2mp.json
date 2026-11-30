@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-11-30T20:49:22.430Z",
+ "generado": "2026-11-30T21:20:11.603Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -713,7 +713,8 @@
    "desc": "Invita a un amigo a unirse al club",
    "pts": 50,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": true
   },
   {
    "k": "mx3lgwssmp43",
@@ -721,7 +722,8 @@
    "desc": "Sparrings evaluados por el entrenador, sin derrota ni empate entre ellos.",
    "pts": 20,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3lhi0ktopz",
@@ -729,7 +731,8 @@
    "desc": "Se comprueba en la arena, delante del entrenador.",
    "pts": 15,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3lk0tg6375",
@@ -737,7 +740,8 @@
    "desc": "A todos los entrenamientos presentarte 10 - 5 minutos antes de la hora.",
    "pts": 10,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": true
   },
   {
    "k": "mx3lnme57q6t",
@@ -745,7 +749,8 @@
    "desc": "Envía las pruebas que comprueben  tu entrenamiento en casa",
    "pts": 10,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3lxjcn7tuy",
@@ -753,7 +758,8 @@
    "desc": "Mantener plancha abdominal por 4 minutos",
    "pts": 15,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3m088pwtsd",
@@ -761,7 +767,8 @@
    "desc": "Corre y completa 3 kilómetros, valido 1 vez por semana (velocidad constante y sin descanso)",
    "pts": 20,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3m1azxo6jw",
@@ -769,7 +776,8 @@
    "desc": "Tu candidato referido gana su combate de selección",
    "pts": 25,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3m4yn8msdd",
@@ -777,7 +785,8 @@
    "desc": "Redacta un informe escrito por ti de un combate profesional, donde analices a detalle esa pelea. (Golpe, esquivos, movimiento de pies, tácticas  y etc)\nY envíalo al grupo de miembros",
    "pts": 15,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3nc78dmuws",
@@ -785,7 +794,8 @@
    "desc": "300 Flexiones completas acumuladas en un día ( puede ser en distintas horas pero debe existir evidencia para que sea valido)",
    "pts": 25,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3nfmdlbf7z",
@@ -793,7 +803,8 @@
    "desc": "Recibir 20 golpes secos al abdomen sin bajar guardia ni retroceder ni un solo paso",
    "pts": 25,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3nhizstltp",
@@ -801,7 +812,8 @@
    "desc": "Asalto de dos minutos enfocado solo a golpes al cuerpo",
    "pts": 15,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3njwiqeija",
@@ -809,7 +821,8 @@
    "desc": "Participa en un sparring de un miembro de más alto rango, estatura, peso o experiencia y sobrevive sin quejarte o parar el sparring.",
    "pts": 30,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3nlci4iqgd",
@@ -817,7 +830,8 @@
    "desc": "10 minutos de meditación en completo silencio, y la mente en blanco",
    "pts": 10,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3non0ykdt4",
@@ -825,23 +839,26 @@
    "desc": "Entrega un resumen técnico y táctico de un combate de un compañero, mientras más completo más puntos.",
    "pts": 15,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3o533jii7e",
    "titulo": "THE VOID",
-   "desc": "15 minutos de inmovilidad absoluta, bajo castigo físico y presión psicológica, con cero reacciones y sin  pausas o cancelar.\n\n(La prueba del prisionero - solo dado por HAXOP)",
-   "pts": 60,
+   "desc": "20 minutos de inmovilidad absoluta, bajo castigo físico y presión psicológica, con cero reacciones y sin  pausas o cancelar.\n\n(La prueba del prisionero - solo dado por HAXOP)",
+   "pts": 70,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3o7it6f9q9",
    "titulo": "Guerra de 10 asaltos",
    "desc": "10 asaltos de sparring duro en una sola sesión. Mantener el ritmo y lucides hasta el final.",
-   "pts": 70,
+   "pts": 65,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3oa23ewz4n",
@@ -849,7 +866,8 @@
    "desc": "Un salto completo sin devolver un solo golpe, solo defensa, quite y movimiento. Un golpe limpio anula la misión.",
    "pts": 60,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3obnosgsdj",
@@ -857,7 +875,8 @@
    "desc": "Actuar como esquina de un peleador durante su prueba de combate y  asegurar la victoria.",
    "pts": 60,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3oe773gwuu",
@@ -865,7 +884,8 @@
    "desc": "40 minutos de golpes al saco sin descansos, la técnica no debe decaer en ningún golpe. Descanso o mala técnica anula la misión.",
    "pts": 60,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3og4xirov4",
@@ -873,7 +893,8 @@
    "desc": "100 burpees en menos de 8 minutos, sin pausas",
    "pts": 50,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   },
   {
    "k": "mx3oj6w55uhi",
@@ -881,7 +902,8 @@
    "desc": "Sesión de sparring duro sin emitir ningún quejido, jadeo, o palabra. Solo respiración controlada",
    "pts": 40,
    "due": "",
-   "cumplidos": 0
+   "cumplidos": 0,
+   "fijada": false
   }
  ],
  "cambios": [],
