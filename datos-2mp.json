@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-11-30T05:13:09.393Z",
+ "generado": "2026-11-30T05:13:15.209Z",
  "miembros": [
   {
    "pid": "0zmyd6w1beq0p4",
@@ -538,58 +538,7 @@
   }
  ],
  "cupoPases": 10,
- "cambios": [
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "MAX CASTAÑEDA: sparring V/E/D 0/0/0 → 1/0/0"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "JULIO SMITH CHOLAN CARRERA: sparring V/E/D 0/0/0 → 1/0/0"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "Ever Jhanpol Carrera Portal: sparring V/E/D 0/0/0 → 0/0/1"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "Jhan Carlos Cotrina Z: sparring V/E/D 0/0/0 → 0/0/1"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Jamer Nilson Sánchez vs Jhon  Olano · ganó Jhon  Olano"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Yefferson Yair Carrera Cerdán vs Cleyder Rodriguez · ganó Cleyder Rodriguez"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Jhan Carlos Cotrina Z vs MAX CASTAÑEDA · ganó MAX CASTAÑEDA"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Jhair Pérez vs Santiago Castillo · ganó Santiago Castillo"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Riky Tirado vs Keyler Carrera · ganó Riky Tirado"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Ever Jhanpol Carrera Portal vs JULIO SMITH CHOLAN CARRERA · ganó JULIO SMITH CHOLAN CARRERA"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1796015589393,
