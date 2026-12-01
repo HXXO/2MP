@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T22:06:05.921Z",
+ "generado": "2026-12-01T22:06:41.902Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1154,28 +1154,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1796162765921,
