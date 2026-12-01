@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T22:04:05.919Z",
+ "generado": "2026-12-01T22:06:05.921Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -562,124 +562,7 @@
    "lista": []
   }
  },
- "cartelera": [
-  {
-   "t": 1797210000000,
-   "tipo": "combate",
-   "puntua": true,
-   "rojo": {
-    "pid": "0tgzcah158qzsp",
-    "nombre": "HAROLD OSPINO",
-    "rango": "APEX",
-    "record": {
-     "v": 3,
-     "e": 0,
-     "d": 0,
-     "total": 3,
-     "pct": 100
-    }
-   },
-   "azul": {
-    "pid": "1rc6og7042u9zb",
-    "nombre": "Julio Cholan",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  },
-  {
-   "t": 1797210000000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "pid": "0zmyd6w1beq0p4",
-    "nombre": "Max Castañeda",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "0tgzcah158qzsp",
-    "nombre": "HAROLD OSPINO",
-    "rango": "APEX",
-    "record": {
-     "v": 3,
-     "e": 0,
-     "d": 0,
-     "total": 3,
-     "pct": 100
-    }
-   }
-  },
-  {
-   "t": 1797210000000,
-   "tipo": "combate",
-   "puntua": true,
-   "rojo": {
-    "pid": "1gu4i811slw5q9",
-    "nombre": "Jhon  Olano",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "0tgzcah158qzsp",
-    "nombre": "HAROLD OSPINO",
-    "rango": "APEX",
-    "record": {
-     "v": 3,
-     "e": 0,
-     "d": 0,
-     "total": 3,
-     "pct": 100
-    }
-   }
-  },
-  {
-   "t": 1797210000000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "pid": "0tgzcah158qzsp",
-    "nombre": "HAROLD OSPINO",
-    "rango": "APEX",
-    "record": {
-     "v": 3,
-     "e": 0,
-     "d": 0,
-     "total": 3,
-     "pct": 100
-    }
-   },
-   "azul": {
-    "pid": "1ul2zbk07bqkuo",
-    "nombre": "Nilson Sánchez",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  }
- ],
+ "cartelera": [],
  "resultados": [
   {
    "t": 1796010534211,
@@ -1271,8 +1154,49 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  }
+ ],
  "novedades": [
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1796162765921,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
   {
    "t": 1796162619853,
    "tipo": "cartelera",
