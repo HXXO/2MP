@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T16:09:44.296Z",
+ "generado": "2026-12-01T16:09:46.136Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -56,6 +56,11 @@
     "total": 1,
     "pct": 0,
     "puntos": 0
+   },
+   "fisico": {
+    "estatura": 153,
+    "peso": 47,
+    "division": "Mínimo"
    }
   },
   {
@@ -140,6 +145,11 @@
     "total": 1,
     "pct": 100,
     "puntos": 3
+   },
+   "fisico": {
+    "estatura": 175,
+    "peso": 70,
+    "division": "Medio"
    }
   },
   {
@@ -168,6 +178,11 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
+   },
+   "fisico": {
+    "estatura": 166,
+    "peso": 64,
+    "division": "Welter"
    }
   },
   {
@@ -196,6 +211,11 @@
     "total": 1,
     "pct": 100,
     "puntos": 3
+   },
+   "fisico": {
+    "estatura": 173,
+    "peso": 51.3,
+    "division": "Supermosca"
    }
   },
   {
@@ -252,6 +272,11 @@
     "total": 1,
     "pct": 0,
     "puntos": 0
+   },
+   "fisico": {
+    "estatura": 146,
+    "peso": 37.5,
+    "division": "Mínimo"
    }
   },
   {
@@ -280,6 +305,11 @@
     "total": 1,
     "pct": 0,
     "puntos": 0
+   },
+   "fisico": {
+    "estatura": 167,
+    "peso": 63,
+    "division": "Superligero"
    }
   },
   {
@@ -311,6 +341,11 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
+   },
+   "fisico": {
+    "estatura": 170,
+    "peso": 86,
+    "division": "Crucero"
    }
   },
   {
@@ -342,6 +377,11 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
+   },
+   "fisico": {
+    "estatura": 166,
+    "peso": 60,
+    "division": "Ligero"
    }
   }
  ],
