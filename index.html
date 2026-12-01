@@ -1066,26 +1066,23 @@ html.modal-open :is(header.hero,section,footer,.cta-section,.quote-section) *,ht
 @keyframes pmCore{0%,100%{opacity:.75}50%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.pv-mask .pm-halo,.pv-mask .pm-core{animation:none}}</style>
 <style id="stars-fx">
-/* ═══ ESTRELLAS · sin brillo · 3D facetado en los 4 tiers · animación como las tarjetas ═══ */
+/* ═══ ESTRELLAS · bronce y plata planas con destello leve · oro holográfico continuo · morada 3D con chispas y brillo ═══ */
 .c-stars{--sz:22px;display:inline-flex;align-items:center;gap:4px;vertical-align:middle;isolation:isolate}
-.c-stars i.st{position:relative;display:inline-grid;place-items:center;width:var(--sz);height:var(--sz);font-style:normal;perspective:120px}
+.c-stars i.st{position:relative;display:inline-grid;place-items:center;width:var(--sz);height:var(--sz);font-style:normal}
 .c-stars i.st svg{position:relative;z-index:1;display:block;width:100%!important;height:100%!important;overflow:visible}
 .c-stars i.st::before{content:none}
-.c-stars svg{filter:drop-shadow(0 1.4px 0 rgba(0,0,0,.55)) drop-shadow(0 2.6px 2px rgba(0,0,0,.5))}
-.c-stars.t-bronce svg{filter:drop-shadow(0 1.4px 0 #5e3418) drop-shadow(0 2.6px 2px rgba(0,0,0,.5))}
-.c-stars.t-plata svg{filter:drop-shadow(0 1.4px 0 #5f6d7a) drop-shadow(0 2.6px 2px rgba(0,0,0,.5))}
-.c-stars.t-oro svg{filter:drop-shadow(0 1.4px 0 #8a6a25) drop-shadow(0 2.6px 2px rgba(0,0,0,.5))}
-.c-stars.t-morada svg{filter:drop-shadow(0 1.6px 0 #4a1772) drop-shadow(0 3px 3px rgba(0,0,0,.55))}
-.c-stars i.st{animation:stTurn 5s ease-in-out infinite;animation-delay:calc(var(--i,0)*.45s);transform-style:preserve-3d}
-.c-stars.t-oro i.st{animation:stTwinkle 4s ease-in-out infinite;animation-delay:calc(var(--i,0)*.5s)}
+.c-stars.t-bronce svg{filter:drop-shadow(0 1px 0 #5e3418)}
+.c-stars.t-plata svg{filter:drop-shadow(0 1px 0 #5f6d7a)}
+.c-stars.t-oro svg{filter:drop-shadow(0 1px 0 #8a6a25)}
+.c-stars.t-morada svg{filter:drop-shadow(0 1.6px 0 #4a1772) drop-shadow(0 3px 3px rgba(0,0,0,.5)) drop-shadow(0 0 5px rgba(192,125,245,.65))}
 .c-stars.t-morada i.st{animation:stFloat 3.2s ease-in-out infinite;animation-delay:calc(var(--i,0)*.4s)}
-.c-stars .st-sheen{animation:stSheen 3.6s ease-in-out infinite;animation-delay:calc(var(--i,0)*.45s)}
+.c-stars .st-sheen{animation:stSheen 4.6s ease-in-out infinite;animation-delay:calc(var(--i,0)*.45s)}
+.c-stars.t-morada .st-sheen{animation-duration:3.4s}
 .c-stars .spark-anim{animation:stSpark 1.8s ease-in-out infinite!important;animation-delay:calc(var(--i,0)*.3s)!important;transform-box:fill-box;transform-origin:center}
-@keyframes stTurn{0%,100%{transform:rotateY(0)}50%{transform:rotateY(14deg) translateY(-1px)}}
+.c-stars .spark-b{animation-duration:2.3s!important;animation-delay:calc(var(--i,0)*.3s + .9s)!important}
 @keyframes stSheen{0%,55%{transform:translateX(0)}100%{transform:translateX(36px)}}
-@keyframes stTwinkle{0%,82%,100%{transform:scale(1) rotate(0)}88%{transform:scale(1.18) rotate(-8deg)}94%{transform:scale(.96) rotate(4deg)}}
 @keyframes stFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
-@keyframes stSpark{0%,100%{opacity:.45;transform:scale(1)}50%{opacity:1;transform:scale(1.45)}}
+@keyframes stSpark{0%,100%{opacity:.35;transform:scale(.9)}50%{opacity:1;transform:scale(1.45)}}
 /* tamaños: roster y perfil */
 #rosterGrid .c-stars{--sz:26px;gap:5px;margin:3px 0}
 .pf-hero .c-stars,.modal .c-stars{--sz:26px;gap:5px}
@@ -1182,7 +1179,7 @@ html.ms-lock{overflow:hidden}
 @media(forced-colors:active){.ms-card::before{background:CanvasText}.ms-h{color:CanvasText;background:none}}
 </style>
 </head>
-<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="mdDefs"><linearGradient id="g-bronce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c67f45"/><stop offset="1" stop-color="#b06a38"/></linearGradient><linearGradient id="g-plata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0ccd6"/><stop offset="1" stop-color="#a8b5c0"/></linearGradient><linearGradient id="g-oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d6d"><animate attributeName="stop-color" values="#ff4d6d;#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d" dur="4s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#ffd93d"><animate attributeName="stop-color" values="#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d;#ffd93d" dur="4s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4d96ff"><animate attributeName="stop-color" values="#4d96ff;#c77dff;#ff4d6d;#ffd93d;#6bcf7f;#4d96ff" dur="4s" repeatCount="indefinite"/></stop></linearGradient><linearGradient id="g-morada" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d4ff"/><stop offset=".35" stop-color="#c07df5"/><stop offset=".65" stop-color="#7a2bb8"/><stop offset="1" stop-color="#d9a6ff"/></linearGradient></defs></svg>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="mdDefs"><linearGradient id="g-bronce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c67f45"/><stop offset="1" stop-color="#b06a38"/></linearGradient><linearGradient id="g-plata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0ccd6"/><stop offset="1" stop-color="#a8b5c0"/></linearGradient><linearGradient id="g-oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d6d"><animate attributeName="stop-color" values="#ff4d6d;#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d" dur="4s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#ffd93d"><animate attributeName="stop-color" values="#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d;#ffd93d" dur="4s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4d96ff"><animate attributeName="stop-color" values="#4d96ff;#c77dff;#ff4d6d;#ffd93d;#6bcf7f;#4d96ff" dur="4s" repeatCount="indefinite"/></stop></linearGradient><linearGradient id="g-morada" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d4ff"/><stop offset=".35" stop-color="#c07df5"/><stop offset=".65" stop-color="#7a2bb8"/><stop offset="1" stop-color="#d9a6ff"/></linearGradient><linearGradient id="g-oro-holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24" spreadMethod="repeat"><stop offset="0" stop-color="#f4b92c"/><stop offset=".16" stop-color="#ffd95e"/><stop offset=".28" stop-color="#fff4be"/><stop offset=".4" stop-color="#ffb3d1"/><stop offset=".52" stop-color="#9fe3ff"/><stop offset=".64" stop-color="#d4b3ff"/><stop offset=".78" stop-color="#ffd95e"/><stop offset="1" stop-color="#f4b92c"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="24 24" dur="3.4s" repeatCount="indefinite"/></linearGradient></defs></svg>
 
 <!-- SVG DEFS: Logo 2MP + Insignia Predator + Gradientes -->
 <svg style="display:none" aria-hidden="true">
@@ -2577,14 +2574,14 @@ const MEDALS=[
    fx:'<path class="fx" d="'+spark(18,16,7)+'" fill="#fff"/>'}];
 function starSVG(tier){ const t=TIERS[tier]||TIERS.oro;
   const SP='M12 1.8l3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z';
+  const sheen=function(o){return '<clipPath id="stc"><path d="'+SP+'"/></clipPath><g clip-path="url(#stc)"><path class="st-sheen" d="M-9 0h4l-5 24h-4z" fill="#fff" fill-opacity="'+o+'"/></g>';};
+  const base=function(fill,edge){return '<path d="'+SP+'" fill="'+fill+'" stroke="'+edge+'" stroke-width=".9" stroke-linejoin="round"/>';};
+  if(tier==='bronce'||tier==='plata') return '<svg viewBox="0 0 24 24">'+base(t.a,t.edge)+sheen(.32)+'</svg>';
+  if(tier==='oro') return '<svg viewBox="0 0 24 24">'+base('url(#g-oro-holo)','#8a6a25')+'</svg>';
   const F=[['12 12.2 8.9 8.1 12 1.8','#fff',.38],['12 12.2 12 1.8 15.1 8.1','#fff',.18],['12 12.2 15.1 8.1 22 9.1','#fff',.1],['12 12.2 22 9.1 17 14','#000',.12],['12 12.2 17 14 18.2 20.9','#000',.26],['12 12.2 18.2 20.9 12 17.6','#000',.34],['12 12.2 12 17.6 5.8 20.9','#000',.2],['12 12.2 5.8 20.9 7 14','#000',.08],['12 12.2 7 14 2 9.1','#fff',.12],['12 12.2 2 9.1 8.9 8.1','#fff',.3]];
   const facets=F.map(function(f){return '<polygon points="'+f[0]+'" fill="'+f[1]+'" fill-opacity="'+f[2]+'"/>';}).join('');
   const rim='<path d="M2 9.1L8.9 8.1 12 1.8 15.1 8.1" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width=".7" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 9.1L17 14 18.2 20.9 12 17.6" fill="none" stroke="#000" stroke-opacity=".28" stroke-width=".7" stroke-linecap="round" stroke-linejoin="round"/>';
-  const sheen='<clipPath id="stc"><path d="'+SP+'"/></clipPath><g clip-path="url(#stc)"><path class="st-sheen" d="M-9 0h4l-5 24h-4z" fill="#fff" fill-opacity=".6"/></g>';
-  const base=function(fill){return '<path d="'+SP+'" fill="'+fill+'" stroke="'+t.edge+'" stroke-width=".9" stroke-linejoin="round"/>';};
-  if(tier==='bronce'||tier==='plata') return '<svg viewBox="0 0 24 24">'+base(t.a)+facets+rim+sheen+'</svg>';
-  if(tier==='oro') return '<svg viewBox="0 0 24 24">'+base('url(#g-oro)')+facets+rim+'<ellipse cx="9.1" cy="8.4" rx="2.1" ry=".9" fill="#fff" opacity=".5" transform="rotate(-24 9.1 8.4)"/>'+sheen+'</svg>';
-  return '<svg viewBox="0 0 24 24">'+base('url(#g-morada)')+facets+rim+'<ellipse cx="9.1" cy="8.4" rx="2.3" ry="1" fill="#fff" opacity=".65" transform="rotate(-24 9.1 8.4)"/><path class="spark-anim" d="M18.6 3.2l.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7z" fill="#fff"/></svg>'; }
+  return '<svg viewBox="0 0 24 24">'+base('url(#g-morada)',t.edge)+facets+rim+'<ellipse cx="9.1" cy="8.4" rx="2.3" ry="1" fill="#fff" opacity=".65" transform="rotate(-24 9.1 8.4)"/>'+sheen(.5)+'<path class="spark-anim" d="M18.6 3.2l.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7z" fill="#fff"/><path class="spark-anim spark-b" d="M8.3 13.4l.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5z" fill="#fff"/></svg>'; }
 function medalHTML(m,i){ return '<span class="medal-wrap"><svg class="medal m-'+m.id+'" viewBox="0 0 48 48" style="--ring:'+m.ring+';--d:'+((i||0)*.2).toFixed(1)+'s" role="img" aria-label="'+esc(m.label)+'">'+
   '<circle cx="24" cy="24" r="23" fill="'+m.ring+'"/>'+
   '<circle cx="24" cy="24" r="21.9" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2.3 2"/>'+
