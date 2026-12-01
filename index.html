@@ -2484,7 +2484,7 @@ function renderPredator(){
     <div class="pv-ava pw-ava"><i></i><b>?</b><svg class="pw-crown" viewBox="0 0 48 32" aria-hidden="true"><path d="M4 26 8 8l10 9 6-13 6 13 10-9 4 18zM6 30h36"/></svg></div>
     <div class="pv-info"><h2>EL TRONO ESPERA</h2>
     <div class="pw-prog"><div class="pw-pips" aria-hidden="true">${pips}</div><span>${c?`MÁS CERCA: ${esc(c.nombre)} · ${n}/3`:"SIN COMBATES REGISTRADOS"}</span></div></div></div>`;return;}
-  box.innerHTML=`<div class="pv"><div class="pv-glow"></div><div class="pv-sweep"></div>
+  box.innerHTML=`<div class="pv"><div class="pv-glow"></div><div class="pv-sweep"></div><div class="pv-embers" aria-hidden="true">${[...Array(9)].map((_,i)=>`<i style="--x:${6+i*10.6}%;--t:${5.6+(i*7%5)*.7}s;--d:${(i*1.3)%6}s;--dx:${(i%2?1:-1)*(8+i*3%18)}px;--s:${3+i%3}px"></i>`).join("")}</div>
   <div class="pv-head">${PV_MASK}<div><span class="pv-tag">PREDATOR DEL MES</span><div class="pv-sub">ÉLITE ABSOLUTA</div></div></div>
   <div class="pv-ava"><i></i><b>${esc(ini(w.nombre))}</b></div>
   <div class="pv-info"><h2>${esc(w.nombre)}</h2><div class="pm-rank"><i>♛</i><div><b>${esc(w.rango)}</b><small>RANGO ACTUAL</small></div></div><div class="pv-rec">${w.record.v}V · ${w.record.e}E · ${w.record.d}D</div>
@@ -3430,5 +3430,22 @@ h1,h2,h3{text-wrap:balance}
   enhanceCartelera();enhanceResultados();enhanceRoster();
 })();
 </script>
+<style id="fase4">
+/* ═══ PREDATOR DEL MES · rayo en el borde, brasas violetas y destello en el rango ═══ */
+.pv-sweep{display:none!important}
+.pv-glow{animation:none!important;opacity:.85}
+.pv-embers{position:absolute;inset:0;overflow:hidden;border-radius:24px;pointer-events:none;z-index:0}
+.pv-embers i{position:absolute;bottom:-8px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#fff 0,#f0abfc 45%,#a855f7 100%);opacity:0;animation:pvEmber var(--t) linear infinite;animation-delay:calc(var(--d)*-1);will-change:transform,opacity}
+@keyframes pvEmber{0%{transform:translate3d(0,0,0) scale(.6);opacity:0}12%{opacity:.95}70%{opacity:.7}100%{transform:translate3d(var(--dx),-280px,0) scale(1);opacity:0}}
+.pv-ava,.pv-info,.pv-head{z-index:1}
+/* rayo de luz que recorre el borde (necesita @property; si no existe, se omite sin saltos) */
+html.ap .pv:not(.pv-wait)::after{content:"";position:absolute;inset:0;border-radius:24px;padding:2px;pointer-events:none;z-index:3;background:conic-gradient(from var(--ang),transparent 0 60%,rgba(217,70,239,.18) 70%,#d946ef 86%,#fbe8ff 95%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:pvBeam 6s linear infinite}
+@keyframes pvBeam{to{--ang:360deg}}
+/* el rango: destello metálico que cruza la insignia */
+.pv:not(.pv-wait) .pm-rank{position:relative;overflow:hidden}
+.pv:not(.pv-wait) .pm-rank::after{content:"";position:absolute;top:0;bottom:0;left:0;width:38%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:translateX(-160%) skewX(-20deg);animation:pvRankShine 3.8s ease-in-out infinite;pointer-events:none}
+@keyframes pvRankShine{0%,55%{transform:translateX(-160%) skewX(-20deg)}100%{transform:translateX(380%) skewX(-20deg)}}
+@media(prefers-reduced-motion:reduce){.pv-embers i,.pv:not(.pv-wait)::after,.pv:not(.pv-wait) .pm-rank::after{animation:none!important}.pv-embers{display:none}}
+</style>
 </body>
 </html>
