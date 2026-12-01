@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T22:03:39.853Z",
+ "generado": "2026-12-01T22:04:05.919Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1271,28 +1271,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1796162619853,
-   "tipo": "cartelera",
-   "texto": "Combate programado: HAROLD OSPINO vs Julio Cholan"
-  },
-  {
-   "t": 1796162619853,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Max Castañeda vs HAROLD OSPINO"
-  },
-  {
-   "t": 1796162619853,
-   "tipo": "cartelera",
-   "texto": "Combate programado: Jhon  Olano vs HAROLD OSPINO"
-  },
-  {
-   "t": 1796162619853,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: HAROLD OSPINO vs Nilson Sánchez"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1796162619853,
