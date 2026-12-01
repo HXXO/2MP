@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-11-30T21:48:53.042Z",
+ "generado": "2026-12-01T01:47:31.629Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -16,7 +16,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 0,
+   "puntosMerito": 50,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -516,6 +516,14 @@
     },
     {
      "pos": 4,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "50 PM",
+     "detalle": "★ 0 de 3"
+    },
+    {
+     "pos": 5,
      "pid": "1l391j81wv0p1g",
      "nombre": "Jhanpol Carrera",
      "rango": "RAW",
@@ -713,7 +721,7 @@
    "desc": "Invita a un amigo a unirse al club",
    "pts": 50,
    "due": "",
-   "cumplidos": 0,
+   "cumplidos": 1,
    "fijada": true
   },
   {
