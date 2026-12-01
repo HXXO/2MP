@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T16:09:58.164Z",
+ "generado": "2026-12-01T16:48:34.727Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -56,11 +56,6 @@
     "total": 1,
     "pct": 0,
     "puntos": 0
-   },
-   "fisico": {
-    "estatura": 153,
-    "peso": 47,
-    "division": "Mínimo"
    }
   },
   {
@@ -145,11 +140,6 @@
     "total": 1,
     "pct": 100,
     "puntos": 3
-   },
-   "fisico": {
-    "estatura": 175,
-    "peso": 70,
-    "division": "Medio"
    }
   },
   {
@@ -178,11 +168,6 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
-   },
-   "fisico": {
-    "estatura": 166,
-    "peso": 64,
-    "division": "Welter"
    }
   },
   {
@@ -211,11 +196,6 @@
     "total": 1,
     "pct": 100,
     "puntos": 3
-   },
-   "fisico": {
-    "estatura": 173,
-    "peso": 51.3,
-    "division": "Supermosca"
    }
   },
   {
@@ -272,11 +252,6 @@
     "total": 1,
     "pct": 0,
     "puntos": 0
-   },
-   "fisico": {
-    "estatura": 146,
-    "peso": 37.5,
-    "division": "Mínimo"
    }
   },
   {
@@ -305,11 +280,6 @@
     "total": 1,
     "pct": 0,
     "puntos": 0
-   },
-   "fisico": {
-    "estatura": 167,
-    "peso": 63,
-    "division": "Superligero"
    }
   },
   {
@@ -341,11 +311,6 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
-   },
-   "fisico": {
-    "estatura": 170,
-    "peso": 86,
-    "division": "Crucero"
    }
   },
   {
@@ -377,11 +342,6 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
-   },
-   "fisico": {
-    "estatura": 166,
-    "peso": 60,
-    "division": "Ligero"
    }
   }
  ],
@@ -973,6 +933,222 @@
    "titulo": "El silencio de los corderos",
    "desc": "Sesión de sparring duro sin emitir ningún quejido, jadeo, o palabra. Solo respiración controlada",
    "pts": 40,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wihe21gjy",
+   "titulo": "Ordenado",
+   "desc": "Ayuda a arreglar, ordenar, limpiar el ligar de entrenamiento en el inicio o final.",
+   "pts": 10,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wou8w8rcq",
+   "titulo": "Piel de cocodrilo",
+   "desc": "Recibe 10  golpes secos a la guardia sin pestañear, ni cerrar los ojos.",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wqkl4mhtz",
+   "titulo": "Castigo de carga",
+   "desc": "Carga a un compañero de peso similar en hombros y recorre 100 metros a paso firme",
+   "pts": 25,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wryakbc9e",
+   "titulo": "Sombra a 10 asaltos",
+   "desc": "10 asaltos de sombra a máxima intensidad, cualquier caída de ritmo anula la misión",
+   "pts": 30,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wt1r4e57f",
+   "titulo": "Pulso firme",
+   "desc": "Sostener un vaso de agua lleno con el brazo extendido durante cinco minutos tras un entrenamiento agotador, sin derramar una gota.",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wv08uutgr",
+   "titulo": "Esquiva milimétrica",
+   "desc": "Esquivar 15 golpes rectos de un compañero usando solo movimiento de cintura. Manos abajo en todo momento.",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wwmy6ww0q",
+   "titulo": "EL ASEDIO",
+   "desc": "5 asaltos de sparring contra oponentes rotativos. Sin descanso entre asaltos.",
+   "pts": 35,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wy7iudstt",
+   "titulo": "Francotirador",
+   "desc": "Colgar una cuerda con un nudo pequeño. Conectar cincuenta jabs consecutivos exactamente en el nudo sin fallar.",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4wzxfno88p",
+   "titulo": "El muro",
+   "desc": "Aguantar tres asaltos completos de sparring usando únicamente la guardia alta y el bloqueo. Cero devoluciones.",
+   "pts": 25,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4x0z4o217f",
+   "titulo": "Instinto de supervivencia",
+   "desc": "Sparring contra dos oponentes rotativos. Tres minutos cada uno, sin descanso entre ellos.",
+   "pts": 20,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4x3y62tccm",
+   "titulo": "EXECUTIONER",
+   "desc": "Terminar un asalto de sparring por agotamiento del oponente, manteniendo un ritmo constante. (No hay tiempo solo se acaba por cansancio)",
+   "pts": 65,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4x6fqgext3",
+   "titulo": "El tanque de tiburones",
+   "desc": "10 asaltos de sparring, un oponente nuevo en cada asalto. Sin descanso entre rondas.",
+   "pts": 75,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4x7x28v7ru",
+   "titulo": "El yunque de carne",
+   "desc": "Recibir cincuenta golpes secos al cuerpo sin bajar la guardia. Mantener contacto visual con el agresor en todo momento.",
+   "pts": 60,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4x8vi2gl5b",
+   "titulo": "Mano atada",
+   "desc": "Ganar un asalto de sparring utilizando exclusivamente la mano adelantada. La mano trasera permanece pegada a la mandíbula.",
+   "pts": 60,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xb0wg265h",
+   "titulo": "El preso",
+   "desc": "Mantener la posición de plancha a puños durante cinco minutos continuos bajo presión física y verbal.",
+   "pts": 65,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xcjgogxb0",
+   "titulo": "Reflejo de víbora",
+   "desc": "Atrapar diez veces consecutivas una pelota de tenis lanzada a corta distancia, usando solo la mano trasera.",
+   "pts": 55,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xeydes4ez",
+   "titulo": "Cero distracciones",
+   "desc": "Entregar el teléfono al ingresar al club. No se toca hasta finalizar la sesión.",
+   "pts": 10,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xg4cr4kf3",
+   "titulo": "Plancha de hierro",
+   "desc": "Mantener la posición de plancha abdominal durante dos minutos continuos.",
+   "pts": 10,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xgst3srxr",
+   "titulo": "Muralla",
+   "desc": "Sentadilla isométrica contra la pared durante dos minutos sin temblar.",
+   "pts": 10,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xhg5ig6e5",
+   "titulo": "Pulmones nuevos",
+   "desc": "Saltar la cuerda durante cinco minutos seguidos sin enredarse.",
+   "pts": 15,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xib38416x",
+   "titulo": "El reloj",
+   "desc": "Veinte burpees completos en menos de un minuto.",
+   "pts": 20,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xiuysd5ls",
+   "titulo": "Dolor silencioso",
+   "desc": "Cincuenta sentadillas sin emitir un solo quejido. Solo respiración controlada.",
+   "pts": 20,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xjvq1kqwn",
+   "titulo": "Mirada al frente",
+   "desc": "Mantener contacto visual con el oponente durante todo el sparring técnico. Desviar la mirada anula la misión.",
+   "pts": 20,
+   "due": "",
+   "cumplidos": 0,
+   "fijada": false
+  },
+  {
+   "k": "mx4xkvabslfk",
+   "titulo": "Estiramiento",
+   "desc": "Quince minutos de estiramiento completo y silencioso al iniciar y finalizar el entrenamiento.",
+   "pts": 10,
    "due": "",
    "cumplidos": 0,
    "fijada": false
