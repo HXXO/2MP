@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T01:47:34.560Z",
+ "generado": "2026-12-01T02:39:51.973Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -44,7 +44,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 0,
+   "puntosMerito": 5,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -128,7 +128,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 0,
+   "puntosMerito": 5,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -524,6 +524,22 @@
     },
     {
      "pos": 5,
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
+     "rango": "RAW",
+     "valor": "5 PM",
+     "detalle": "★ 0 de 3"
+    },
+    {
+     "pos": 6,
+     "pid": "1gu4i811slw5q9",
+     "nombre": "Jhon  Olano",
+     "rango": "RAW",
+     "valor": "5 PM",
+     "detalle": "★ 0 de 3"
+    },
+    {
+     "pos": 7,
      "pid": "1l391j81wv0p1g",
      "nombre": "Jhanpol Carrera",
      "rango": "RAW",
