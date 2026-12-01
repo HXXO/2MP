@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T16:48:34.727Z",
+ "generado": "2026-12-01T21:08:31.504Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -172,7 +172,7 @@
   },
   {
    "pid": "0zmyd6w1beq0p4",
-   "nombre": "MAX CASTAÑEDA",
+   "nombre": "Max Castañeda",
    "rango": "RAW",
    "estrellas": 3,
    "record": {
@@ -200,7 +200,7 @@
   },
   {
    "pid": "1rc6og7042u9zb",
-   "nombre": "JULIO CHOLAN",
+   "nombre": "Julio Cholan",
    "rango": "RAW",
    "estrellas": 1,
    "record": {
@@ -402,7 +402,7 @@
     {
      "pos": 1,
      "pid": "1rc6og7042u9zb",
-     "nombre": "JULIO CHOLAN",
+     "nombre": "Julio Cholan",
      "rango": "RAW",
      "valor": "5 asist.",
      "detalle": "últimos 30 días"
@@ -418,7 +418,7 @@
     {
      "pos": 3,
      "pid": "0zmyd6w1beq0p4",
-     "nombre": "MAX CASTAÑEDA",
+     "nombre": "Max Castañeda",
      "rango": "RAW",
      "valor": "3 asist.",
      "detalle": "últimos 30 días"
@@ -493,7 +493,7 @@
     {
      "pos": 1,
      "pid": "0zmyd6w1beq0p4",
-     "nombre": "MAX CASTAÑEDA",
+     "nombre": "Max Castañeda",
      "rango": "RAW",
      "valor": "260 PM",
      "detalle": "★ 3 de 3"
@@ -509,7 +509,7 @@
     {
      "pos": 3,
      "pid": "1rc6og7042u9zb",
-     "nombre": "JULIO CHOLAN",
+     "nombre": "Julio Cholan",
      "rango": "RAW",
      "valor": "65 PM",
      "detalle": "★ 1 de 3"
@@ -637,7 +637,7 @@
    },
    "azul": {
     "pid": "0zmyd6w1beq0p4",
-    "nombre": "MAX CASTAÑEDA",
+    "nombre": "Max Castañeda",
     "rango": "RAW",
     "record": {
      "v": 0,
@@ -714,7 +714,7 @@
    },
    "azul": {
     "pid": "1rc6og7042u9zb",
-    "nombre": "JULIO CHOLAN",
+    "nombre": "Julio Cholan",
     "rango": "RAW",
     "record": {
      "v": 0,
