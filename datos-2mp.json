@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T02:39:58.385Z",
+ "generado": "2026-12-01T02:41:38.810Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -156,7 +156,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 0,
+   "puntosMerito": 5,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -540,6 +540,14 @@
     },
     {
      "pos": 7,
+     "pid": "1ul2zbk07bqkuo",
+     "nombre": "Nilson Sánchez",
+     "rango": "RAW",
+     "valor": "5 PM",
+     "detalle": "★ 0 de 3"
+    },
+    {
+     "pos": 8,
      "pid": "1l391j81wv0p1g",
      "nombre": "Jhanpol Carrera",
      "rango": "RAW",
