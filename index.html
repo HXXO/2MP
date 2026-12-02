@@ -1664,7 +1664,6 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
         <b data-stat="visitas">0</b><span>Visitas</span>
       </div>
     </div>
-    <button type="button" class="hero-stamp" id="syncStamp" aria-label="Actualizar datos" hidden></button>
   </div>
 </header>
 
@@ -2223,8 +2222,6 @@ function stateBox(kind, title, style, withRetry, sub, action) {
 }
 function clearErrorState() {
   document.querySelectorAll("section.sec-off").forEach(function (s) { s.classList.remove("sec-off"); });
-  const stamp = $("#syncStamp");
-  if (stamp) stamp.setAttribute("aria-label", "Actualizar datos");
 }
 function renderError() {
   const hosts = ["#predatorBox", "#activitySection", "#rosterGrid", "#resultadosList", "#rankContent", "#resultadosFilters", "#rankTabs"];
@@ -2239,8 +2236,6 @@ function renderError() {
     host.innerHTML = stateBox("sync", "SIN CONEXIÓN", "", true, "No pudimos cargar los datos. Revisa tu conexión e inténtalo de nuevo.");
   }
   const hs = $("#heroStats"); if (hs) { hs.classList.remove("is-loading"); hs.querySelectorAll("[data-stat]").forEach(n => { if (n.textContent === "0") n.textContent = "—"; }); }
-  const stamp = $("#syncStamp");
-  if (stamp) { stamp.hidden = false; stamp.classList.add("stale"); stamp.textContent = "Sin conexión · Reintentar"; stamp.setAttribute("aria-label", "Reintentar conexión"); }
 }
 document.addEventListener("click", function (e) {
   const t = e.target instanceof Element ? e.target.closest("[data-retry]") : null;
@@ -2660,7 +2655,7 @@ function renderCartelera(){
   if(!f.length){list.innerHTML=`<div class="wt" style="--c:#d4a94e"><div class="wt-duel" aria-hidden="true"><div class="wt-ghost r">?</div><div class="wt-vs">VS</div><div class="wt-ghost b">?</div></div>
     <span class="wt-tag">PRÓXIMO COMBATE</span><h3>CARTELERA EN BLANCO</h3>
     ${(()=>{const L=[...APP_DATA.resultados].filter(x=>!x.sparring).sort((a,b)=>b.t-a.t)[0];let h="";if(L){const dd=Math.max(0,Math.floor((Date.now()-L.t)/864e5)),ago=dd<1?"hoy":dd===1?"ayer":"hace "+dd+" días",w=L.resultado==="rojo"?L.rojo.nombre:L.resultado==="azul"?L.azul.nombre:"";h=`<p class="wt-last">ÚLTIMO COMBATE · ${w?esc(w)+" ganó":"EMPATE"} · ${ago}</p>`;}
-    return h+`<a class="wt-notify" href="https://wa.me/51904201016?text=${encodeURIComponent("Hola, quiero que me avisen del próximo combate de 2MP")}" target="_blank" rel="noopener">AVÍSAME DEL PRÓXIMO COMBATE</a>`;})()}</div>`;return;}
+    return h;})()}</div>`;return;}
   const side=(x,c)=>`<div class="fx-side fx-${c}"><span class="fx-wm">${esc(ini(x.nombre).charAt(0))}</span><div class="fx-av">${esc(ini(x.nombre))}</div><div class="fx-txt"><div class="fx-name">${esc(x.nombre)}</div>${x.rango?`<div class="fx-rk">${esc(x.rango)}</div>`:""}</div></div>`;
   const SP_IC='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8v8M3 10v4M18 8v8M21 10v4M6 12h12"/></svg>';
   list.innerHTML=f.map((c,i)=>{const d=new Date(c.t),p=cdParts(c.t),sp=!!c.sparring,mn=!sp&&c===main,SI=sp?sparInfo(c,all.filter(x=>x.sparring),normal.length):null;
@@ -3433,18 +3428,7 @@ const Consola = (() => {
 <script>
 /* Fase 2: indicador de actualización + sección activa en el menú */
 (function(){
-  function ago(ms){var m=Math.floor(ms/6e4);if(m<1)return"hace un momento";if(m<60)return"hace "+m+" min";var h=Math.floor(m/60);return h<24?"hace "+h+" h":"hace "+Math.floor(h/24)+" d";}
-  window.renderStamp=function(){
-    var el=document.getElementById("syncStamp");if(!el||!window._dataAt)return;
-    el.hidden=false;el.classList.toggle("stale",!!window._dataStale);
-    el.textContent=(window._dataStale?"Copia guardada · ":"Actualizado · ")+ago(Date.now()-window._dataAt);
-  };
-  var st=document.getElementById("syncStamp");
-  if(st)st.addEventListener("click",function(){
-    if(st.classList.contains("busy"))return;st.classList.add("busy");
-    Promise.resolve(fetchData(true,false)).finally(function(){st.classList.remove("busy");renderStamp();});
-  });
-  setInterval(function(){if(!document.hidden)renderStamp();},20000);
+
   if(!("IntersectionObserver" in window))return;
   var links={};document.querySelectorAll(".nav-link[href^='#']").forEach(function(a){links[a.getAttribute("href").slice(1)]=a;});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){
