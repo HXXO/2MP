@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-01T22:06:48.058Z",
+ "generado": "2026-12-07T02:27:15.487Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -16,7 +16,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 50,
+   "puntosMerito": 60,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -44,7 +44,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 5,
+   "puntosMerito": 65,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -72,7 +72,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 0,
+   "puntosMerito": 55,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -433,16 +433,16 @@
     },
     {
      "pos": 5,
-     "pid": "1fjpb7z1rbgyq7",
-     "nombre": "Riky Tirado",
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
      "rango": "RAW",
      "valor": "1 asist.",
-     "detalle": "últimos 30 días"
+     "detalle": "últimos 30 días · mes sin faltas ✓"
     },
     {
      "pos": 6,
-     "pid": "0qk4eb312bw1tb",
-     "nombre": "Yair Carrera",
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
      "rango": "RAW",
      "valor": "1 asist.",
      "detalle": "últimos 30 días"
@@ -508,6 +508,14 @@
     },
     {
      "pos": 3,
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
+     "rango": "RAW",
+     "valor": "65 PM",
+     "detalle": "★ 0 de 3"
+    },
+    {
+     "pos": 4,
      "pid": "1rc6og7042u9zb",
      "nombre": "Julio Cholan",
      "rango": "RAW",
@@ -515,23 +523,23 @@
      "detalle": "★ 1 de 3"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "pid": "1fjpb7z1rbgyq7",
      "nombre": "Riky Tirado",
      "rango": "RAW",
-     "valor": "50 PM",
-     "detalle": "★ 0 de 3"
-    },
-    {
-     "pos": 5,
-     "pid": "0qk4eb312bw1tb",
-     "nombre": "Yair Carrera",
-     "rango": "RAW",
-     "valor": "5 PM",
+     "valor": "60 PM",
      "detalle": "★ 0 de 3"
     },
     {
      "pos": 6,
+     "pid": "1m8vshz1y0ng07",
+     "nombre": "Keyler Carrera",
+     "rango": "RAW",
+     "valor": "55 PM",
+     "detalle": "★ 0 de 3"
+    },
+    {
+     "pos": 7,
      "pid": "1gu4i811slw5q9",
      "nombre": "Jhon  Olano",
      "rango": "RAW",
@@ -539,7 +547,7 @@
      "detalle": "★ 0 de 3"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "pid": "1ul2zbk07bqkuo",
      "nombre": "Nilson Sánchez",
      "rango": "RAW",
@@ -547,7 +555,7 @@
      "detalle": "★ 0 de 3"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "pid": "1l391j81wv0p1g",
      "nombre": "Jhanpol Carrera",
      "rango": "RAW",
