@@ -1409,8 +1409,6 @@ h1,h2,h3{text-wrap:balance}
 html.ap .pv:not(.pv-wait)::after{content:"";position:absolute;inset:0;border-radius:24px;padding:2px;pointer-events:none;z-index:3;background:conic-gradient(from var(--ang),transparent 0 60%,rgba(217,70,239,.18) 70%,#d946ef 86%,#fbe8ff 95%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:pvBeam 6s linear infinite}
 @keyframes pvBeam{to{--ang:360deg}}
 /* el rango: destello metálico que cruza la insignia */
-.pv:not(.pv-wait) .pm-rank{position:relative;overflow:hidden}
-.pv:not(.pv-wait) .pm-rank::after{content:"";position:absolute;top:0;bottom:0;left:0;width:38%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:translateX(-160%) skewX(-20deg);animation:pvRankShine 3.8s ease-in-out infinite;pointer-events:none}
 @keyframes pvRankShine{0%,55%{transform:translateX(-160%) skewX(-20deg)}100%{transform:translateX(380%) skewX(-20deg)}}
 
 /* ═══ Auditoría · Fase 1 ═══ */
@@ -1518,7 +1516,6 @@ a.state-btn{text-decoration:none}
 .c-stars .st-sheen{animation-duration:9s!important}
 .c-stars .spark-anim{animation-duration:4s!important}
 html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
-.pv:not(.pv-wait) .pm-rank::after{animation-duration:8s!important}
 .rk-streak .pz svg{animation-duration:3.4s!important}
 /* estados: skeletons con la forma real y estado parcial */
 .sk-pred{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:end}
@@ -2739,7 +2736,7 @@ function renderPredator(){
     <div class="pw-prog"><div class="pw-pips" aria-hidden="true">${pips}</div><span>${c?`MÁS CERCA: ${esc(c.nombre)} · ${n}/3`:"SIN COMBATES REGISTRADOS"}</span></div></div></div>`;return;}
   box.innerHTML=`<div class="pv"><div class="pv-glow"></div><div class="pv-sweep"></div><div class="pv-embers" aria-hidden="true">${[...Array(9)].map((_,i)=>`<i style="--x:${6+i*10.6}%;--t:${5.6+(i*7%5)*.7}s;--d:${(i*1.3)%6}s;--dx:${(i%2?1:-1)*(8+i*3%18)}px;--s:${3+i%3}px"></i>`).join("")}</div>
   <div class="pv-head">${PV_MASK}<div><span class="pv-tag">PREDATOR DEL MES</span><div class="pv-sub">ÉLITE ABSOLUTA</div></div></div>
-  <div class="pv-ava"><span class="pv-orbit" aria-hidden="true"></span><span class="pv-ret" aria-hidden="true"><u></u><u></u><u></u><u></u></span><i></i><b>${esc(ini(w.nombre))}</b></div>
+  <div class="pv-ava"><i></i><b>${esc(ini(w.nombre))}</b></div>
   <div class="pv-info"><h2>${esc(w.nombre)}</h2><div class="pm-rank"><i>♛</i><div><b>${esc(w.rango)}</b><small>RANGO ACTUAL</small></div></div><div class="pv-rec">${w.record.v}V · ${w.record.e}E · ${w.record.d}D</div>
   <div class="pv-stats"><div><b>${w.record.pct}%</b><small>Victorias</small></div><div><b>${w.record.total}</b><small>Combates</small></div><div><b>${w.racha}🔥</b><small>Racha</small></div></div></div></div>`;
 }
@@ -3677,17 +3674,6 @@ html .hero .hero-stamp:hover{border:0}
 /* 1 · latido: el fondo pulsa en doble golpe, como un corazón */
 #predatorBox .pv:not(.pv-wait) .pv-glow{animation:pvHeart 3.6s ease-in-out infinite!important}
 @keyframes pvHeart{0%,100%{opacity:.6;transform:scale(1)}10%{opacity:1;transform:scale(1.045)}20%{opacity:.72;transform:scale(1.01)}30%{opacity:1;transform:scale(1.055)}50%{opacity:.6;transform:scale(1)}}
-/* 2 · cometa de luz que orbita el avatar */
-#predatorBox .pv-orbit{position:absolute;inset:-7px;border-radius:50%;pointer-events:none;background:conic-gradient(from 0deg,transparent 0 60%,rgba(217,70,239,.5) 88%,#fff 99.2%,transparent 100%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));animation:pvOrbit 3.4s linear infinite!important;will-change:transform}
-@keyframes pvOrbit{to{transform:rotate(360deg)}}
-/* 3 · mira de cacería: cuatro esquinas rojas que se cierran sobre el avatar */
-#predatorBox .pv-ret{position:absolute;inset:-26px;pointer-events:none;animation:pvLock 5.2s cubic-bezier(.2,.9,.2,1) infinite!important}
-#predatorBox .pv-ret u{position:absolute;width:16px;height:16px;border:2px solid var(--blood-hi,#e4574f)}
-#predatorBox .pv-ret u:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}
-#predatorBox .pv-ret u:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}
-#predatorBox .pv-ret u:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}
-#predatorBox .pv-ret u:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
-@keyframes pvLock{0%{opacity:0;transform:scale(1.3)}10%{opacity:1}20%{opacity:1;transform:scale(1)}60%{opacity:1;transform:scale(1)}72%{opacity:0;transform:scale(.96)}100%{opacity:0;transform:scale(1.3)}}
 /* 4 · el nombre: un destello metálico lo recorre */
 #predatorBox .pv:not(.pv-wait) .pv-info h2{background:linear-gradient(100deg,#fff 0%,#fff 38%,#f5c8ff 47%,#c084fc 52%,#fff 62%,#fff 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:pvName 5.4s linear infinite!important}
 @keyframes pvName{from{background-position:130% 0}to{background-position:-30% 0}}
@@ -3702,7 +3688,6 @@ html .hero .hero-stamp:hover{border:0}
 #predatorBox .pv-embers{display:block!important}
 #predatorBox .pv-embers i{animation:pvEmber var(--t) linear infinite!important;animation-delay:calc(var(--d)*-1)!important}
 html.ap #predatorBox .pv:not(.pv-wait)::after{animation:pvBeam 6s linear infinite!important}
-#predatorBox .pv:not(.pv-wait) .pm-rank::after{animation:pvRankShine 3.8s ease-in-out infinite!important}
 /* pausas: fuera de pantalla, pestaña oculta, modal abierto */
 #predator.is-off #predatorBox *,#predator.is-off #predatorBox *::before,#predator.is-off #predatorBox *::after,
 html.fx-off #predatorBox *,html.fx-off #predatorBox *::before,html.fx-off #predatorBox *::after,
@@ -3719,16 +3704,12 @@ html.modal-open #predator #predatorBox *,html.modal-open #predator #predatorBox 
 #predatorBox .pv-tag::after{content:"";position:absolute;top:0;bottom:0;left:0;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-170%) skewX(-20deg);animation:pvRankShine 4.2s ease-in-out infinite!important;pointer-events:none}
 #predatorBox .pv-sub{animation:pvSub 5.2s ease-in-out infinite!important}
 @keyframes pvSub{0%,100%{opacity:.55}50%{opacity:1}}
-#predatorBox .pv-stats>div:nth-child(1) b{animation:pvStat 6s ease-in-out infinite!important}
-#predatorBox .pv-stats>div:nth-child(2) b{animation:pvStat 6s ease-in-out 1.2s infinite!important}
-#predatorBox .pv-stats>div:nth-child(3) b{animation:pvStat 6s ease-in-out 2.4s infinite!important}
-@keyframes pvStat{0%,26%,100%{transform:scale(1);color:#f3e8ff}10%{transform:scale(1.1);color:#fff}}
 /* Predator: trono vacante */
 #predatorBox .pv-wait .pv-glow{animation:pvBreath 6s ease-in-out infinite!important}
 #predatorBox .pv-wait .pw-crown{animation:pwFloat 4.5s ease-in-out infinite!important}
-#predator.is-off #predatorBox .pv-tag::after,#predator.is-off #predatorBox .pv-sub,#predator.is-off #predatorBox .pv-stats b,
-html.fx-off #predatorBox .pv-tag::after,html.fx-off #predatorBox .pv-sub,html.fx-off #predatorBox .pv-stats b,
-html.modal-open #predator #predatorBox .pv-tag::after,html.modal-open #predator #predatorBox .pv-sub,html.modal-open #predator #predatorBox .pv-stats b{animation-play-state:paused!important}
+#predator.is-off #predatorBox .pv-tag::after,#predator.is-off #predatorBox .pv-sub,
+html.fx-off #predatorBox .pv-tag::after,html.fx-off #predatorBox .pv-sub,
+html.modal-open #predator #predatorBox .pv-tag::after,html.modal-open #predator #predatorBox .pv-sub{animation-play-state:paused!important}
 </style>
 </body>
 </html>
