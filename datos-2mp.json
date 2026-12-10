@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-10T03:17:27.833Z",
+ "generado": "2026-12-10T23:44:59.448Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1136,8 +1136,37 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1796946278866,
+   "tipo": "merito",
+   "texto": "Yair +1",
+   "nombre": "Yair Carrera",
+   "pts": 1
+  },
+  {
+   "t": 1796946290128,
+   "tipo": "merito",
+   "texto": "Yair −1",
+   "nombre": "Yair Carrera",
+   "pts": -1
+  }
+ ],
  "novedades": [
+  {
+   "t": 1796946290128,
+   "tipo": "merito",
+   "texto": "Yair −1",
+   "nombre": "Yair Carrera",
+   "pts": -1
+  },
+  {
+   "t": 1796946278866,
+   "tipo": "merito",
+   "texto": "Yair +1",
+   "nombre": "Yair Carrera",
+   "pts": 1
+  },
   {
    "t": 1796872643299,
    "tipo": "miembro",
@@ -1327,16 +1356,6 @@
    "t": 1794678875292,
    "tipo": "cartelera",
    "texto": "Sparring programado: Esnayder Jhair Pérez vs Paris Santiago Castillo Caruajulca"
-  },
-  {
-   "t": 1794678875292,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Ever Jhanpol Carrera Portal vs JULIO SMITH CHOLAN CARRERA"
-  },
-  {
-   "t": 1794263356121,
-   "tipo": "inicio",
-   "texto": "Primera exportación"
   }
  ]
 }
