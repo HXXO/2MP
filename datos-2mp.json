@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-10T03:17:23.299Z",
+ "generado": "2026-12-10T03:17:27.833Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1136,18 +1136,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1796872643299,
-   "tipo": "miembro",
-   "texto": "Entrenador: Alexander Velazquez"
-  },
-  {
-   "t": 1796872643299,
-   "tipo": "miembro",
-   "texto": "Entrenador: HAROLD OSPINO"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1796872643299,
