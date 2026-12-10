@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-10T23:44:59.448Z",
+ "generado": "2026-12-10T23:45:03.616Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1136,22 +1136,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1796946278866,
-   "tipo": "merito",
-   "texto": "Yair +1",
-   "nombre": "Yair Carrera",
-   "pts": 1
-  },
-  {
-   "t": 1796946290128,
-   "tipo": "merito",
-   "texto": "Yair −1",
-   "nombre": "Yair Carrera",
-   "pts": -1
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1796946290128,
