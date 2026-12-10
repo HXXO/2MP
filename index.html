@@ -9,7 +9,15 @@
 <meta property="og:title" content="2MP · Too Much Power Group">
 <meta property="og:description" content="Sé el estándar. Hunt or be Hunted.">
 <meta property="og:locale" content="es_PE">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="2MP · Too Much Power Group">
+<meta property="og:url" content="https://hxxo.github.io/2MP/">
+<meta property="og:image" content="https://hxxo.github.io/2MP/og-2mp.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logotipo dorado de 2MP, Too Much Power Group, con el lema Hunt or be Hunted">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hxxo.github.io/2MP/og-2mp.png">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
@@ -18,6 +26,9 @@
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://api.github.com https://fonts.googleapis.com https://fonts.gstatic.com data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
 <title>2MP · TOO MUCH POWER</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23070709'/%3E%3Cpath%20fill='%23d4a94e'%20transform='translate(32%2032)%20scale(.0907)%20translate(-877%20-620)'%20d='M629,425%20L815,425%20L877,493%20L939,425%20L1125,425%20L1125,815%20L953,815%20L953,637%20L877,709%20L801,637%20L801,815%20L629,815%20Z'/%3E%3C/svg%3E" type="image/svg+xml" sizes="any">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -25,7 +36,7 @@
 :root{--void: #070709;--void-2: #101014;--void-3: #17171d;--gold: #d4a94e;--gold-hi: #f2d68a;--gold-deep: #8a6a25;--blood: #c83232;--blood-hi: #e4574f;--steel: #78aae6;--victory: #57c785;--amber: #e2a63d;--violet: #a855f7;--violet-hi: #c084fc;--violet-deep: #7c3aed;--ink: #f2ede2;--muted: #a29a8b;--f-display: 'Bebas Neue',Impact,sans-serif;--f-ui: 'Manrope',system-ui,sans-serif;--f-mono: 'Space Mono',ui-monospace,monospace;--e-out: cubic-bezier(.22,.68,.32,1);--e-spring: cubic-bezier(.2,1.2,.4,1);--d-fast: .25s;--d-mid: .5s;--r-sm: 8px;--r-md: 14px;--r-lg: 20px;--r-pill: 999px}
 *{box-sizing: border-box;margin: 0;padding: 0}
 html{scroll-behavior: smooth;-webkit-font-smoothing: antialiased}
-body{background: var(--void);color: var(--ink);font-family: var(--f-ui);min-height: 100vh;overflow-x: hidden}
+body{background: var(--void);color: var(--ink);font-family: var(--f-ui);min-height: 100vh;min-height: 100svh;overflow-x: hidden}
 body::before{content: "";position: fixed;inset: 0;background: radial-gradient(ellipse 80% 40% at 50% -10%,rgba(212,169,78,.07),transparent 60%),radial-gradient(ellipse 60% 30% at 90% 100%,rgba(168,85,247,.04),transparent 55%);pointer-events: none;z-index: 0}
 :focus-visible{outline: 2px solid var(--gold);outline-offset: 3px}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
@@ -48,7 +59,7 @@ body::before{content: "";position: fixed;inset: 0;background: radial-gradient(el
 .nav-hamburger.open span:nth-child(1){transform: translateY(7px) rotate(45deg)}
 .nav-hamburger.open span:nth-child(2){opacity: 0}
 .nav-hamburger.open span:nth-child(3){transform: translateY(-7px) rotate(-45deg)}
-.settings-menu{position: fixed;top: 62px;right: 20px;z-index: 150;min-width: 260px;padding: 8px;background: linear-gradient(180deg,rgba(27,27,33,.98),rgba(12,12,16,.99));backdrop-filter: blur(20px);border: 1px solid rgba(212,169,78,.25);border-radius: var(--r-md);box-shadow: 0 30px 70px -25px rgba(0,0,0,.9);display: none;flex-direction: column;gap: 4px;animation: menuFade .25s var(--e-out)}
+.settings-menu{position: fixed;top: var(--nav-h);right: 20px;z-index: 150;min-width: 260px;padding: 8px;background: linear-gradient(180deg,rgba(27,27,33,.98),rgba(12,12,16,.99));backdrop-filter: blur(20px);border: 1px solid rgba(212,169,78,.25);border-radius: var(--r-md);box-shadow: 0 30px 70px -25px rgba(0,0,0,.9);display: none;flex-direction: column;gap: 4px;animation: menuFade .25s var(--e-out)}
 .settings-menu.show{display: flex}
 @keyframes menuFade{from{opacity: 0;transform: translateY(-8px)}}
 .settings-item{padding: 12px 14px;border-radius: var(--r-sm);background: transparent;border: 1px solid transparent;color: var(--ink);font-size: 12px;font-weight: 600;cursor: pointer;text-align: left;display: flex;align-items: center;gap: 12px;transition: color var(--t-hover) var(--e-out),background-color var(--t-hover) var(--e-out),border-color var(--t-hover) var(--e-out),box-shadow var(--t-hover) var(--e-out),transform var(--t-hover) var(--e-out),opacity var(--t-hover) var(--e-out);min-height: 44px;width: 100%}
@@ -57,20 +68,16 @@ body::before{content: "";position: fixed;inset: 0;background: radial-gradient(el
 .settings-item small{display: block;font-size: var(--fs-1);color: var(--muted);margin-top: 2px}
 .settings-sep{height: 1px;background: rgba(242,237,226,.08);margin: 4px 0}
 .settings-label{padding: 10px 14px 4px;font-family: var(--f-mono);font-size: var(--fs-1);letter-spacing: var(--ls-label);color: var(--muted);text-transform: uppercase}
-.hero{position: relative;min-height: 100vh;padding: 140px 0 80px;display: flex;flex-direction: column;align-items: center;justify-content: center;overflow: hidden}
+.hero{position: relative;min-height: 100vh;min-height: 100svh;padding: 140px 0 80px;display: flex;flex-direction: column;align-items: center;justify-content: center;overflow: hidden}
 .hero-particles{position: absolute;inset: 0;pointer-events: none;z-index: 1}
 .hero-content{position: relative;z-index: 10;text-align: center;max-width: 900px;padding: 0 24px}
 .hero-logo{width: clamp(180px,28vw,320px);margin: 0 auto 32px;color: var(--gold);filter: drop-shadow(0 0 40px rgba(212,169,78,.3));}
 .hero-title{font-family: var(--f-display);font-size: clamp(52px,9vw,120px);line-height: .95;letter-spacing: .03em;background: linear-gradient(115deg,#8a6a25 0%,#f6dd9a 35%,#d4a94e 55%,#f2d68a 70%,#7a581f 100%);background-size: 100% 100%;-webkit-background-clip: text;background-clip: text;-webkit-text-fill-color: transparent;}
 @keyframes goldShimmer{0%,100%{background-position: 0% 0}50%{background-position: 100% 0}}
-.hero-subtitle{font-size: clamp(14px,1.6vw,17px);font-weight: 400;line-height: 1.7;color: var(--muted);max-width: 480px;margin: 20px auto 0;letter-spacing: .04em}
-@keyframes fadeUp{from{opacity: 0;transform: translateY(20px);filter: blur(5px)}to{opacity: 1;transform: translateY(0);filter: blur(0)}}
 .hero-stats{display: grid;grid-template-columns: repeat(3,1fr);gap: 12px;max-width: 640px;margin: 48px auto 0;width: 100%;}
 .hero-stat{padding: 24px 16px;border-radius: var(--r-md);background: linear-gradient(160deg,rgba(212,169,78,.06),rgba(16,16,20,.9));border: 1px solid rgba(212,169,78,.15);text-align: center;position: relative;overflow: hidden;transition: color var(--t-mid) var(--e-out),background-color var(--t-mid) var(--e-out),border-color var(--t-mid) var(--e-out),box-shadow var(--t-mid) var(--e-out),transform var(--t-mid) var(--e-out),opacity var(--t-mid) var(--e-out)}
 .hero-stat:hover{border-color: rgba(212,169,78,.35);transform: translateY(-2px)}
 .hero-stat::before{content: "";position: absolute;top: 0;left: 0;right: 0;height: 1px;background: linear-gradient(90deg,transparent,rgba(212,169,78,.4),transparent)}
-.hero-stat-icon{width: 36px;height: 36px;margin: 0 auto 10px;border-radius: var(--r-sm);display: grid;place-items: center;background: rgba(212,169,78,.12);color: var(--gold)}
-.hero-stat-icon svg{width: 18px;height: 18px;fill: none;stroke: currentColor;stroke-width: 2;stroke-linecap: round;stroke-linejoin: round}
 .hero-stat b{display: block;font-family: var(--f-display);font-size: clamp(36px,5vw,52px);line-height: 1;color: var(--gold-hi);letter-spacing: .02em;font-variant-numeric: tabular-nums}
 .hero-stat span{display: block;font-family: var(--f-mono);font-size: var(--fs-1);font-weight: 700;letter-spacing: var(--ls-label);color: var(--muted);margin-top: 8px;text-transform: uppercase}
 section{padding: 80px 0;position: relative;z-index: 2}
@@ -255,10 +262,10 @@ footer p{font-family: var(--f-mono);font-size: var(--fs-1);letter-spacing: var(-
 @media (max-width: 900px){.predator-ranking{grid-template-columns: 1fr;gap: 12px}
 .pred-card{order: initial !important;min-height: 0 !important}}
 @media (max-width: 768px){.nav-links{display: none}
-.nav-links.open{display: flex;position: fixed;top: 62px;left: 0;right: 0;background: rgba(7,7,9,.98);backdrop-filter: blur(20px);flex-direction: column;padding: 20px;border-top: 1px solid rgba(212,169,78,.15);gap: 6px;animation: menuFade .3s var(--e-out)}
+.nav-links.open{display: flex;position: fixed;top: var(--nav-h);left: 0;right: 0;background: rgba(7,7,9,.98);backdrop-filter: blur(20px);flex-direction: column;padding: 20px;border-top: 1px solid rgba(212,169,78,.15);gap: 6px;animation: menuFade .3s var(--e-out)}
 .nav-link{justify-content: flex-start;width: 100%;padding: 14px}
 .nav-hamburger{display: flex}
-.settings-menu{right: 12px;top: 58px;min-width: 240px}
+.settings-menu{right: 12px;top: var(--nav-h);min-width: 240px}
 .hero{padding: 120px 0 60px}
 .hero-stats{grid-template-columns: 1fr;gap: 10px}
 section{padding: 60px 0}
@@ -271,7 +278,7 @@ section{padding: 60px 0}
 .rank-val{font-size: 22px}
 .wrap{padding: 0 16px}
 .modal-box{padding: 24px 20px}
-.toasts{right: 12px;left: 12px;max-width: none;top: 68px}
+.toasts{right: 12px;left: 12px;max-width: none;top: calc(var(--nav-h) + 8px)}
 .compare-grid{grid-template-columns: 1fr;gap: 12px}
 .compare-vs{font-size: 28px}}
 @media (max-width: 480px){.roster{grid-template-columns: 1fr 1fr}
@@ -281,7 +288,7 @@ section{padding: 60px 0}
 .rank-tabs{gap: 4px}
 .rank-tab{padding: 8px 12px;font-size: var(--fs-1);min-height: 36px}}
 @media (max-width: 360px){.roster{grid-template-columns: 1fr}
-.nav-logo{width: 56px}}
+}
 button,.nav-link,.rank-tab,.whatsapp-box,.member-card,.pred-card,.rank-row{min-height: 44px}
 ::-webkit-scrollbar{width: 8px;height: 8px}
 ::-webkit-scrollbar-track{background: var(--void)}
@@ -448,12 +455,11 @@ button,.nav-link,.rank-tab,.whatsapp-box,.member-card,.pred-card,.rank-row{min-h
 @media(max-width:900px){.nav{padding:6px 0}
 .nav.shrink{padding:4px 0}
 .nav-inner{padding:0 12px;gap:10px}
-.nav-logo,.nav.shrink .nav-logo{width:34px}
 .nav-title{font-size:10px;letter-spacing:var(--ls-label);line-height:1.25}
 .nav-settings-btn{margin-left:auto;width:40px;height:40px;min-height:40px;padding:0;font-size:16px}
 .nav-hamburger{width:40px;height:40px;min-height:40px}
-.nav-links.open{top:52px}
-.settings-menu{top:52px;max-height:72vh;overflow-y:auto}
+.nav-links.open{top:var(--nav-h)}
+.settings-menu{top:var(--nav-h);max-height:72vh;overflow-y:auto}
 .hero{padding-top:84px}}
 @media(max-width:640px){.wrap{padding-left:18px;padding-right:18px}
 section.wrap{padding-top:64px;padding-bottom:64px}
@@ -470,15 +476,15 @@ section.wrap{padding-top:64px;padding-bottom:64px}
 @keyframes pvSweep{0%,35%{transform:translateX(0) skewX(-16deg);opacity:0}48%{opacity:1}78%{opacity:1}92%,100%{transform:translateX(280%) skewX(-16deg);opacity:0}}
 .pv-stats{margin-top:12px}
 .nav-logo{height:auto;aspect-ratio:1372/390;flex-shrink:0}
-@media(max-width:900px){.nav{padding:0;height:60px;display:flex;align-items:center}
+@media(max-width:900px){.nav{padding:0;height:var(--nav-h);display:flex;align-items:center}
 .nav.shrink{padding:0;height:56px}
 .nav-inner{width:100%;padding:0 14px;gap:12px}
 .nav-logo,.nav.shrink .nav-logo{width:88px}
 .nav-title{font-size:12px;letter-spacing:var(--ls-label)}
 .nav-settings-btn,.nav-hamburger{width:44px;height:44px;min-height:44px}
 .nav-settings-btn{font-size:18px}
-.nav-links.open{top:60px}
-.settings-menu{top:64px}
+.nav-links.open{top:var(--nav-h)}
+.settings-menu{top:calc(var(--nav-h) + 4px)}
 .hero{padding-top:104px}}
 .fx-card[data-main]{cursor:pointer}
 .fx-hint{grid-column:1/-1;text-align:center;font:800 10px var(--f-mono);letter-spacing:.22em;color:var(--gold-hi);opacity:.85;animation:hintPulse 2.4s ease-in-out infinite}
@@ -999,52 +1005,24 @@ html.modal-open :is(header.hero,section,footer,.cta-section,.quote-section) *,ht
 .pw-crown{animation-duration:9s}
 .pv-glow{animation-duration:11s}
 @media(hover:hover) and (pointer:fine){#rosterGrid .member-card,.rank-row,.fx-card{animation-duration:var(--t-reveal)!important;animation-timing-function:var(--e-soft)!important}}
-.hero-logo,.hero-title,.hero-subtitle,.hero-stats,.hero-stat{animation:none!important}
+.hero-logo,.hero-title,.hero-stats,.hero-stat{animation:none!important}
 .hero-title{background-size:100% 100%}
 .hero-particles{overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
   background:radial-gradient(ellipse 115% 90% at 50% 38%,transparent 52%,rgba(7,7,9,.78))}
 .hx-aurora{position:absolute;width:90vmax;height:90vmax;border-radius:50%;pointer-events:none;will-change:transform}
 .hx-aurora.a1{left:-38vmax;top:-34vmax;background:radial-gradient(circle,rgba(212,169,78,.2),transparent 62%);animation:hxDriftA 72s ease-in-out infinite alternate}
-.hx-aurora.a2{right:-42vmax;top:4vmax;background:radial-gradient(circle,rgba(168,85,247,.17),transparent 62%);animation:hxDriftB 90s ease-in-out infinite alternate}
 @keyframes hxDriftA{to{transform:translate3d(24vmax,14vmax,0) scale(1.12)}}
-@keyframes hxDriftB{to{transform:translate3d(-22vmax,-8vmax,0) scale(1.1)}}
-.hx-spot{position:absolute;top:-8%;width:36vmax;height:112%;pointer-events:none;transform-origin:50% 0;
-  background:radial-gradient(ellipse 50% 100% at 50% 0,rgba(242,214,138,.17),transparent 100%)}
-.hx-spot.s1{left:16%;margin-left:-18vmax;transform:rotate(-18deg);animation:hxSwayA 44s ease-in-out infinite alternate}
-.hx-spot.s2{right:16%;margin-right:-18vmax;transform:rotate(18deg);animation:hxSwayB 56s ease-in-out infinite alternate;
-  background:radial-gradient(ellipse 50% 100% at 50% 0,rgba(192,132,252,.15),transparent 100%)}
-@keyframes hxSwayA{to{transform:rotate(-5deg)}}
-@keyframes hxSwayB{to{transform:rotate(5deg)}}
 .hx-pulse{position:absolute;left:50%;top:calc(clamp(180px,28vw,320px)*.142);width:0;height:0;z-index:-1;pointer-events:none;
   --wd:min(max(120vw,1200px),1800px)}
 .hx-pulse::before{content:"";position:absolute;left:-200px;top:-200px;width:400px;height:400px;border-radius:50%;
   background:radial-gradient(circle,rgba(212,169,78,.2),transparent 66%);animation:hxBreath 14s ease-in-out infinite}
 @keyframes hxBreath{50%{opacity:.4}}
-.hx-pulse b{position:absolute;left:0;top:0;width:var(--s);aspect-ratio:1;border-radius:50%;
-  border:1px solid rgba(212,169,78,var(--a));transform:translate(-50%,-50%);animation:hxRing 26s ease-in-out infinite}
-.hx-pulse b.r1{--s:min(66vw,390px);--a:.17}
-.hx-pulse b.r2{--s:min(104vw,640px);--a:.11;animation-duration:32s;animation-delay:-8s}
-.hx-pulse b.r3{--s:min(146vw,900px);--a:.07;animation-duration:40s;animation-delay:-16s}
-@keyframes hxRing{50%{transform:translate(-50%,-50%) scale(1.04)}}
-.hx-pulse i{position:absolute;left:0;top:0;width:var(--wd);aspect-ratio:1;margin:calc(var(--wd)/-2) 0 0 calc(var(--wd)/-2);
-  border-radius:50%;border:1px solid rgba(242,214,138,.34);opacity:0;transform:scale(.1);
-  animation:hxWave 30s cubic-bezier(.3,.4,.4,1) infinite}
-.hx-pulse i:nth-of-type(2){animation-delay:15s}
-@keyframes hxWave{0%{opacity:0;transform:scale(.1)}8%{opacity:.5}60%{opacity:.16}100%{opacity:0;transform:scale(1)}}
-.hx-floor2{position:absolute;left:-20%;right:-20%;bottom:-36%;height:62%;border-radius:50%;pointer-events:none;
-  background:radial-gradient(ellipse at 50% 30%,rgba(212,169,78,.22),transparent 65%);animation:hxFloorGlow 16s ease-in-out infinite}
-@keyframes hxFloorGlow{50%{opacity:.5;transform:scaleX(1.07)}}
 .hx-horizon{position:absolute;left:0;right:0;bottom:0;height:1px;overflow:hidden;
   background:linear-gradient(90deg,transparent,rgba(212,169,78,.3),transparent)}
 .hx-horizon i{position:absolute;top:0;left:-30%;width:30%;height:1px;
   background:linear-gradient(90deg,transparent,#fff3c4,transparent);animation:hxGlint 24s cubic-bezier(.5,0,.3,1) 3s infinite}
 @keyframes hxGlint{0%{transform:translateX(0)}100%{transform:translateX(450%)}}
-@media(max-width:768px),(pointer:coarse){.hx-pulse b.r3{display:none}
-.hx-pulse i{animation-duration:36s}
-.hx-pulse i:nth-of-type(2){animation-delay:18s}
-.hx-spot.s1{animation-duration:52s}
-.hx-spot.s2{animation-duration:66s}}
 .hero-num{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:4px 8px}
 .hero-plus{font-style:normal;font-family:var(--f-display);font-size:clamp(20px,3.4vw,28px);line-height:1;letter-spacing:.04em;color:var(--steel);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hero-plus[hidden]{display:none}
@@ -1296,19 +1274,10 @@ html.ms-lock{overflow:hidden}
 @keyframes heroIn{from{opacity:0;transform:translate3d(0,18px,0)}to{opacity:1;transform:none}}
 .hero .hero-logo{animation:heroIn 1.5s var(--e-out) .1s both!important}
 .hero .hero-title{animation:heroIn 1.3s var(--e-out) .35s both!important}
-.hero .hero-subtitle{animation:heroIn 1.2s var(--e-out) .7s both!important}
 .hero .hero-stats{animation:heroIn 1.2s var(--e-out) 1s both!important}
-.hx-pulse b,.hx-pulse i{display:none!important}
 .hx-pulse::before{animation:hxBreath 9s ease-in-out infinite}
 @keyframes hvDriftA{to{transform:translate3d(14vmax,8vmax,0)}}
-@keyframes hvDriftB{to{transform:translate3d(-14vmax,-6vmax,0)}}
 .hx-aurora.a1{animation:hvDriftA 80s ease-in-out infinite alternate!important}
-.hx-aurora.a2{animation:hvDriftB 96s ease-in-out infinite alternate!important}
-@keyframes hvBreath{from{opacity:.5}to{opacity:1}}
-.hx-spot.s1{animation:hvBreath 11s ease-in-out infinite alternate!important}
-.hx-spot.s2{animation:hvBreath 14s ease-in-out -5s infinite alternate!important}
-@keyframes hvFloor{50%{opacity:.5}}
-.hx-floor2{animation:hvFloor 12s ease-in-out infinite!important}
 .hx-horizon i{animation-duration:30s!important}
 .hv-motes{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .hv-motes i{position:absolute;left:var(--x);bottom:-12px;width:var(--s);height:var(--s);border-radius:50%;background:#f6dd9a;box-shadow:0 0 8px 1px rgba(242,214,138,.7);opacity:0;will-change:transform,opacity;animation:hvRise var(--t) linear var(--o) infinite}
@@ -1334,8 +1303,6 @@ html.ms-lock{overflow:hidden}
 @media(max-width:768px){
 .hero .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:100%;margin-top:32px}
 .hero .hero-stat{min-height:0;padding:14px 6px 12px;justify-content:flex-start}
-.hero .hero-stat-icon{width:28px;height:28px;margin-bottom:8px;border-radius:8px}
-.hero .hero-stat-icon svg{width:15px;height:15px}
 .hero .hero-stat b{font-size:clamp(28px,8.6vw,38px)}
 .hero .hero-num{flex-wrap:nowrap;gap:2px 4px}
 .hero .hero-plus{font-size:clamp(14px,4.4vw,18px)}
@@ -1392,7 +1359,7 @@ html .sp-chip{letter-spacing:.06em}
 .f3-h2h small{display:block;font:700 11px var(--f-mono);letter-spacing:.2em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
 .f3-h2h b{font:400 26px var(--f-display);letter-spacing:.06em;color:var(--gold-hi)}
 .f3-h2h span{display:block;margin-top:6px;font:600 12px var(--f-ui);color:var(--muted)}
-section[id]{scroll-margin-top:58px}
+section[id]{scroll-margin-top:calc(var(--nav-h) - 2px)}
 button,a,.rf-chip,.rank-tab{touch-action:manipulation}
 h1,h2,h3{text-wrap:balance}
 @media(prefers-reduced-motion:reduce){.f3-ics,.rh-share{transition:none}}
@@ -1400,7 +1367,7 @@ h1,h2,h3{text-wrap:balance}
 
 /* ═══ PREDATOR DEL MES · rayo en el borde, brasas violetas y destello en el rango ═══ */
 .pv-sweep{display:none!important}
-.pv-glow{animation:none!important;opacity:.85}
+.pv-glow{opacity:.85}
 .pv-embers{position:absolute;inset:0;overflow:hidden;border-radius:24px;pointer-events:none;z-index:0}
 .pv-embers i{position:absolute;bottom:-8px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#fff 0,#f0abfc 45%,#a855f7 100%);opacity:0;animation:pvEmber var(--t) linear infinite;animation-delay:calc(var(--d)*-1);will-change:transform,opacity}
 @keyframes pvEmber{0%{transform:translate3d(0,0,0) scale(.6);opacity:0}12%{opacity:.95}70%{opacity:.7}100%{transform:translate3d(var(--dx),-280px,0) scale(1);opacity:0}}
@@ -1464,7 +1431,7 @@ section.wrap:has(> .section-head + #activitySection)::before{content:"";position
 /* ═══ Pasada UI/UX · jerarquía, micro-texto, motion calmado, estados y profundidad ═══ */
 .nav-settings-btn svg,.settings-item>span svg{display:block;width:18px;height:18px}
 @media(min-width:769px) and (max-width:1099px){.nav-xl{display:none!important}}
-h1,h2,.hero-subtitle,.cta-title,.quote-text{text-wrap:balance}
+h1,h2,.cta-title,.quote-text{text-wrap:balance}
 .cta-text,.state-box p,.quote-author{text-wrap:pretty}
 .cta-text{line-height:1.6}
 /* micro-texto: suelo de 11px (10px solo en rótulos internos de insignias) */
@@ -1473,7 +1440,8 @@ h1,h2,.hero-subtitle,.cta-title,.quote-text{text-wrap:balance}
 .st-r small{font-size:clamp(10px,2.1vw,11px)!important}
 /* jerarquía de secciones */
 #calendario .section-title,#resultados .section-title,#roster>.section-head .section-title{font-size:clamp(30px,4.6vw,46px)}
-#cartelera .section-title::after,#rankings .section-title::after{content:"";display:block;width:56px;height:2px;margin-top:12px;background:linear-gradient(90deg,var(--gold),transparent)}
+.section-title::after{content:"";display:block;width:56px;height:2px;margin-top:12px;background:linear-gradient(90deg,var(--gold),transparent)}
+.section-title.sub::after{width:36px;margin-top:10px}
 .section-title.sub{font-size:clamp(24px,3.4vw,32px);color:var(--steel)}
 /* portada: Visitas pesa menos que Miembros; tarjetas más bajas; grano estático */
 .hero-stat{min-height:148px}
@@ -1527,9 +1495,13 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
 .sk-fx .sk:nth-child(2){height:48px}
 @media(max-width:900px){.sk-pred{grid-template-columns:1fr}.sk-pred .sk:nth-child(n){height:120px}}
 @media(min-width:600px){.roster:has(>.member-card:nth-child(-n+3):last-child){grid-template-columns:repeat(auto-fit,minmax(220px,260px));justify-content:center}}
+/* accesibilidad: enlace para saltar al contenido (visible solo con foco de teclado) */
+.skip-link{position:fixed;top:8px;left:8px;z-index:300;padding:12px 18px;border-radius:var(--r-sm);background:var(--gold);color:var(--void);font:700 13px/1 var(--f-ui);text-decoration:none;transform:translateY(calc(-100% - 16px));transition:transform var(--d-fast) var(--e-out)}
+.skip-link:focus-visible{transform:none;outline:2px solid var(--ink);outline-offset:2px}
+#contenido:focus{outline:none}
 </style>
 </head>
-<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="mdDefs"><linearGradient id="g-bronce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c67f45"/><stop offset="1" stop-color="#b06a38"/></linearGradient><linearGradient id="g-plata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0ccd6"/><stop offset="1" stop-color="#a8b5c0"/></linearGradient><linearGradient id="g-oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d6d"><animate attributeName="stop-color" values="#ff4d6d;#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d" dur="4s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#ffd93d"><animate attributeName="stop-color" values="#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d;#ffd93d" dur="4s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4d96ff"><animate attributeName="stop-color" values="#4d96ff;#c77dff;#ff4d6d;#ffd93d;#6bcf7f;#4d96ff" dur="4s" repeatCount="indefinite"/></stop></linearGradient><linearGradient id="g-morada" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d4ff"/><stop offset=".35" stop-color="#c07df5"/><stop offset=".65" stop-color="#7a2bb8"/><stop offset="1" stop-color="#d9a6ff"/></linearGradient><linearGradient id="g-oro-holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24" spreadMethod="repeat"><stop offset="0" stop-color="#f4b92c"/><stop offset=".16" stop-color="#ffd95e"/><stop offset=".28" stop-color="#fff4be"/><stop offset=".4" stop-color="#ffb3d1"/><stop offset=".52" stop-color="#9fe3ff"/><stop offset=".64" stop-color="#d4b3ff"/><stop offset=".78" stop-color="#ffd95e"/><stop offset="1" stop-color="#f4b92c"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="24 24" dur="3.4s" repeatCount="indefinite"/></linearGradient></defs></svg>
+<body><a class="skip-link" href="#contenido">Saltar al contenido</a><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="mdDefs"><linearGradient id="g-bronce" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c67f45"/><stop offset="1" stop-color="#b06a38"/></linearGradient><linearGradient id="g-plata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0ccd6"/><stop offset="1" stop-color="#a8b5c0"/></linearGradient><linearGradient id="g-oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d6d"><animate attributeName="stop-color" values="#ff4d6d;#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d" dur="4s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#ffd93d"><animate attributeName="stop-color" values="#ffd93d;#6bcf7f;#4d96ff;#c77dff;#ff4d6d;#ffd93d" dur="4s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4d96ff"><animate attributeName="stop-color" values="#4d96ff;#c77dff;#ff4d6d;#ffd93d;#6bcf7f;#4d96ff" dur="4s" repeatCount="indefinite"/></stop></linearGradient><linearGradient id="g-morada" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d4ff"/><stop offset=".35" stop-color="#c07df5"/><stop offset=".65" stop-color="#7a2bb8"/><stop offset="1" stop-color="#d9a6ff"/></linearGradient><linearGradient id="g-oro-holo" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24" spreadMethod="repeat"><stop offset="0" stop-color="#f4b92c"/><stop offset=".16" stop-color="#ffd95e"/><stop offset=".28" stop-color="#fff4be"/><stop offset=".4" stop-color="#ffb3d1"/><stop offset=".52" stop-color="#9fe3ff"/><stop offset=".64" stop-color="#d4b3ff"/><stop offset=".78" stop-color="#ffd95e"/><stop offset="1" stop-color="#f4b92c"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="24 24" dur="3.4s" repeatCount="indefinite"/></linearGradient></defs></svg>
 
 <!-- SVG DEFS: Logo 2MP + Insignia Predator + Gradientes -->
 <svg style="display:none" aria-hidden="true">
@@ -1594,7 +1566,7 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
 </svg>
 
 <!-- ═══ NAV ═══ -->
-<nav class="nav" id="nav">
+<nav class="nav" id="nav" aria-label="Principal">
   <div class="nav-inner">
     <a href="#top" class="nav-brand" aria-label="2MP">
       <svg class="logo-svg nav-logo" aria-hidden="true"><use href="#sym-2mp"/></svg>
@@ -1607,9 +1579,9 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
       <a href="#resultados" class="nav-link" onclick="closeMenu()">Resultados</a>
       <a href="#rankings" class="nav-link" onclick="closeMenu()">Rankings</a>
       <a href="#roster" class="nav-link" onclick="closeMenu()">Roster</a>
-      <a href="#unete" class="nav-link" onclick="closeMenu()">Contacto</a>
+      <a href="#unete" class="nav-link" onclick="closeMenu()">Entrar</a>
     </div>
-    <button class="nav-settings-btn" id="btnSettings" type="button" aria-label="Ajustes" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+    <button class="nav-settings-btn" id="btnSettings" type="button" aria-label="Ajustes" aria-haspopup="menu" aria-expanded="false" aria-controls="settingsMenu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
     <button class="nav-hamburger" id="btnHamburger" type="button" aria-label="Menú" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -1617,46 +1589,49 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
 </nav>
 
 <!-- Settings menu -->
-<div class="settings-menu" id="settingsMenu" role="menu">
-  <div class="settings-label">OPCIONES</div>
-  <button class="settings-item" id="menuArena" type="button">
+<div class="settings-menu" id="settingsMenu" role="menu" aria-label="Ajustes">
+  <div class="settings-label" aria-hidden="true">OPCIONES</div>
+  <button class="settings-item" id="menuArena" type="button" role="menuitem">
     <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
     <div><strong>Modo Arena</strong><small>Pantalla completa</small></div>
   </button>
-  <div class="settings-sep"></div>
-  <div class="settings-label">HERRAMIENTAS</div>
-  <button class="settings-item" id="menuConsole" type="button">
+  <button class="settings-item" id="menuFx" type="button" role="menuitemcheckbox" aria-checked="false">
+    <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></span>
+    <div><strong>Pausar efectos</strong><small id="menuFxSub">Animaciones activas</small></div>
+  </button>
+  <div class="settings-sep" role="separator"></div>
+  <div class="settings-label" aria-hidden="true">HERRAMIENTAS</div>
+  <button class="settings-item" id="menuConsole" type="button" role="menuitem">
     <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
     <div><strong>Consola 2MP Control</strong><small>Herramienta completa · cifrada</small></div>
   </button>
-  <div class="settings-sep"></div>
-  <button class="settings-item" id="menuClear" type="button" style="color: var(--blood-hi);">
+  <div class="settings-sep" role="separator"></div>
+  <button class="settings-item" id="menuClear" type="button" role="menuitem" style="color: var(--blood-hi);">
     <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg></span>
     <div><strong>Borrar datos locales</strong></div>
   </button>
 </div>
+
+<main id="contenido" tabindex="-1">
 
 <!-- ═══ HERO ═══ -->
 <header class="hero" id="top">
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
   <div class="hero-content">
-    <div class="hx-pulse" aria-hidden="true"><b class="r1"></b><b class="r2"></b><b class="r3"></b><i></i><i></i></div>
+    <div class="hx-pulse" aria-hidden="true"></div>
     <svg class="logo-svg hero-logo" aria-hidden="true"><use href="#sym-2mp"/></svg>
     <h1 class="hero-title">Sé el <em>estándar</em>.</h1>
     <div class="hero-tag-wrap"><p class="hero-tag" aria-label="Hunt or be Hunted"><span class="t-hunt">Hunt</span><span class="t-or">or be</span><span class="t-hunted">Hunted</span></p></div>
-    <div class="hero-cta"><a class="hx-btn primary" href="#cartelera">Ver cartelera</a><a class="hx-btn ghost" href="#unete">Quiero entrar</a></div>
+    <div class="hero-cta"><a class="hx-btn primary" href="#cartelera">Ver cartelera</a><a class="hx-btn ghost" href="#unete">Entrar</a></div>
     <div class="hero-stats is-loading" id="heroStats">
       <div class="hero-stat">
-        <div class="hero-stat-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
         <div class="hero-num"><b data-stat="miembros">0</b><i class="hero-plus" id="heroPases" aria-label="Más 0 pases temporales esta semana">+<u data-stat="pases">0</u></i></div><span>Miembros</span>
       </div>
       <div class="hero-stat">
-        <div class="hero-stat-icon"><svg viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="M5 14l4 4"/><path d="M7 17l-3 3"/><path d="M3 19l2 2"/></svg></div>
         <b data-stat="combates">0</b><span>Combates programados</span>
       </div>
       <div class="hero-stat">
-        <div class="hero-stat-icon"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
         <b data-stat="visitas">0</b><span>Visitas</span>
       </div>
     </div>
@@ -1773,7 +1748,7 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
 <!-- ═══ CTA FINAL ═══ -->
 <section class="cta-section" id="unete">
   <div class="cta-tape" aria-hidden="true"><div class="tape t-a"><div class="tape-track"><div class="tp-g"><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i></div><div class="tp-g"><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i></div></div></div><div class="tape t-b"><div class="tape-track rev"><div class="tp-g"><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i></div><div class="tp-g"><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i><span class="tp-i"><svg class="logo-svg tp-logo"><use href="#sym-2mp"/></svg></span><i class="tp-dot"></i></div></div></div></div>
-  <h2 class="cta-title">¿Interesado en ser uno de los nuestros?</h2>
+  <h2 class="cta-title">¿Quieres entrar?</h2>
   <p class="cta-text">No todos son los indicados. Si crees que es tu lugar, habla con nuestro único contacto para que te brinde información.</p>
   <a class="whatsapp-box" id="waLink" href="https://wa.me/51904201016" target="_blank" rel="noopener">
     <div class="whatsapp-ic" aria-hidden="true">
@@ -1786,6 +1761,7 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
     </div>
   </a>
 </section>
+</main>
 
 <!-- ═══ FOOTER ═══ -->
 <footer>
@@ -1801,7 +1777,7 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
 </footer>
 
 <!-- ═══ MODAL ACCESO ADMIN ═══ -->
-<div class="modal" id="passwordModal" role="dialog" aria-modal="true">
+<div class="modal" id="passwordModal" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
   <div class="modal-box">
     <button class="modal-close" data-close="password" aria-label="Cerrar">✕</button>
     <h2 id="gateTitle">ACCESO ADMIN</h2>
@@ -1832,7 +1808,7 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
 </div>
 
 <!-- ═══ MODAL PERFIL ═══ -->
-<div class="modal" id="profileModal" role="dialog" aria-modal="true">
+<div class="modal" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="pfName">
   <div class="modal-box wide">
     <button class="modal-close" data-close="profile" aria-label="Cerrar">✕</button>
     <div id="profileContent"></div>
@@ -1840,10 +1816,10 @@ html.ap .pv:not(.pv-wait)::after{animation-duration:12s!important}
 </div>
 
 <!-- ═══ MODAL COMPARACIÓN ═══ -->
-<div class="modal" id="compareModal" role="dialog" aria-modal="true">
+<div class="modal" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="cmpTitle">
   <div class="modal-box wide">
     <button class="modal-close" data-close="compare" aria-label="Cerrar">✕</button>
-    <h2>COMPARATIVA</h2>
+    <h2 id="cmpTitle">COMPARATIVA</h2>
     <div id="compareContent"></div>
   </div>
 </div>
@@ -2724,8 +2700,8 @@ function renderResultados(){
 }
 
 function initParticles(){const c=$("#heroParticles");if(!c)return;
-  let m="";for(let i=0;i<16;i++){const x=(i*37+9)%96+2,sz=2+(i%3),t=24+(i*7)%18,o=-((i*5.3)%t).toFixed(1),dx=((i%2?1:-1)*(10+(i*13)%40))+"px";m+=`<i style="--x:${x}%;--s:${sz}px;--t:${t}s;--o:${o}s;--dx:${dx}"></i>`;}
-  c.innerHTML='<div class="hx-aurora a1"></div><div class="hx-aurora a2"></div><div class="hx-spot s1"></div><div class="hx-spot s2"></div><div class="hx-floor2"></div><div class="hv-motes">'+m+'</div><div class="hx-horizon"><i></i></div>';}
+  let m="";for(let i=0;i<6;i++){const x=(i*37+9)%96+2,sz=2+(i%3),t=26+(i*7)%16,o=-((i*5.3)%t).toFixed(1),dx=((i%2?1:-1)*(10+(i*13)%40))+"px";m+=`<i style="--x:${x}%;--s:${sz}px;--t:${t}s;--o:${o}s;--dx:${dx}"></i>`;}
+  c.innerHTML='<div class="hx-aurora a1"></div><div class="hv-motes">'+m+'</div><div class="hx-horizon"><i></i></div>';}
 const PV_MASK=`<svg class="pv-mask" viewBox="0 0 346 476" aria-hidden="true"><defs><linearGradient id="pmB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b2fb5"/><stop offset="1" stop-color="#2a1052"/></linearGradient><linearGradient id="pmE" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0c6ff"/><stop offset="1" stop-color="#d946ef"/></linearGradient><filter id="pmG" x="-40%" y="-90%" width="180%" height="280%"><feGaussianBlur stdDeviation="9"/></filter><path id="pmEy" d="M299 200L295 200L268 211L252 215L228 227L205 245L198 261L198 265L212 256L242 255L257 249L264 248L279 236L291 210ZM45 199L46 202L53 208L57 220L64 232L75 244L97 253L134 256L141 260L144 264L147 264L145 256L139 244L113 225L92 214L81 212Z"/></defs><path d="M319 276L285 302L264 320L231 438L304 356L309 306ZM26 276L37 307L38 328L42 357L114 438L82 321L75 314ZM175 2L165 3L130 11L94 23L65 37L44 50L27 63L17 96L10 129L10 140L9 141L10 196L13 193L35 153L35 140L32 111L32 93L33 92L36 102L44 153L2 231L2 235L13 255L18 260L84 311L89 317L98 348L121 443L130 450L172 473L215 450L224 443L240 376L242 372L242 368L256 317L261 311L326 261L334 252L343 235L343 230L301 153L311 92L313 90L314 94L313 95L310 152L328 186L335 196L335 181L336 180L335 129L329 100L317 62L289 42L249 22L223 13Z" fill="url(#pmB)" fill-rule="evenodd" stroke="rgba(233,213,255,.55)" stroke-width="3" stroke-linejoin="round"/><g class="pm-eyes"><use href="#pmEy" class="pm-halo" fill="#d946ef" filter="url(#pmG)"/><use href="#pmEy" fill="url(#pmE)"/><path class="pm-core" d="M280 215L277 215L221 243L215 248L266 236L270 232ZM65 215L79 236L129 247L128 245L68 215Z" fill="#fff"/></g></svg>`;
 function renderPredator(){
   const box=$("#predatorBox"); if(!box||!APP_DATA) return;
@@ -2964,7 +2940,7 @@ const PF_IC={
   sw:'<svg class="pf-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l10 10M4 4v4M4 4h4M20 4L10 14M20 4v4M20 4h-4M7 17l-3 3M17 17l3 3M10 14l-3 3M14 14l3 3"/></svg>'};
 function renderRoster(){
   const g=$("#rosterGrid"); if(!g||!APP_DATA) return;
-  if(!APP_DATA.miembros.length){g.innerHTML=stateBox("roster","SIN MIEMBROS","grid-column:1/-1",false,"El roster se publicará cuando haya miembros activos.",{href:"#unete",label:"Quiero entrar"});return;}
+  if(!APP_DATA.miembros.length){g.innerHTML=stateBox("roster","SIN MIEMBROS","grid-column:1/-1",false,"El roster se publicará cuando haya miembros activos.",{href:"#unete",label:"Entrar"});return;}
   const s=[...APP_DATA.miembros].sort((a,b)=>RANK_ORDER.indexOf(a.rango)-RANK_ORDER.indexOf(b.rango)||b.record.pct-a.record.pct);
   g.innerHTML=s.map((m,i)=>{const{st,ev}=medalsOf(m),r=m.record;
     const list=st.map(x=>strip(MD.medalHTML(x,0))).concat(ev.map(x=>strip(MD.evMedal(x,0)))),MAX=5,extra=list.length-MAX;
@@ -2989,14 +2965,14 @@ function openProfile(pid){
   const rc=RANK_COLORS[m.rango]||"#d4a94e",{st,ev}=medalsOf(m),peers=APP_DATA.miembros.filter(x=>x.pid!==pid&&!x.entrenador),r=m.record,sp=m.sparring;
   if(m.entrenador){ // entrenador: sin estadísticas, insignias sin detalle y una frase
     const ac=st.map(x=>strip(MD.medalHTML(x,0))).concat(ev.map(x=>strip(MD.evMedal(x,0)))).join("");
-    $("#profileContent").innerHTML=`<div class="pf-hero" style="--rc:${rc}"><div class="pf-av">${avatarHTML(m,124)}</div><div class="pf-id"><div class="profile-name">${esc(m.nombre)}</div><div class="pf-rk"><span class="profile-rank-badge" style="background:${rc}22;border:1px solid ${rc}66;color:${rc}">ENTRENADOR</span>${starsHTML(m)}</div></div></div>
+    $("#profileContent").innerHTML=`<div class="pf-hero" style="--rc:${rc}"><div class="pf-av">${avatarHTML(m,124)}</div><div class="pf-id"><div class="profile-name" id="pfName">${esc(m.nombre)}</div><div class="pf-rk"><span class="profile-rank-badge" style="background:${rc}22;border:1px solid ${rc}66;color:${rc}">ENTRENADOR</span>${starsHTML(m)}</div></div></div>
     ${ac?`<div class="pf-sec"><h4>INSIGNIAS</h4><div class="mdl mdl-s pf-medals" style="--ms:54px">${ac}</div></div>`:""}
     <div class="pf-sec"><p class="pf-quote">${esc(m.frase)}</p></div>
     <div class="profile-actions pf-act"><button class="btn-form ghost" data-close="profile" style="flex:1 1 100%">CERRAR</button></div>`;
     $("#profileModal").classList.add("show");return;}
   const all=st.map(x=>MD.medalHTML(x,0)).join("")+ev.map(x=>MD.evMedal(x,0)).join("");
   const tile=(ic,v,l,sub,cls)=>`<div class="pf-t ${cls||""}">${PF_IC[ic]}<small>${l}</small><b>${v}</b><em>${sub}</em></div>`;
-  $("#profileContent").innerHTML=`<div class="pf-hero" style="--rc:${rc}"><div class="pf-av">${avatarHTML(m,124)}</div><div class="pf-id"><div class="profile-name">${esc(m.nombre)}</div><div class="pf-rk"><span class="profile-rank-badge" style="background:${rc}22;border:1px solid ${rc}66;color:${rc}">${esc(m.rango)}</span>${starsHTML(m)}</div><div class="pf-motto">${motto(m)}</div></div></div>
+  $("#profileContent").innerHTML=`<div class="pf-hero" style="--rc:${rc}"><div class="pf-av">${avatarHTML(m,124)}</div><div class="pf-id"><div class="profile-name" id="pfName">${esc(m.nombre)}</div><div class="pf-rk"><span class="profile-rank-badge" style="background:${rc}22;border:1px solid ${rc}66;color:${rc}">${esc(m.rango)}</span>${starsHTML(m)}</div><div class="pf-motto">${motto(m)}</div></div></div>
   ${all?`<div class="pf-sec"><h4>INSIGNIAS</h4><div class="mdl mdl-s pf-medals" id="pfMedals" style="--ms:54px"></div></div>`:""}
   <div class="pf-sec"><h4>RÉCORD</h4><div class="pf-score"><div class="ps v"><b>${r.v}</b><small>VICTORIAS</small></div><div class="ps e"><b>${r.e}</b><small>EMPATES</small></div><div class="ps d"><b>${r.d}</b><small>DERROTAS</small></div></div><div class="pf-eff"><span>EFECTIVIDAD</span><b>${r.pct}<s>%</s></b></div></div>
   <div class="pf-sec"><h4>ESTADÍSTICAS</h4><div class="pf-tiles">${tile("fl",m.racha,"RACHA ACTUAL","victorias seguidas",m.racha>=3?"hot":"")}${tile("bl",m.mejorRacha,"MEJOR RACHA","tu marca personal")}${tile("st",m.puntosMerito,"PUNTOS MÉRITO","reputación ganada")}${tile("sw",r.total,"COMBATES","disputados")}</div></div>
@@ -3660,7 +3636,6 @@ html .hero .hero-stat{background:none;border:0;border-radius:0;box-shadow:none;b
 html .hero .hero-stat::before{content:none}
 html .hero .hero-stat+.hero-stat{border-left:1px solid rgba(242,237,226,.09)}
 html .hero .hero-stat:hover{transform:none;box-shadow:none}
-html .hero .hero-stat-icon{display:none}
 html .hero .hero-stat b{font-family:var(--f-display);font-weight:400;font-size:clamp(30px,8vw,44px);color:var(--ink);letter-spacing:.03em}
 html .hero .hero-plus{font-size:clamp(14px,3.6vw,20px)}
 html .hero .hero-stat span{font:700 11px/1.35 var(--f-mono);letter-spacing:.14em;color:var(--muted);margin-top:6px;min-height:2.7em}
@@ -3687,49 +3662,43 @@ html .hero .hero-stamp:hover{border:0}
 @media(max-width:640px){.cta-tape{height:116px;margin-bottom:24px}.cta-tape .t-a{top:22px;height:50px}.cta-tape .t-b{top:56px;height:36px}.cta-tape .tp-logo{width:90px;height:26px}.cta-tape .t-b .tp-logo{width:68px;height:19px}.cta-tape .tp-i,.cta-tape .tp-dot{margin-right:26px}}
 </style>
 <style id="pv-fx">
-/* ═══ PREDATOR DEL MES · movimiento propio y forzado ═══
-   Se aplica aunque el teléfono tenga "reducir movimiento": el CSS global de esta página apaga todas las
-   animaciones en ese modo, aquí se reactivan solo para esta tarjeta (selector con #id + !important).
-   El movimiento es lento y de poca amplitud. Se pausa fuera de pantalla, con la pestaña oculta y con un modal abierto. */
-/* 1 · latido: el fondo pulsa en doble golpe, como un corazón */
+/* ═══ PREDATOR DEL MES · en reposo solo el latido y el aro; el resto aparece al entrar en pantalla (7 s) y mientras se toca ═══
+   Se aplica aunque el teléfono tenga "reducir movimiento" (solo en esta tarjeta). El latido es solo de opacidad.
+   "Pausar efectos" en Ajustes lo detiene todo. */
 #predatorBox .pv:not(.pv-wait) .pv-glow{animation:pvHeart 3.6s ease-in-out infinite!important}
-@keyframes pvHeart{0%,100%{opacity:.6;transform:scale(1)}10%{opacity:1;transform:scale(1.045)}20%{opacity:.72;transform:scale(1.01)}30%{opacity:1;transform:scale(1.055)}50%{opacity:.6;transform:scale(1)}}
-/* 4 · el nombre: un destello metálico lo recorre */
-#predatorBox .pv:not(.pv-wait) .pv-info h2{background:linear-gradient(100deg,#fff 0%,#fff 38%,#f5c8ff 47%,#c084fc 52%,#fff 62%,#fff 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:pvName 5.4s linear infinite!important}
-@keyframes pvName{from{background-position:130% 0}to{background-position:-30% 0}}
-/* 5 · el rango: corona que se mece y letras con brillo */
-#predatorBox .pm-rank i{animation:pvCrown 3.2s ease-in-out infinite!important}
-@keyframes pvCrown{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-2px) rotate(4deg)}}
-#predatorBox .pm-rank b{animation:goldShimmer 6s linear infinite!important}
-/* movimiento que ya tenía la tarjeta, reactivado */
+@keyframes pvHeart{0%,100%{opacity:.55}10%{opacity:1}20%{opacity:.7}30%{opacity:1}50%{opacity:.55}}
 #predatorBox .pv-ava i{animation:hxSpin 24s linear infinite!important}
-#predatorBox .pv-mask .pm-halo{animation:pmHalo 5.6s ease-in-out infinite!important}
-#predatorBox .pv-mask .pm-core{animation:pmCore 5.6s ease-in-out infinite!important}
-#predatorBox .pv-embers{display:block!important}
-#predatorBox .pv-embers i{animation:pvEmber var(--t) linear infinite!important;animation-delay:calc(var(--d)*-1)!important}
-html.ap #predatorBox .pv:not(.pv-wait)::after{animation:pvBeam 6s linear infinite!important}
-/* pausas: fuera de pantalla, pestaña oculta, modal abierto */
+#predatorBox .pv-embers{opacity:0;transition:opacity .8s}
+#predatorBox .pv-embers i{animation-play-state:paused!important}
+html.ap #predatorBox .pv:not(.pv-wait)::after{opacity:0;transition:opacity .7s;animation:pvBeam 6s linear infinite!important;animation-play-state:paused!important}
+#predatorBox .pv-mask .pm-halo,#predatorBox .pv-mask .pm-core{animation:none!important}
+#predatorBox .pv-tag{position:relative;overflow:hidden}
+#predatorBox .pv-tag::after{content:"";position:absolute;top:0;bottom:0;left:0;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-170%) skewX(-20deg);pointer-events:none}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pv-embers{opacity:1}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pv-embers i{animation:pvEmber var(--t) linear infinite!important;animation-delay:calc(var(--d)*-1)!important;animation-play-state:running!important}
+html.ap #predatorBox:is(.pv-live,:hover,:focus-within) .pv:not(.pv-wait)::after{opacity:1;animation-play-state:running!important}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pv-mask .pm-halo{animation:pmHalo 5.6s ease-in-out infinite!important}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pv-mask .pm-core{animation:pmCore 5.6s ease-in-out infinite!important}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pv:not(.pv-wait) .pv-info h2{background:linear-gradient(100deg,#fff 0%,#fff 38%,#f5c8ff 47%,#c084fc 52%,#fff 62%,#fff 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:pvName 5.4s linear infinite!important}
+@keyframes pvName{from{background-position:130% 0}to{background-position:-30% 0}}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pm-rank i{animation:pvCrown 3.2s ease-in-out infinite!important}
+@keyframes pvCrown{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-2px) rotate(4deg)}}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pm-rank b{animation:goldShimmer 6s linear infinite!important}
+#predatorBox:is(.pv-live,:hover,:focus-within) .pv-tag::after{animation:pvRankShine 4.2s ease-in-out infinite!important}
+#predatorBox .pv-wait .pv-glow{animation:pvBreath 6s ease-in-out infinite!important}
+#predatorBox .pv-wait .pw-crown{animation:pwFloat 4.5s ease-in-out infinite!important}
 #predator.is-off #predatorBox *,#predator.is-off #predatorBox *::before,#predator.is-off #predatorBox *::after,
 html.fx-off #predatorBox *,html.fx-off #predatorBox *::before,html.fx-off #predatorBox *::after,
 html.modal-open #predator #predatorBox *,html.modal-open #predator #predatorBox *::before,html.modal-open #predator #predatorBox *::after{animation-play-state:paused!important}
 </style>
 <style id="fx-force2">
-/* ═══ Movimiento forzado (también con "reducir movimiento"): cintas de "Únete" y toda la tarjeta del Predator ═══ */
-/* Cintas 2MP */
+/* ═══ Cintas de "Únete": siguen corriendo con "reducir movimiento", pero más lentas ═══ */
 #unete .cta-tape .t-a .tape-track{animation:tapeMove 44s linear infinite!important}
 #unete .cta-tape .t-b .tape-track{animation:tapeMove 56s linear infinite reverse!important}
+@media(prefers-reduced-motion:reduce){
+#unete .cta-tape .t-a .tape-track{animation-duration:96s!important}
+#unete .cta-tape .t-b .tape-track{animation-duration:120s!important}}
 #unete.is-off .cta-tape .tape-track,html.fx-off #unete .cta-tape .tape-track,html.modal-open #unete .cta-tape .tape-track{animation-play-state:paused!important}
-/* Predator: resto de la tarjeta */
-#predatorBox .pv-tag{position:relative;overflow:hidden}
-#predatorBox .pv-tag::after{content:"";position:absolute;top:0;bottom:0;left:0;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-170%) skewX(-20deg);animation:pvRankShine 4.2s ease-in-out infinite!important;pointer-events:none}
-#predatorBox .pv-sub{animation:pvSub 5.2s ease-in-out infinite!important}
-@keyframes pvSub{0%,100%{opacity:.55}50%{opacity:1}}
-/* Predator: trono vacante */
-#predatorBox .pv-wait .pv-glow{animation:pvBreath 6s ease-in-out infinite!important}
-#predatorBox .pv-wait .pw-crown{animation:pwFloat 4.5s ease-in-out infinite!important}
-#predator.is-off #predatorBox .pv-tag::after,#predator.is-off #predatorBox .pv-sub,
-html.fx-off #predatorBox .pv-tag::after,html.fx-off #predatorBox .pv-sub,
-html.modal-open #predator #predatorBox .pv-tag::after,html.modal-open #predator #predatorBox .pv-sub{animation-play-state:paused!important}
 </style>
 <style id="coach-ui">
 /* ═══ Entrenador: sin estadísticas, con frase ═══ */
@@ -3741,5 +3710,130 @@ html.modal-open #predator #predatorBox .pv-tag::after,html.modal-open #predator 
 .pf-quote::before{content:"“"}
 .pf-quote::after{content:"”"}
 </style>
+<style id="fx-base">
+:root{--nav-h:62px;--ink-dim:#c8c0b0}
+@media(max-width:900px){:root{--nav-h:60px}}
+html.fx-paused *,html.fx-paused *::before,html.fx-paused *::after{animation:none!important}
+html.fx-paused #predator #predatorBox *,html.fx-paused #predator #predatorBox *::before,html.fx-paused #predator #predatorBox *::after,
+html.fx-paused #unete .cta-tape *{animation:none!important}
+.settings-item[aria-checked="true"] strong::after{content:" · activo";color:var(--gold-hi);font-weight:600}
+</style>
+<script id="fx-base-js">
+(function(){
+  var K="2mp_fx_paused",root=document.documentElement,btn=document.getElementById("menuFx"),sub=document.getElementById("menuFxSub");
+  function paint(on){root.classList.toggle("fx-paused",on);if(btn)btn.setAttribute("aria-checked",on?"true":"false");if(sub)sub.textContent=on?"Efectos detenidos":"Animaciones activas";}
+  var on=false;try{on=localStorage.getItem(K)==="1";}catch(e){}paint(on);
+  if(btn)btn.addEventListener("click",function(){on=!on;try{localStorage.setItem(K,on?"1":"0");}catch(e){}paint(on);});
+  var box=document.getElementById("predatorBox");if(!box)return;
+  if(!("IntersectionObserver" in window)){box.classList.add("pv-live");return;}
+  var t;new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting&&e.intersectionRatio>=.4){box.classList.add("pv-live");clearTimeout(t);t=setTimeout(function(){box.classList.remove("pv-live");},7000);}
+    else{box.classList.remove("pv-live");clearTimeout(t);}
+  });},{threshold:[0,.4]}).observe(box);
+})();
+</script>
+<script id="a11y-js">
+/* Accesibilidad: menú de ajustes con teclado y foco atrapado y devuelto en las ventanas */
+(function(){
+  "use strict";
+  var root=document.documentElement;
+
+  /* ── 1. Menú de ajustes (patrón «menu button» de WAI-ARIA) ── */
+  var btn=document.getElementById("btnSettings"),menu=document.getElementById("settingsMenu");
+  if(btn&&menu){
+    var wantLast=false;
+    var items=function(){return Array.prototype.filter.call(menu.querySelectorAll('[role^="menuitem"]'),function(el){return !el.disabled&&el.getClientRects().length>0;});};
+    var isOpen=function(){return menu.classList.contains("show");};
+    var focusItem=function(i){var l=items();if(!l.length)return;l[((i%l.length)+l.length)%l.length].focus();};
+    var shut=function(giveFocus){
+      if(!isOpen())return;
+      menu.classList.remove("show");btn.setAttribute("aria-expanded","false");
+      if(giveFocus)btn.focus();
+    };
+    Array.prototype.forEach.call(menu.querySelectorAll('[role^="menuitem"]'),function(el){el.tabIndex=-1;});
+
+    /* Enter/Espacio abren (el clic ya lo gestiona la página); aquí solo se mueve el foco al abrir con teclado */
+    btn.addEventListener("click",function(e){
+      if(isOpen()&&(e.detail===0||wantLast))focusItem(wantLast?-1:0);
+      wantLast=false;
+    });
+    btn.addEventListener("keydown",function(e){
+      if(e.key!=="ArrowDown"&&e.key!=="ArrowUp")return;
+      e.preventDefault();
+      if(!isOpen()){wantLast=e.key==="ArrowUp";btn.click();}
+      else focusItem(e.key==="ArrowUp"?-1:0);
+    });
+    menu.addEventListener("keydown",function(e){
+      var i=items().indexOf(document.activeElement);
+      if(e.key==="ArrowDown"){e.preventDefault();focusItem(i<0?0:i+1);}
+      else if(e.key==="ArrowUp"){e.preventDefault();focusItem(i<0?-1:i-1);}
+      else if(e.key==="Home"){e.preventDefault();focusItem(0);}
+      else if(e.key==="End"){e.preventDefault();focusItem(-1);}
+      else if(e.key==="Escape"){e.preventDefault();e.stopPropagation();shut(true);}
+      else if(e.key==="Tab"){shut(false);}
+    });
+    /* Si el foco sale del menú (Tab, clic fuera) se cierra */
+    menu.addEventListener("focusout",function(e){
+      var n=e.relatedTarget;
+      if(n&&!menu.contains(n)&&n!==btn)shut(false);
+    });
+    /* aria-expanded siempre al día, aunque la página cierre el menú por otra vía; si el foco estaba dentro, vuelve al botón */
+    new MutationObserver(function(){
+      var open=isOpen();
+      btn.setAttribute("aria-expanded",open?"true":"false");
+      if(!open&&menu.contains(document.activeElement)&&!document.querySelector(".modal.show")&&!root.classList.contains("co-open"))btn.focus({preventScroll:true});
+    }).observe(menu,{attributes:true,attributeFilter:["class"]});
+  }
+
+  /* ── 2. Ventanas (contraseña, perfil, comparativa, consola): foco atrapado y devuelto ──
+        Misiones ya tiene su propia gestión y se deja fuera. */
+  var FOCUSABLE='a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+  var modals=Array.prototype.filter.call(document.querySelectorAll(".modal"),function(m){return m.id&&m.id!=="misionesModal";});
+  var state={},origin=null;
+  var shown=function(el){return el.getClientRects().length>0;};
+  var focusables=function(m){return Array.prototype.filter.call(m.querySelectorAll(FOCUSABLE),shown);};
+
+  function onOpen(m){
+    if(!origin||!document.contains(origin)){
+      origin=document.activeElement;
+      if(origin&&origin.closest&&origin.closest("#settingsMenu"))origin=btn;
+    }
+    requestAnimationFrame(function(){
+      if(!m.classList.contains("show")||m.contains(document.activeElement))return;
+      var f=focusables(m);
+      var field=m.querySelector("form")?m.querySelector("input:not([type=hidden]),select,textarea"):null;
+      var target=(field&&shown(field))?field:(f[0]||m.querySelector(".modal-box")||m);
+      if(target.focus)target.focus({preventScroll:true});
+    });
+  }
+  function onClose(){
+    if(document.querySelector(".modal.show"))return;            /* otra ventana sigue abierta (perfil → comparativa) */
+    var to=origin;origin=null;
+    if(root.classList.contains("co-open"))return;               /* la consola toma el foco por su cuenta */
+    if(to&&document.contains(to)&&shown(to)&&typeof to.focus==="function")to.focus({preventScroll:true});
+  }
+  var mo=new MutationObserver(function(recs){
+    recs.forEach(function(r){
+      var m=r.target,open=m.classList.contains("show");
+      if(open===!!state[m.id])return;
+      state[m.id]=open;
+      if(open)onOpen(m);else onClose();
+    });
+  });
+  modals.forEach(function(m){state[m.id]=m.classList.contains("show");mo.observe(m,{attributes:true,attributeFilter:["class"]});});
+
+  document.addEventListener("keydown",function(e){
+    if(e.key!=="Tab"||e.defaultPrevented)return;
+    if(document.querySelector("#misionesModal.show"))return;
+    var open=modals.filter(function(m){return m.classList.contains("show");});
+    if(!open.length)return;
+    var m=open[open.length-1],f=focusables(m);
+    if(!f.length){e.preventDefault();return;}
+    var a=f[0],z=f[f.length-1],cur=document.activeElement,inside=m.contains(cur);
+    if(e.shiftKey&&(cur===a||!inside)){e.preventDefault();z.focus();}
+    else if(!e.shiftKey&&(cur===z||!inside)){e.preventDefault();a.focus();}
+  });
+})();
+</script>
 </body>
 </html>
