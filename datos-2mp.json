@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-07T02:42:06.060Z",
+ "generado": "2026-12-10T02:37:52.808Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -16,7 +16,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 60,
+   "puntosMerito": 75,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -44,7 +44,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 65,
+   "puntosMerito": 80,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -72,7 +72,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 55,
+   "puntosMerito": 90,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -184,7 +184,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 260,
+   "puntosMerito": 275,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -212,7 +212,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 65,
+   "puntosMerito": 80,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -268,7 +268,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 165,
+   "puntosMerito": 180,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -417,6 +417,14 @@
     },
     {
      "pos": 3,
+     "pid": "1m8vshz1y0ng07",
+     "nombre": "Keyler Carrera",
+     "rango": "RAW",
+     "valor": "3 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 4,
      "pid": "0zmyd6w1beq0p4",
      "nombre": "Max Castañeda",
      "rango": "RAW",
@@ -424,19 +432,11 @@
      "detalle": "últimos 30 días"
     },
     {
-     "pos": 4,
-     "pid": "1l391j81wv0p1g",
-     "nombre": "Jhanpol Carrera",
-     "rango": "RAW",
-     "valor": "2 asist.",
-     "detalle": "últimos 30 días"
-    },
-    {
      "pos": 5,
      "pid": "0qk4eb312bw1tb",
      "nombre": "Yair Carrera",
      "rango": "RAW",
-     "valor": "1 asist.",
+     "valor": "2 asist.",
      "detalle": "últimos 30 días · mes sin faltas ✓"
     },
     {
@@ -444,15 +444,15 @@
      "pid": "1fjpb7z1rbgyq7",
      "nombre": "Riky Tirado",
      "rango": "RAW",
-     "valor": "1 asist.",
+     "valor": "2 asist.",
      "detalle": "últimos 30 días"
     },
     {
      "pos": 7,
-     "pid": "1m8vshz1y0ng07",
-     "nombre": "Keyler Carrera",
+     "pid": "1l391j81wv0p1g",
+     "nombre": "Jhanpol Carrera",
      "rango": "RAW",
-     "valor": "1 asist.",
+     "valor": "2 asist.",
      "detalle": "últimos 30 días"
     },
     {
@@ -495,7 +495,7 @@
      "pid": "0zmyd6w1beq0p4",
      "nombre": "Max Castañeda",
      "rango": "RAW",
-     "valor": "260 PM",
+     "valor": "275 PM",
      "detalle": "★ 3 de 3"
     },
     {
@@ -503,39 +503,39 @@
      "pid": "0lb6itl0x2y6bt",
      "nombre": "Jhan Cotrina",
      "rango": "RAW",
-     "valor": "165 PM",
+     "valor": "180 PM",
      "detalle": "★ 2 de 3"
     },
     {
      "pos": 3,
-     "pid": "0qk4eb312bw1tb",
-     "nombre": "Yair Carrera",
+     "pid": "1m8vshz1y0ng07",
+     "nombre": "Keyler Carrera",
      "rango": "RAW",
-     "valor": "65 PM",
+     "valor": "90 PM",
      "detalle": "★ 0 de 3"
     },
     {
      "pos": 4,
-     "pid": "1rc6og7042u9zb",
-     "nombre": "Julio Cholan",
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
      "rango": "RAW",
-     "valor": "65 PM",
-     "detalle": "★ 1 de 3"
-    },
-    {
-     "pos": 5,
-     "pid": "1fjpb7z1rbgyq7",
-     "nombre": "Riky Tirado",
-     "rango": "RAW",
-     "valor": "60 PM",
+     "valor": "80 PM",
      "detalle": "★ 0 de 3"
     },
     {
-     "pos": 6,
-     "pid": "1m8vshz1y0ng07",
-     "nombre": "Keyler Carrera",
+     "pos": 5,
+     "pid": "1rc6og7042u9zb",
+     "nombre": "Julio Cholan",
      "rango": "RAW",
-     "valor": "55 PM",
+     "valor": "80 PM",
+     "detalle": "★ 1 de 3"
+    },
+    {
+     "pos": 6,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "75 PM",
      "detalle": "★ 0 de 3"
     },
     {
