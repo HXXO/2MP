@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-10T02:38:00.801Z",
+ "generado": "2026-12-10T03:17:23.299Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -288,11 +288,11 @@
    "rango": "APEX",
    "estrellas": 3,
    "record": {
-    "v": 3,
+    "v": 0,
     "e": 0,
     "d": 0,
-    "total": 3,
-    "pct": 100
+    "total": 0,
+    "pct": 0
    },
    "racha": 0,
    "mejorRacha": 0,
@@ -311,7 +311,9 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
-   }
+   },
+   "entrenador": true,
+   "frase": "No hay nada fuera de ti que te permita ser mejor."
   },
   {
    "pid": "0tgzcah158qzsp",
@@ -319,11 +321,11 @@
    "rango": "APEX",
    "estrellas": 3,
    "record": {
-    "v": 3,
+    "v": 0,
     "e": 0,
     "d": 0,
-    "total": 3,
-    "pct": 100
+    "total": 0,
+    "pct": 0
    },
    "racha": 0,
    "mejorRacha": 0,
@@ -342,53 +344,21 @@
     "total": 0,
     "pct": 0,
     "puntos": 0
-   }
+   },
+   "entrenador": true,
+   "frase": "STRIKER"
   }
  ],
  "rankings": {
   "wins": {
    "titulo": "VICTORIAS",
    "regla": "Orden: victorias, luego % de victorias y menos derrotas.",
-   "lista": [
-    {
-     "pos": 1,
-     "pid": "0cp41nq0ogvp5y",
-     "nombre": "Alexander Velazquez",
-     "rango": "APEX",
-     "valor": "3V",
-     "detalle": "100% · 3 peleas"
-    },
-    {
-     "pos": 2,
-     "pid": "0tgzcah158qzsp",
-     "nombre": "HAROLD OSPINO",
-     "rango": "APEX",
-     "valor": "3V",
-     "detalle": "100% · 3 peleas"
-    }
-   ]
+   "lista": []
   },
   "pct": {
    "titulo": "% VICTORIAS",
    "regla": "Mínimo 3 peleas para entrar. Orden: porcentaje, luego victorias.",
-   "lista": [
-    {
-     "pos": 1,
-     "pid": "0cp41nq0ogvp5y",
-     "nombre": "Alexander Velazquez",
-     "rango": "APEX",
-     "valor": "100%",
-     "detalle": "3V de 3 peleas"
-    },
-    {
-     "pos": 2,
-     "pid": "0tgzcah158qzsp",
-     "nombre": "HAROLD OSPINO",
-     "rango": "APEX",
-     "valor": "100%",
-     "detalle": "3V de 3 peleas"
-    }
-   ]
+   "lista": []
   },
   "streak": {
    "titulo": "RACHA 🔥",
@@ -1166,8 +1136,29 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1796872643299,
+   "tipo": "miembro",
+   "texto": "Entrenador: Alexander Velazquez"
+  },
+  {
+   "t": 1796872643299,
+   "tipo": "miembro",
+   "texto": "Entrenador: HAROLD OSPINO"
+  }
+ ],
  "novedades": [
+  {
+   "t": 1796872643299,
+   "tipo": "miembro",
+   "texto": "Entrenador: HAROLD OSPINO"
+  },
+  {
+   "t": 1796872643299,
+   "tipo": "miembro",
+   "texto": "Entrenador: Alexander Velazquez"
+  },
   {
    "t": 1796162765921,
    "tipo": "cartelera",
