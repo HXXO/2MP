@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-12T20:46:42.263Z",
+ "generado": "2026-12-12T20:46:47.334Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1144,93 +1144,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797108402263,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1797108402263,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1797108402263,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1797108396270,
-   "tipo": "merito",
-   "texto": "Riky +1",
-   "nombre": "Riky Tirado",
-   "pts": 1
-  },
-  {
-   "t": 1797108376592,
-   "tipo": "merito",
-   "texto": "Yair +1",
-   "nombre": "Yair Carrera",
-   "pts": 1
-  },
-  {
-   "t": 1797108361250,
-   "tipo": "merito",
-   "texto": "Keyler +1",
-   "nombre": "Keyler Carrera",
-   "pts": 1
-  },
-  {
-   "t": 1797108349004,
-   "tipo": "merito",
-   "texto": "Cleyder +1",
-   "nombre": "Cleyder Rodriguez",
-   "pts": 1
-  },
-  {
-   "t": 1797108325969,
-   "tipo": "merito",
-   "texto": "Jhon +1",
-   "nombre": "Jhon  Olano",
-   "pts": 1
-  },
-  {
-   "t": 1797108312916,
-   "tipo": "merito",
-   "texto": "Nilson +1",
-   "nombre": "Nilson Sánchez",
-   "pts": 1
-  },
-  {
-   "t": 1797108297830,
-   "tipo": "merito",
-   "texto": "Max +1",
-   "nombre": "Max Castañeda",
-   "pts": 1
-  },
-  {
-   "t": 1797108284832,
-   "tipo": "merito",
-   "texto": "Julio +1",
-   "nombre": "Julio Cholan",
-   "pts": 1
-  },
-  {
-   "t": 1797108262134,
-   "tipo": "merito",
-   "texto": "Jhanpol +1",
-   "nombre": "Jhanpol Carrera",
-   "pts": 1
-  },
-  {
-   "t": 1797108244563,
-   "tipo": "merito",
-   "texto": "Jhan +1",
-   "nombre": "Jhan Cotrina",
-   "pts": 1
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797108244563,
