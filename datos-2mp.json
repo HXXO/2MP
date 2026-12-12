@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-10T23:45:03.616Z",
+ "generado": "2026-12-12T03:26:59.023Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -16,7 +16,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 75,
+   "puntosMerito": 92,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -34,7 +34,7 @@
    "pid": "0qk4eb312bw1tb",
    "nombre": "Yair Carrera",
    "rango": "RAW",
-   "estrellas": 0,
+   "estrellas": 1,
    "record": {
     "v": 0,
     "e": 0,
@@ -44,7 +44,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 80,
+   "puntosMerito": 100,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -212,7 +212,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 80,
+   "puntosMerito": 97,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -478,34 +478,34 @@
     },
     {
      "pos": 3,
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
+     "rango": "RAW",
+     "valor": "100 PM",
+     "detalle": "★ 1 de 3"
+    },
+    {
+     "pos": 4,
+     "pid": "1rc6og7042u9zb",
+     "nombre": "Julio Cholan",
+     "rango": "RAW",
+     "valor": "97 PM",
+     "detalle": "★ 1 de 3"
+    },
+    {
+     "pos": 5,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "92 PM",
+     "detalle": "★ 0 de 3"
+    },
+    {
+     "pos": 6,
      "pid": "1m8vshz1y0ng07",
      "nombre": "Keyler Carrera",
      "rango": "RAW",
      "valor": "90 PM",
-     "detalle": "★ 0 de 3"
-    },
-    {
-     "pos": 4,
-     "pid": "0qk4eb312bw1tb",
-     "nombre": "Yair Carrera",
-     "rango": "RAW",
-     "valor": "80 PM",
-     "detalle": "★ 0 de 3"
-    },
-    {
-     "pos": 5,
-     "pid": "1rc6og7042u9zb",
-     "nombre": "Julio Cholan",
-     "rango": "RAW",
-     "valor": "80 PM",
-     "detalle": "★ 1 de 3"
-    },
-    {
-     "pos": 6,
-     "pid": "1fjpb7z1rbgyq7",
-     "nombre": "Riky Tirado",
-     "rango": "RAW",
-     "valor": "75 PM",
      "detalle": "★ 0 de 3"
     },
     {
@@ -1136,8 +1136,61 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1797046019023,
+   "tipo": "estrellas",
+   "texto": "Yair Carrera: estrellas 0 → 1"
+  },
+  {
+   "t": 1797045952984,
+   "tipo": "merito",
+   "texto": "Riky +17",
+   "nombre": "Riky Tirado",
+   "pts": 17
+  },
+  {
+   "t": 1797046005543,
+   "tipo": "merito",
+   "texto": "Yair +20",
+   "nombre": "Yair Carrera",
+   "pts": 20
+  },
+  {
+   "t": 1797045973076,
+   "tipo": "merito",
+   "texto": "Julio +17",
+   "nombre": "Julio Cholan",
+   "pts": 17
+  }
+ ],
  "novedades": [
+  {
+   "t": 1797045973076,
+   "tipo": "merito",
+   "texto": "Julio +17",
+   "nombre": "Julio Cholan",
+   "pts": 17
+  },
+  {
+   "t": 1797046005543,
+   "tipo": "merito",
+   "texto": "Yair +20",
+   "nombre": "Yair Carrera",
+   "pts": 20
+  },
+  {
+   "t": 1797045952984,
+   "tipo": "merito",
+   "texto": "Riky +17",
+   "nombre": "Riky Tirado",
+   "pts": 17
+  },
+  {
+   "t": 1797046019023,
+   "tipo": "estrellas",
+   "texto": "Yair Carrera: estrellas 0 → 1"
+  },
   {
    "t": 1796946290128,
    "tipo": "merito",
@@ -1321,26 +1374,6 @@
    "t": 1795132451051,
    "tipo": "cartelera",
    "texto": "Sparring programado: Jhon  Olano vs Jamer Nilson Sánchez"
-  },
-  {
-   "t": 1794800221405,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Cleyder Rodriguez vs Jesús Elvin Lozano Sánchez"
-  },
-  {
-   "t": 1794800221405,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Riky Maykiu Tirado Paredes vs Renan keyler carrera acosta"
-  },
-  {
-   "t": 1794678875292,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: MAX CASTAÑEDA vs Jhan Carlos Cotrina Z"
-  },
-  {
-   "t": 1794678875292,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Esnayder Jhair Pérez vs Paris Santiago Castillo Caruajulca"
   }
  ]
 }
