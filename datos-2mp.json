@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-12T20:46:47.334Z",
+ "generado": "2026-12-12T21:48:50.983Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -374,11 +374,27 @@
      "pid": "1rc6og7042u9zb",
      "nombre": "Julio Cholan",
      "rango": "RAW",
-     "valor": "4 asist.",
+     "valor": "5 asist.",
      "detalle": "últimos 30 días"
     },
     {
      "pos": 2,
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
+     "rango": "RAW",
+     "valor": "3 asist.",
+     "detalle": "últimos 30 días · mes sin faltas ✓"
+    },
+    {
+     "pos": 3,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "3 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 4,
      "pid": "1m8vshz1y0ng07",
      "nombre": "Keyler Carrera",
      "rango": "RAW",
@@ -386,7 +402,7 @@
      "detalle": "últimos 30 días"
     },
     {
-     "pos": 3,
+     "pos": 5,
      "pid": "0zmyd6w1beq0p4",
      "nombre": "Max Castañeda",
      "rango": "RAW",
@@ -394,27 +410,11 @@
      "detalle": "últimos 30 días"
     },
     {
-     "pos": 4,
+     "pos": 6,
      "pid": "0lb6itl0x2y6bt",
      "nombre": "Jhan Cotrina",
      "rango": "RAW",
      "valor": "3 asist.",
-     "detalle": "últimos 30 días"
-    },
-    {
-     "pos": 5,
-     "pid": "0qk4eb312bw1tb",
-     "nombre": "Yair Carrera",
-     "rango": "RAW",
-     "valor": "2 asist.",
-     "detalle": "últimos 30 días · mes sin faltas ✓"
-    },
-    {
-     "pos": 6,
-     "pid": "1fjpb7z1rbgyq7",
-     "nombre": "Riky Tirado",
-     "rango": "RAW",
-     "valor": "2 asist.",
      "detalle": "últimos 30 días"
     },
     {
