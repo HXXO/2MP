@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-12T19:43:29.516Z",
+ "generado": "2026-12-12T19:44:08.397Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1224,18 +1224,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797104609516,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Yair Carrera vs Riky Tirado"
-  },
-  {
-   "t": 1797104609516,
-   "tipo": "cartelera",
-   "texto": "Combate programado: Jhan Cotrina vs HAROLD OSPINO"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797104609516,
