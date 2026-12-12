@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-12T16:32:56.681Z",
+ "generado": "2026-12-12T18:39:19.838Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -374,19 +374,11 @@
      "pid": "1rc6og7042u9zb",
      "nombre": "Julio Cholan",
      "rango": "RAW",
-     "valor": "5 asist.",
-     "detalle": "últimos 30 días"
-    },
-    {
-     "pos": 2,
-     "pid": "0lb6itl0x2y6bt",
-     "nombre": "Jhan Cotrina",
-     "rango": "RAW",
      "valor": "4 asist.",
      "detalle": "últimos 30 días"
     },
     {
-     "pos": 3,
+     "pos": 2,
      "pid": "1m8vshz1y0ng07",
      "nombre": "Keyler Carrera",
      "rango": "RAW",
@@ -394,9 +386,17 @@
      "detalle": "últimos 30 días"
     },
     {
-     "pos": 4,
+     "pos": 3,
      "pid": "0zmyd6w1beq0p4",
      "nombre": "Max Castañeda",
+     "rango": "RAW",
+     "valor": "3 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 4,
+     "pid": "0lb6itl0x2y6bt",
+     "nombre": "Jhan Cotrina",
      "rango": "RAW",
      "valor": "3 asist.",
      "detalle": "últimos 30 días"
@@ -540,7 +540,37 @@
    "lista": []
   }
  },
- "cartelera": [],
+ "cartelera": [
+  {
+   "t": 1798585200000,
+   "tipo": "sparring",
+   "puntua": false,
+   "rojo": {
+    "pid": "0qk4eb312bw1tb",
+    "nombre": "Yair Carrera",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "1fjpb7z1rbgyq7",
+    "nombre": "Riky Tirado",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   }
+  }
+ ],
  "resultados": [
   {
    "t": 1796010534211,
@@ -1136,8 +1166,19 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1797100759838,
+   "tipo": "cartelera",
+   "texto": "Sparring programado: Yair Carrera vs Riky Tirado"
+  }
+ ],
  "novedades": [
+  {
+   "t": 1797100759838,
+   "tipo": "cartelera",
+   "texto": "Sparring programado: Yair Carrera vs Riky Tirado"
+  },
   {
    "t": 1797045973076,
    "tipo": "merito",
@@ -1342,11 +1383,6 @@
    "t": 1795728781157,
    "tipo": "cartelera",
    "texto": "Sparring programado: Jhair Pérez vs Cleyder Rodriguez"
-  },
-  {
-   "t": 1795132451051,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Jhon  Olano vs Jamer Nilson Sánchez"
   }
  ]
 }
