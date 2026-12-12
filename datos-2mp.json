@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-12T18:39:19.838Z",
+ "generado": "2026-12-12T19:43:29.516Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -567,6 +567,64 @@
      "d": 0,
      "total": 0,
      "pct": 0
+    }
+   }
+  },
+  {
+   "t": 1798586400000,
+   "tipo": "sparring",
+   "puntua": false,
+   "rojo": {
+    "pid": "0qk4eb312bw1tb",
+    "nombre": "Yair Carrera",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "1fjpb7z1rbgyq7",
+    "nombre": "Riky Tirado",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   }
+  },
+  {
+   "t": 1798586400000,
+   "tipo": "combate",
+   "puntua": true,
+   "rojo": {
+    "pid": "0lb6itl0x2y6bt",
+    "nombre": "Jhan Cotrina",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "0tgzcah158qzsp",
+    "nombre": "HAROLD OSPINO",
+    "rango": "APEX",
+    "record": {
+     "v": 3,
+     "e": 0,
+     "d": 0,
+     "total": 3,
+     "pct": 100
     }
    }
   }
@@ -1168,12 +1226,27 @@
  ],
  "cambios": [
   {
-   "t": 1797100759838,
+   "t": 1797104609516,
    "tipo": "cartelera",
    "texto": "Sparring programado: Yair Carrera vs Riky Tirado"
+  },
+  {
+   "t": 1797104609516,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Jhan Cotrina vs HAROLD OSPINO"
   }
  ],
  "novedades": [
+  {
+   "t": 1797104609516,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Jhan Cotrina vs HAROLD OSPINO"
+  },
+  {
+   "t": 1797104609516,
+   "tipo": "cartelera",
+   "texto": "Sparring programado: Yair Carrera vs Riky Tirado"
+  },
   {
    "t": 1797100759838,
    "tipo": "cartelera",
@@ -1373,16 +1446,6 @@
    "t": 1795832570344,
    "tipo": "cartelera",
    "texto": "Sparring programado: Yefferson Yair Carrera Cerdán vs Cleyder Rodriguez"
-  },
-  {
-   "t": 1795728781157,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1795728781157,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Jhair Pérez vs Cleyder Rodriguez"
   }
  ]
 }
