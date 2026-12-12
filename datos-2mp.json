@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-12T20:40:39.800Z",
+ "generado": "2026-12-12T20:46:42.263Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -16,7 +16,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 92,
+   "puntosMerito": 93,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -44,7 +44,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 100,
+   "puntosMerito": 101,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -72,7 +72,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 90,
+   "puntosMerito": 91,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -100,7 +100,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 0,
+   "puntosMerito": 1,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -128,7 +128,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 5,
+   "puntosMerito": 6,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -156,7 +156,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 5,
+   "puntosMerito": 6,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -184,7 +184,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 275,
+   "puntosMerito": 276,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -212,7 +212,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 97,
+   "puntosMerito": 98,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -240,7 +240,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 5,
+   "puntosMerito": 6,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -268,7 +268,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 180,
+   "puntosMerito": 181,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -465,7 +465,7 @@
      "pid": "0zmyd6w1beq0p4",
      "nombre": "Max Castañeda",
      "rango": "RAW",
-     "valor": "275 PM",
+     "valor": "276 PM",
      "detalle": "★ 3 de 3"
     },
     {
@@ -473,7 +473,7 @@
      "pid": "0lb6itl0x2y6bt",
      "nombre": "Jhan Cotrina",
      "rango": "RAW",
-     "valor": "180 PM",
+     "valor": "181 PM",
      "detalle": "★ 2 de 3"
     },
     {
@@ -481,7 +481,7 @@
      "pid": "0qk4eb312bw1tb",
      "nombre": "Yair Carrera",
      "rango": "RAW",
-     "valor": "100 PM",
+     "valor": "101 PM",
      "detalle": "★ 1 de 3"
     },
     {
@@ -489,7 +489,7 @@
      "pid": "1rc6og7042u9zb",
      "nombre": "Julio Cholan",
      "rango": "RAW",
-     "valor": "97 PM",
+     "valor": "98 PM",
      "detalle": "★ 1 de 3"
     },
     {
@@ -497,7 +497,7 @@
      "pid": "1fjpb7z1rbgyq7",
      "nombre": "Riky Tirado",
      "rango": "RAW",
-     "valor": "92 PM",
+     "valor": "93 PM",
      "detalle": "★ 0 de 3"
     },
     {
@@ -505,7 +505,7 @@
      "pid": "1m8vshz1y0ng07",
      "nombre": "Keyler Carrera",
      "rango": "RAW",
-     "valor": "90 PM",
+     "valor": "91 PM",
      "detalle": "★ 0 de 3"
     },
     {
@@ -513,7 +513,7 @@
      "pid": "1gu4i811slw5q9",
      "nombre": "Jhon  Olano",
      "rango": "RAW",
-     "valor": "5 PM",
+     "valor": "6 PM",
      "detalle": "★ 0 de 3"
     },
     {
@@ -521,7 +521,7 @@
      "pid": "1ul2zbk07bqkuo",
      "nombre": "Nilson Sánchez",
      "rango": "RAW",
-     "valor": "5 PM",
+     "valor": "6 PM",
      "detalle": "★ 0 de 3"
     },
     {
@@ -529,8 +529,16 @@
      "pid": "1l391j81wv0p1g",
      "nombre": "Jhanpol Carrera",
      "rango": "RAW",
-     "valor": "5 PM",
+     "valor": "6 PM",
      "detalle": "★ 1 de 3"
+    },
+    {
+     "pos": 10,
+     "pid": "0d7zn7b0ozrapj",
+     "nombre": "Cleyder Rodriguez",
+     "rango": "RAW",
+     "valor": "1 PM",
+     "detalle": "★ 0 de 3"
     }
    ]
   },
@@ -540,95 +548,7 @@
    "lista": []
   }
  },
- "cartelera": [
-  {
-   "t": 1798585200000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "pid": "0qk4eb312bw1tb",
-    "nombre": "Yair Carrera",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "1fjpb7z1rbgyq7",
-    "nombre": "Riky Tirado",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  },
-  {
-   "t": 1798586400000,
-   "tipo": "sparring",
-   "puntua": false,
-   "rojo": {
-    "pid": "0qk4eb312bw1tb",
-    "nombre": "Yair Carrera",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "1fjpb7z1rbgyq7",
-    "nombre": "Riky Tirado",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  },
-  {
-   "t": 1798586400000,
-   "tipo": "combate",
-   "puntua": true,
-   "rojo": {
-    "pid": "0lb6itl0x2y6bt",
-    "nombre": "Jhan Cotrina",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "0tgzcah158qzsp",
-    "nombre": "HAROLD OSPINO",
-    "rango": "APEX",
-    "record": {
-     "v": 3,
-     "e": 0,
-     "d": 0,
-     "total": 3,
-     "pct": 100
-    }
-   }
-  }
- ],
+ "cartelera": [],
  "resultados": [
   {
    "t": 1796010534211,
@@ -1224,8 +1144,179 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1797108402263,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1797108402263,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1797108402263,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1797108396270,
+   "tipo": "merito",
+   "texto": "Riky +1",
+   "nombre": "Riky Tirado",
+   "pts": 1
+  },
+  {
+   "t": 1797108376592,
+   "tipo": "merito",
+   "texto": "Yair +1",
+   "nombre": "Yair Carrera",
+   "pts": 1
+  },
+  {
+   "t": 1797108361250,
+   "tipo": "merito",
+   "texto": "Keyler +1",
+   "nombre": "Keyler Carrera",
+   "pts": 1
+  },
+  {
+   "t": 1797108349004,
+   "tipo": "merito",
+   "texto": "Cleyder +1",
+   "nombre": "Cleyder Rodriguez",
+   "pts": 1
+  },
+  {
+   "t": 1797108325969,
+   "tipo": "merito",
+   "texto": "Jhon +1",
+   "nombre": "Jhon  Olano",
+   "pts": 1
+  },
+  {
+   "t": 1797108312916,
+   "tipo": "merito",
+   "texto": "Nilson +1",
+   "nombre": "Nilson Sánchez",
+   "pts": 1
+  },
+  {
+   "t": 1797108297830,
+   "tipo": "merito",
+   "texto": "Max +1",
+   "nombre": "Max Castañeda",
+   "pts": 1
+  },
+  {
+   "t": 1797108284832,
+   "tipo": "merito",
+   "texto": "Julio +1",
+   "nombre": "Julio Cholan",
+   "pts": 1
+  },
+  {
+   "t": 1797108262134,
+   "tipo": "merito",
+   "texto": "Jhanpol +1",
+   "nombre": "Jhanpol Carrera",
+   "pts": 1
+  },
+  {
+   "t": 1797108244563,
+   "tipo": "merito",
+   "texto": "Jhan +1",
+   "nombre": "Jhan Cotrina",
+   "pts": 1
+  }
+ ],
  "novedades": [
+  {
+   "t": 1797108244563,
+   "tipo": "merito",
+   "texto": "Jhan +1",
+   "nombre": "Jhan Cotrina",
+   "pts": 1
+  },
+  {
+   "t": 1797108262134,
+   "tipo": "merito",
+   "texto": "Jhanpol +1",
+   "nombre": "Jhanpol Carrera",
+   "pts": 1
+  },
+  {
+   "t": 1797108284832,
+   "tipo": "merito",
+   "texto": "Julio +1",
+   "nombre": "Julio Cholan",
+   "pts": 1
+  },
+  {
+   "t": 1797108297830,
+   "tipo": "merito",
+   "texto": "Max +1",
+   "nombre": "Max Castañeda",
+   "pts": 1
+  },
+  {
+   "t": 1797108312916,
+   "tipo": "merito",
+   "texto": "Nilson +1",
+   "nombre": "Nilson Sánchez",
+   "pts": 1
+  },
+  {
+   "t": 1797108325969,
+   "tipo": "merito",
+   "texto": "Jhon +1",
+   "nombre": "Jhon  Olano",
+   "pts": 1
+  },
+  {
+   "t": 1797108349004,
+   "tipo": "merito",
+   "texto": "Cleyder +1",
+   "nombre": "Cleyder Rodriguez",
+   "pts": 1
+  },
+  {
+   "t": 1797108361250,
+   "tipo": "merito",
+   "texto": "Keyler +1",
+   "nombre": "Keyler Carrera",
+   "pts": 1
+  },
+  {
+   "t": 1797108376592,
+   "tipo": "merito",
+   "texto": "Yair +1",
+   "nombre": "Yair Carrera",
+   "pts": 1
+  },
+  {
+   "t": 1797108396270,
+   "tipo": "merito",
+   "texto": "Riky +1",
+   "nombre": "Riky Tirado",
+   "pts": 1
+  },
+  {
+   "t": 1797108402263,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1797108402263,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1797108402263,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
   {
    "t": 1797104609516,
    "tipo": "cartelera",
@@ -1370,71 +1461,6 @@
    "t": 1796017502482,
    "tipo": "miembro",
    "texto": "Nuevo miembro: Yair Carrera"
-  },
-  {
-   "t": 1796017502482,
-   "tipo": "miembro",
-   "texto": "Nuevo miembro: Riky Tirado"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Ever Jhanpol Carrera Portal vs JULIO SMITH CHOLAN CARRERA · ganó JULIO SMITH CHOLAN CARRERA"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Riky Tirado vs Keyler Carrera · ganó Riky Tirado"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Jhair Pérez vs Santiago Castillo · ganó Santiago Castillo"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Jhan Carlos Cotrina Z vs MAX CASTAÑEDA · ganó MAX CASTAÑEDA"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Yefferson Yair Carrera Cerdán vs Cleyder Rodriguez · ganó Cleyder Rodriguez"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "resultado",
-   "texto": "Sparring: Jamer Nilson Sánchez vs Jhon  Olano · ganó Jhon  Olano"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "Jhan Carlos Cotrina Z: sparring V/E/D 0/0/0 → 0/0/1"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "Ever Jhanpol Carrera Portal: sparring V/E/D 0/0/0 → 0/0/1"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "JULIO SMITH CHOLAN CARRERA: sparring V/E/D 0/0/0 → 1/0/0"
-  },
-  {
-   "t": 1796015589393,
-   "tipo": "sparring",
-   "texto": "MAX CASTAÑEDA: sparring V/E/D 0/0/0 → 1/0/0"
-  },
-  {
-   "t": 1795832570344,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1795832570344,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Yefferson Yair Carrera Cerdán vs Cleyder Rodriguez"
   }
  ]
 }
