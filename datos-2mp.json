@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-12T03:26:59.023Z",
+ "generado": "2026-12-12T03:28:33.226Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -47,7 +47,7 @@
    "puntosMerito": 100,
    "ultimos": [],
    "predator": false,
-   "tier": "oro",
+   "tier": "bronce",
    "insignias": [],
    "sparring": {
     "v": 0,
@@ -1136,34 +1136,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797046019023,
-   "tipo": "estrellas",
-   "texto": "Yair Carrera: estrellas 0 → 1"
-  },
-  {
-   "t": 1797045952984,
-   "tipo": "merito",
-   "texto": "Riky +17",
-   "nombre": "Riky Tirado",
-   "pts": 17
-  },
-  {
-   "t": 1797046005543,
-   "tipo": "merito",
-   "texto": "Yair +20",
-   "nombre": "Yair Carrera",
-   "pts": 20
-  },
-  {
-   "t": 1797045973076,
-   "tipo": "merito",
-   "texto": "Julio +17",
-   "nombre": "Julio Cholan",
-   "pts": 17
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797045973076,
