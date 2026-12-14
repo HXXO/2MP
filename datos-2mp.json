@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-14T02:24:05.585Z",
+ "generado": "2026-12-14T02:34:24.882Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -560,6 +560,35 @@
    "azul": {
     "nombre": "Carlos Del Piero Cardenas",
     "tipo": "invitado"
+   }
+  },
+  {
+   "t": 1797981000000,
+   "tipo": "combate",
+   "puntua": true,
+   "rojo": {
+    "pid": "0zmyd6w1beq0p4",
+    "nombre": "Max Castañeda",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "0lb6itl0x2y6bt",
+    "nombre": "Jhan Cotrina",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
    }
   }
  ],
@@ -1137,12 +1166,17 @@
  ],
  "cambios": [
   {
-   "t": 1797215045585,
-   "tipo": "sparring",
-   "texto": "Jhon  Olano: sparring V/E/D 1/0/0 → 0/0/0"
+   "t": 1797215664882,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Max Castañeda vs Jhan Cotrina"
   }
  ],
  "novedades": [
+  {
+   "t": 1797215664882,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Max Castañeda vs Jhan Cotrina"
+  },
   {
    "t": 1797215045585,
    "tipo": "sparring",
@@ -1369,11 +1403,6 @@
    "t": 1796017502482,
    "tipo": "resultado",
    "texto": "Sparring: Jamer Nilson Sánchez vs Jhon  Olano · ganó Jhon  Olano"
-  },
-  {
-   "t": 1796017502482,
-   "tipo": "miembro",
-   "texto": "Nuevo miembro: Nilson Sánchez"
   }
  ]
 }
