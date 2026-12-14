@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-14T01:57:02.695Z",
+ "generado": "2026-12-14T01:57:09.798Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1144,20 +1144,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797213422695,
-   "tipo": "estrellas",
-   "texto": "Keyler Carrera: estrellas 0 → 1"
-  },
-  {
-   "t": 1797213412922,
-   "tipo": "merito",
-   "texto": "Keyler +20",
-   "nombre": "Keyler Carrera",
-   "pts": 20
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797213412922,
