@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-14T01:57:09.798Z",
+ "generado": "2026-12-14T01:58:52.468Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -75,7 +75,7 @@
    "puntosMerito": 111,
    "ultimos": [],
    "predator": false,
-   "tier": "oro",
+   "tier": "bronce",
    "insignias": [],
    "sparring": {
     "v": 0,
@@ -332,7 +332,7 @@
    "puntosMerito": 0,
    "ultimos": [],
    "predator": false,
-   "tier": "oro",
+   "tier": "morada",
    "insignias": [
     "agresivo",
     "contragolpe"
