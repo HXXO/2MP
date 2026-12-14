@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-14T02:39:34.711Z",
+ "generado": "2026-12-14T12:25:47.173Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -549,6 +549,35 @@
   }
  },
  "cartelera": [
+  {
+   "t": 1797939000000,
+   "tipo": "combate",
+   "puntua": true,
+   "rojo": {
+    "pid": "0qk4eb312bw1tb",
+    "nombre": "Yair Carrera",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "1fjpb7z1rbgyq7",
+    "nombre": "Riky Tirado",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   }
+  },
   {
    "t": 1797980400000,
    "tipo": "sparring",
@@ -1164,8 +1193,19 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1797251147173,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Yair Carrera vs Riky Tirado"
+  }
+ ],
  "novedades": [
+  {
+   "t": 1797251147173,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Yair Carrera vs Riky Tirado"
+  },
   {
    "t": 1797215664882,
    "tipo": "cartelera",
@@ -1392,11 +1432,6 @@
    "t": 1796017502482,
    "tipo": "resultado",
    "texto": "Sparring: Yair Carrera vs Cleyder Rodriguez · ganó Cleyder Rodriguez"
-  },
-  {
-   "t": 1796017502482,
-   "tipo": "resultado",
-   "texto": "Sparring: Jamer Nilson Sánchez vs Jhon  Olano · ganó Jhon  Olano"
   }
  ]
 }
