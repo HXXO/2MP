@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-14T02:34:24.882Z",
+ "generado": "2026-12-14T02:34:31.218Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1164,13 +1164,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797215664882,
-   "tipo": "cartelera",
-   "texto": "Combate programado: Max Castañeda vs Jhan Cotrina"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797215664882,
