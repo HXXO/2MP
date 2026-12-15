@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-15T03:10:07.932Z",
+ "generado": "2026-12-15T03:10:14.061Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1222,27 +1222,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797304207932,
-   "tipo": "estrellas",
-   "texto": "Riky Tirado: estrellas 0 → 1"
-  },
-  {
-   "t": 1797304184894,
-   "tipo": "merito",
-   "texto": "Riky +15",
-   "nombre": "Riky Tirado",
-   "pts": 15
-  },
-  {
-   "t": 1797304202452,
-   "tipo": "merito",
-   "texto": "Yair +15",
-   "nombre": "Yair Carrera",
-   "pts": 15
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797304202452,
