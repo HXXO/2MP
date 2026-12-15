@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-15T03:06:33.792Z",
+ "generado": "2026-12-15T03:06:37.628Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -1222,23 +1222,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797303993792,
-   "tipo": "cartelera",
-   "texto": "Combate programado: Yair Carrera vs Julio Cholan"
-  },
-  {
-   "t": 1797303993792,
-   "tipo": "cartelera",
-   "texto": "Combate programado: Riky Tirado vs Jhanpol Carrera"
-  },
-  {
-   "t": 1797303993792,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797303993792,
