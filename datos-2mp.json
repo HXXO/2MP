@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-15T03:11:56.554Z",
+ "generado": "2026-12-15T03:21:28.656Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -19,7 +19,7 @@
    "puntosMerito": 108,
    "ultimos": [],
    "predator": false,
-   "tier": "oro",
+   "tier": "bronce",
    "insignias": [],
    "sparring": {
     "v": 1,
@@ -1222,18 +1222,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1797304316554,
-   "tipo": "cartelera",
-   "texto": "Combate programado: Jhan Cotrina vs Max Castañeda"
-  },
-  {
-   "t": 1797304316554,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1797304316554,
