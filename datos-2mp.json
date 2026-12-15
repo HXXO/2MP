@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-15T03:10:14.061Z",
+ "generado": "2026-12-15T03:11:56.554Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
@@ -567,35 +567,6 @@
    "tipo": "combate",
    "puntua": true,
    "rojo": {
-    "pid": "0zmyd6w1beq0p4",
-    "nombre": "Max Castañeda",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "0lb6itl0x2y6bt",
-    "nombre": "Jhan Cotrina",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  },
-  {
-   "t": 1797981000000,
-   "tipo": "combate",
-   "puntua": true,
-   "rojo": {
     "pid": "0qk4eb312bw1tb",
     "nombre": "Yair Carrera",
     "rango": "RAW",
@@ -610,6 +581,35 @@
    "azul": {
     "pid": "1rc6og7042u9zb",
     "nombre": "Julio Cholan",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   }
+  },
+  {
+   "t": 1797981600000,
+   "tipo": "combate",
+   "puntua": true,
+   "rojo": {
+    "pid": "0lb6itl0x2y6bt",
+    "nombre": "Jhan Cotrina",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "0zmyd6w1beq0p4",
+    "nombre": "Max Castañeda",
     "rango": "RAW",
     "record": {
      "v": 0,
@@ -1222,8 +1222,29 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1797304316554,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Jhan Cotrina vs Max Castañeda"
+  },
+  {
+   "t": 1797304316554,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  }
+ ],
  "novedades": [
+  {
+   "t": 1797304316554,
+   "tipo": "cartelera",
+   "texto": "Combate o sparring cancelado o reemplazado"
+  },
+  {
+   "t": 1797304316554,
+   "tipo": "cartelera",
+   "texto": "Combate programado: Jhan Cotrina vs Max Castañeda"
+  },
   {
    "t": 1797304202452,
    "tipo": "merito",
@@ -1439,16 +1460,6 @@
    "t": 1796872643299,
    "tipo": "miembro",
    "texto": "Entrenador: Alexander Velazquez"
-  },
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
   },
   {
    "t": 1796162765921,
