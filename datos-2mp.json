@@ -1,12 +1,12 @@
 {
  "v": 1,
- "generado": "2026-12-15T03:06:37.628Z",
+ "generado": "2026-12-15T03:10:07.932Z",
  "miembros": [
   {
    "pid": "1fjpb7z1rbgyq7",
    "nombre": "Riky Tirado",
    "rango": "RAW",
-   "estrellas": 0,
+   "estrellas": 1,
    "record": {
     "v": 0,
     "e": 0,
@@ -16,7 +16,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 93,
+   "puntosMerito": 108,
    "ultimos": [],
    "predator": false,
    "tier": "oro",
@@ -44,7 +44,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 101,
+   "puntosMerito": 116,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -478,6 +478,14 @@
     },
     {
      "pos": 3,
+     "pid": "0qk4eb312bw1tb",
+     "nombre": "Yair Carrera",
+     "rango": "RAW",
+     "valor": "116 PM",
+     "detalle": "★ 1 de 3"
+    },
+    {
+     "pos": 4,
      "pid": "1m8vshz1y0ng07",
      "nombre": "Keyler Carrera",
      "rango": "RAW",
@@ -485,28 +493,20 @@
      "detalle": "★ 1 de 3"
     },
     {
-     "pos": 4,
-     "pid": "0qk4eb312bw1tb",
-     "nombre": "Yair Carrera",
+     "pos": 5,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
      "rango": "RAW",
-     "valor": "101 PM",
+     "valor": "108 PM",
      "detalle": "★ 1 de 3"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "pid": "1rc6og7042u9zb",
      "nombre": "Julio Cholan",
      "rango": "RAW",
      "valor": "98 PM",
      "detalle": "★ 1 de 3"
-    },
-    {
-     "pos": 6,
-     "pid": "1fjpb7z1rbgyq7",
-     "nombre": "Riky Tirado",
-     "rango": "RAW",
-     "valor": "93 PM",
-     "detalle": "★ 0 de 3"
     },
     {
      "pos": 7,
@@ -1222,8 +1222,47 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1797304207932,
+   "tipo": "estrellas",
+   "texto": "Riky Tirado: estrellas 0 → 1"
+  },
+  {
+   "t": 1797304184894,
+   "tipo": "merito",
+   "texto": "Riky +15",
+   "nombre": "Riky Tirado",
+   "pts": 15
+  },
+  {
+   "t": 1797304202452,
+   "tipo": "merito",
+   "texto": "Yair +15",
+   "nombre": "Yair Carrera",
+   "pts": 15
+  }
+ ],
  "novedades": [
+  {
+   "t": 1797304202452,
+   "tipo": "merito",
+   "texto": "Yair +15",
+   "nombre": "Yair Carrera",
+   "pts": 15
+  },
+  {
+   "t": 1797304184894,
+   "tipo": "merito",
+   "texto": "Riky +15",
+   "nombre": "Riky Tirado",
+   "pts": 15
+  },
+  {
+   "t": 1797304207932,
+   "tipo": "estrellas",
+   "texto": "Riky Tirado: estrellas 0 → 1"
+  },
   {
    "t": 1797303993792,
    "tipo": "cartelera",
@@ -1440,21 +1479,6 @@
    "t": 1796162765921,
    "tipo": "cartelera",
    "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1796162619853,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: HAROLD OSPINO vs Nilson Sánchez"
-  },
-  {
-   "t": 1796162619853,
-   "tipo": "cartelera",
-   "texto": "Combate programado: Jhon  Olano vs HAROLD OSPINO"
-  },
-  {
-   "t": 1796162619853,
-   "tipo": "cartelera",
-   "texto": "Sparring programado: Max Castañeda vs HAROLD OSPINO"
   }
  ]
 }
