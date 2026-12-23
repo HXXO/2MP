@@ -1,12 +1,12 @@
 {
  "v": 1,
- "generado": "2026-12-15T03:21:32.426Z",
+ "generado": "2026-12-23T00:56:16.994Z",
  "miembros": [
   {
-   "pid": "1fjpb7z1rbgyq7",
-   "nombre": "Riky Tirado",
+   "pid": "140e3z71fs5rhf",
+   "nombre": "Carlos Del Piero Cardenas",
    "rango": "RAW",
-   "estrellas": 1,
+   "estrellas": 0,
    "record": {
     "v": 0,
     "e": 0,
@@ -16,8 +16,41 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 108,
+   "puntosMerito": 0,
    "ultimos": [],
+   "predator": false,
+   "tier": "oro",
+   "insignias": [],
+   "sparring": {
+    "v": 1,
+    "e": 0,
+    "d": 0,
+    "total": 1,
+    "pct": 100,
+    "puntos": 3
+   }
+  },
+  {
+   "pid": "1fjpb7z1rbgyq7",
+   "nombre": "Riky Tirado",
+   "rango": "RAW",
+   "estrellas": 1,
+   "record": {
+    "v": 1,
+    "e": 0,
+    "d": 0,
+    "total": 1,
+    "pct": 100
+   },
+   "racha": 1,
+   "mejorRacha": 1,
+   "puntosMerito": 108,
+   "ultimos": [
+    {
+     "t": 1797987180954,
+     "r": "V"
+    }
+   ],
    "predator": false,
    "tier": "bronce",
    "insignias": [],
@@ -212,7 +245,7 @@
    },
    "racha": 0,
    "mejorRacha": 0,
-   "puntosMerito": 98,
+   "puntosMerito": 48,
    "ultimos": [],
    "predator": false,
    "tier": "bronce",
@@ -224,34 +257,6 @@
     "total": 1,
     "pct": 100,
     "puntos": 3
-   }
-  },
-  {
-   "pid": "1l391j81wv0p1g",
-   "nombre": "Jhanpol Carrera",
-   "rango": "RAW",
-   "estrellas": 1,
-   "record": {
-    "v": 0,
-    "e": 0,
-    "d": 0,
-    "total": 0,
-    "pct": 0
-   },
-   "racha": 0,
-   "mejorRacha": 0,
-   "puntosMerito": 6,
-   "ultimos": [],
-   "predator": false,
-   "tier": "bronce",
-   "insignias": [],
-   "sparring": {
-    "v": 0,
-    "e": 0,
-    "d": 1,
-    "total": 1,
-    "pct": 0,
-    "puntos": 0
    }
   },
   {
@@ -353,7 +358,16 @@
   "wins": {
    "titulo": "VICTORIAS",
    "regla": "Orden: victorias, luego % de victorias y menos derrotas.",
-   "lista": []
+   "lista": [
+    {
+     "pos": 1,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "1V",
+     "detalle": "100% · 1 peleas"
+    }
+   ]
   },
   "pct": {
    "titulo": "% VICTORIAS",
@@ -363,7 +377,16 @@
   "streak": {
    "titulo": "RACHA 🔥",
    "regla": "Victorias seguidas ahora mismo; un empate o derrota la corta.",
-   "lista": []
+   "lista": [
+    {
+     "pos": 1,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "1",
+     "detalle": "mejor racha 1"
+    }
+   ]
   },
   "att": {
    "titulo": "ASISTENCIA",
@@ -371,14 +394,6 @@
    "lista": [
     {
      "pos": 1,
-     "pid": "1rc6og7042u9zb",
-     "nombre": "Julio Cholan",
-     "rango": "RAW",
-     "valor": "5 asist.",
-     "detalle": "últimos 30 días"
-    },
-    {
-     "pos": 2,
      "pid": "0qk4eb312bw1tb",
      "nombre": "Yair Carrera",
      "rango": "RAW",
@@ -386,7 +401,7 @@
      "detalle": "últimos 30 días · mes sin faltas ✓"
     },
     {
-     "pos": 3,
+     "pos": 2,
      "pid": "1fjpb7z1rbgyq7",
      "nombre": "Riky Tirado",
      "rango": "RAW",
@@ -394,9 +409,17 @@
      "detalle": "últimos 30 días"
     },
     {
-     "pos": 4,
+     "pos": 3,
      "pid": "1m8vshz1y0ng07",
      "nombre": "Keyler Carrera",
+     "rango": "RAW",
+     "valor": "3 asist.",
+     "detalle": "últimos 30 días"
+    },
+    {
+     "pos": 4,
+     "pid": "1rc6og7042u9zb",
+     "nombre": "Julio Cholan",
      "rango": "RAW",
      "valor": "3 asist.",
      "detalle": "últimos 30 días"
@@ -406,7 +429,7 @@
      "pid": "0zmyd6w1beq0p4",
      "nombre": "Max Castañeda",
      "rango": "RAW",
-     "valor": "3 asist.",
+     "valor": "2 asist.",
      "detalle": "últimos 30 días"
     },
     {
@@ -414,7 +437,7 @@
      "pid": "0lb6itl0x2y6bt",
      "nombre": "Jhan Cotrina",
      "rango": "RAW",
-     "valor": "3 asist.",
+     "valor": "2 asist.",
      "detalle": "últimos 30 días"
     },
     {
@@ -440,21 +463,22 @@
      "rango": "RAW",
      "valor": "1 asist.",
      "detalle": "últimos 30 días"
-    },
-    {
-     "pos": 10,
-     "pid": "1l391j81wv0p1g",
-     "nombre": "Jhanpol Carrera",
-     "rango": "RAW",
-     "valor": "1 asist.",
-     "detalle": "últimos 30 días"
     }
    ]
   },
   "impr": {
    "titulo": "MAYOR MEJORA",
    "regla": "Victorias ganadas en los últimos 30 días; menos derrotas desempata.",
-   "lista": []
+   "lista": [
+    {
+     "pos": 1,
+     "pid": "1fjpb7z1rbgyq7",
+     "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "+1V",
+     "detalle": "sin derrotas en 30 d"
+    }
+   ]
   },
   "pm": {
    "titulo": "PUNTOS DE MÉRITO",
@@ -505,7 +529,7 @@
      "pid": "1rc6og7042u9zb",
      "nombre": "Julio Cholan",
      "rango": "RAW",
-     "valor": "98 PM",
+     "valor": "48 PM",
      "detalle": "★ 1 de 3"
     },
     {
@@ -526,14 +550,6 @@
     },
     {
      "pos": 9,
-     "pid": "1l391j81wv0p1g",
-     "nombre": "Jhanpol Carrera",
-     "rango": "RAW",
-     "valor": "6 PM",
-     "detalle": "★ 1 de 3"
-    },
-    {
-     "pos": 10,
      "pid": "0d7zn7b0ozrapj",
      "nombre": "Cleyder Rodriguez",
      "rango": "RAW",
@@ -548,109 +564,31 @@
    "lista": []
   }
  },
- "cartelera": [
+ "cartelera": [],
+ "resultados": [
   {
-   "t": 1797980400000,
+   "t": 1797987109177,
+   "fecha": "2026-12-22",
    "tipo": "sparring",
    "puntua": false,
    "rojo": {
+    "pid": "140e3z71fs5rhf",
+    "nombre": "Carlos Del Piero Cardenas",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 0,
+     "total": 0,
+     "pct": 0
+    }
+   },
+   "azul": {
     "nombre": "Jhon David Acosta Arroyo",
     "tipo": "invitado"
    },
-   "azul": {
-    "nombre": "Carlos Del Piero Cardenas",
-    "tipo": "invitado"
-   }
+   "resultado": "rojo"
   },
-  {
-   "t": 1797981000000,
-   "tipo": "combate",
-   "puntua": true,
-   "rojo": {
-    "pid": "0qk4eb312bw1tb",
-    "nombre": "Yair Carrera",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "1rc6og7042u9zb",
-    "nombre": "Julio Cholan",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  },
-  {
-   "t": 1797981600000,
-   "tipo": "combate",
-   "puntua": true,
-   "rojo": {
-    "pid": "0lb6itl0x2y6bt",
-    "nombre": "Jhan Cotrina",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "0zmyd6w1beq0p4",
-    "nombre": "Max Castañeda",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  },
-  {
-   "t": 1797982200000,
-   "tipo": "combate",
-   "puntua": true,
-   "rojo": {
-    "pid": "1fjpb7z1rbgyq7",
-    "nombre": "Riky Tirado",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   },
-   "azul": {
-    "pid": "1l391j81wv0p1g",
-    "nombre": "Jhanpol Carrera",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
-   }
-  }
- ],
- "resultados": [
   {
    "t": 1796010483091,
    "fecha": "2026-11-29",
@@ -738,11 +676,11 @@
     "nombre": "Riky Tirado",
     "rango": "RAW",
     "record": {
-     "v": 0,
+     "v": 1,
      "e": 0,
      "d": 0,
-     "total": 0,
-     "pct": 0
+     "total": 1,
+     "pct": 100
     }
    },
    "azul": {
@@ -765,16 +703,8 @@
    "tipo": "sparring",
    "puntua": false,
    "rojo": {
-    "pid": "1l391j81wv0p1g",
-    "nombre": "Jhanpol Carrera",
-    "rango": "RAW",
-    "record": {
-     "v": 0,
-     "e": 0,
-     "d": 0,
-     "total": 0,
-     "pct": 0
-    }
+    "nombre": "Ever Jhanpol Carrera Portal",
+    "tipo": "invitado"
    },
    "azul": {
     "pid": "1rc6og7042u9zb",
@@ -793,16 +723,16 @@
  ],
  "pases": [
   {
+   "desde": 1797980825875,
+   "hasta": 1798585625875
+  },
+  {
    "desde": 1797214899054,
    "hasta": 1797819699054
   },
   {
    "desde": 1797214868671,
    "hasta": 1797819668671
-  },
-  {
-   "desde": 1796010012261,
-   "hasta": 1796614812261
   }
  ],
  "cupoPases": 10,
@@ -1222,8 +1152,73 @@
    "fijada": false
   }
  ],
- "cambios": [],
+ "cambios": [
+  {
+   "t": 1797987376994,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Carlos Del Piero Cardenas"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "record",
+   "texto": "Riky Tirado: récord V/E/D 0/0/0 → 1/0/0"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "retiro",
+   "texto": "Ya no figura: Jhanpol Carrera"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "resultado",
+   "texto": "Sparring: Carlos Del Piero Cardenas vs Jhon David Acosta Arroyo · ganó Carlos Del Piero Cardenas"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "resultado",
+   "texto": "Sparring: Ever Jhanpol Carrera Portal vs Julio Cholan · ganó Julio Cholan"
+  },
+  {
+   "t": 1797987360607,
+   "tipo": "merito",
+   "texto": "Julio −50",
+   "nombre": "Julio Cholan",
+   "pts": -50
+  }
+ ],
  "novedades": [
+  {
+   "t": 1797987360607,
+   "tipo": "merito",
+   "texto": "Julio −50",
+   "nombre": "Julio Cholan",
+   "pts": -50
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "resultado",
+   "texto": "Sparring: Ever Jhanpol Carrera Portal vs Julio Cholan · ganó Julio Cholan"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "resultado",
+   "texto": "Sparring: Carlos Del Piero Cardenas vs Jhon David Acosta Arroyo · ganó Carlos Del Piero Cardenas"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "retiro",
+   "texto": "Ya no figura: Jhanpol Carrera"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "record",
+   "texto": "Riky Tirado: récord V/E/D 0/0/0 → 1/0/0"
+  },
+  {
+   "t": 1797987376994,
+   "tipo": "miembro",
+   "texto": "Nuevo miembro: Carlos Del Piero Cardenas"
+  },
   {
    "t": 1797304316554,
    "tipo": "cartelera",
@@ -1425,40 +1420,6 @@
    "t": 1797046019023,
    "tipo": "estrellas",
    "texto": "Yair Carrera: estrellas 0 → 1"
-  },
-  {
-   "t": 1796946290128,
-   "tipo": "merito",
-   "texto": "Yair −1",
-   "nombre": "Yair Carrera",
-   "pts": -1
-  },
-  {
-   "t": 1796946278866,
-   "tipo": "merito",
-   "texto": "Yair +1",
-   "nombre": "Yair Carrera",
-   "pts": 1
-  },
-  {
-   "t": 1796872643299,
-   "tipo": "miembro",
-   "texto": "Entrenador: HAROLD OSPINO"
-  },
-  {
-   "t": 1796872643299,
-   "tipo": "miembro",
-   "texto": "Entrenador: Alexander Velazquez"
-  },
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1796162765921,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
   }
  ]
 }
