@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-23T20:22:50.699Z",
+ "generado": "2026-12-23T20:22:54.008Z",
  "miembros": [
   {
    "pid": "140e3z71fs5rhf",
@@ -1055,23 +1055,7 @@
    "fijada": false
   }
  ],
- "cambios": [
-  {
-   "t": 1798057370699,
-   "tipo": "record",
-   "texto": "Max Castañeda: récord V/E/D 0/0/0 → 1/0/0"
-  },
-  {
-   "t": 1798057370699,
-   "tipo": "record",
-   "texto": "Jhan Cotrina: récord V/E/D 0/0/0 → 0/0/1"
-  },
-  {
-   "t": 1798057370699,
-   "tipo": "resultado",
-   "texto": "Jhan Cotrina vs Max Castañeda · ganó Max Castañeda"
-  }
- ],
+ "cambios": [],
  "novedades": [
   {
    "t": 1798057370699,
