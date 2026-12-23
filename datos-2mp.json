@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generado": "2026-12-23T00:58:19.930Z",
+ "generado": "2026-12-23T20:22:50.699Z",
  "miembros": [
   {
    "pid": "140e3z71fs5rhf",
@@ -209,16 +209,21 @@
    "rango": "RAW",
    "estrellas": 3,
    "record": {
-    "v": 0,
+    "v": 1,
     "e": 0,
     "d": 0,
-    "total": 0,
-    "pct": 0
+    "total": 1,
+    "pct": 100
    },
-   "racha": 0,
-   "mejorRacha": 0,
+   "racha": 1,
+   "mejorRacha": 1,
    "puntosMerito": 276,
-   "ultimos": [],
+   "ultimos": [
+    {
+     "t": 1797958800000,
+     "r": "V"
+    }
+   ],
    "predator": false,
    "tier": "bronce",
    "insignias": [],
@@ -267,14 +272,19 @@
    "record": {
     "v": 0,
     "e": 0,
-    "d": 0,
-    "total": 0,
+    "d": 1,
+    "total": 1,
     "pct": 0
    },
    "racha": 0,
    "mejorRacha": 0,
    "puntosMerito": 181,
-   "ultimos": [],
+   "ultimos": [
+    {
+     "t": 1797958800000,
+     "r": "D"
+    }
+   ],
    "predator": false,
    "tier": "bronce",
    "insignias": [],
@@ -366,6 +376,14 @@
      "rango": "RAW",
      "valor": "1V",
      "detalle": "100% · 1 peleas"
+    },
+    {
+     "pos": 2,
+     "pid": "0zmyd6w1beq0p4",
+     "nombre": "Max Castañeda",
+     "rango": "RAW",
+     "valor": "1V",
+     "detalle": "100% · 1 peleas"
     }
    ]
   },
@@ -382,6 +400,14 @@
      "pos": 1,
      "pid": "1fjpb7z1rbgyq7",
      "nombre": "Riky Tirado",
+     "rango": "RAW",
+     "valor": "1",
+     "detalle": "mejor racha 1"
+    },
+    {
+     "pos": 2,
+     "pid": "0zmyd6w1beq0p4",
+     "nombre": "Max Castañeda",
      "rango": "RAW",
      "valor": "1",
      "detalle": "mejor racha 1"
@@ -477,6 +503,14 @@
      "rango": "RAW",
      "valor": "+1V",
      "detalle": "sin derrotas en 30 d"
+    },
+    {
+     "pos": 2,
+     "pid": "0zmyd6w1beq0p4",
+     "nombre": "Max Castañeda",
+     "rango": "RAW",
+     "valor": "+1V",
+     "detalle": "sin derrotas en 30 d"
     }
    ]
   },
@@ -565,19 +599,43 @@
   }
  },
  "cartelera": [],
- "resultados": [],
+ "resultados": [
+  {
+   "t": 1797958800000,
+   "fecha": "2026-12-22",
+   "tipo": "combate",
+   "puntua": true,
+   "rojo": {
+    "pid": "0lb6itl0x2y6bt",
+    "nombre": "Jhan Cotrina",
+    "rango": "RAW",
+    "record": {
+     "v": 0,
+     "e": 0,
+     "d": 1,
+     "total": 1,
+     "pct": 0
+    }
+   },
+   "azul": {
+    "pid": "0zmyd6w1beq0p4",
+    "nombre": "Max Castañeda",
+    "rango": "RAW",
+    "record": {
+     "v": 1,
+     "e": 0,
+     "d": 0,
+     "total": 1,
+     "pct": 100
+    }
+   },
+   "resultado": "azul"
+  }
+ ],
  "pases": [
   {
    "desde": 1797980825875,
    "hasta": 1798585625875
-  },
-  {
-   "desde": 1797214899054,
-   "hasta": 1797819699054
-  },
-  {
-   "desde": 1797214868671,
-   "hasta": 1797819668671
   }
  ],
  "cupoPases": 10,
@@ -999,47 +1057,37 @@
  ],
  "cambios": [
   {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Carlos Del Piero Cardenas: sparring V/E/D 1/0/0 → 0/0/0"
+   "t": 1798057370699,
+   "tipo": "record",
+   "texto": "Max Castañeda: récord V/E/D 0/0/0 → 1/0/0"
   },
   {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Riky Tirado: sparring V/E/D 1/0/0 → 0/0/0"
+   "t": 1798057370699,
+   "tipo": "record",
+   "texto": "Jhan Cotrina: récord V/E/D 0/0/0 → 0/0/1"
   },
   {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Yair Carrera: sparring V/E/D 0/0/1 → 0/0/0"
-  },
-  {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Keyler Carrera: sparring V/E/D 0/0/1 → 0/0/0"
-  },
-  {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Cleyder Rodriguez: sparring V/E/D 1/0/0 → 0/0/0"
-  },
-  {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Max Castañeda: sparring V/E/D 1/0/0 → 0/0/0"
-  },
-  {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Julio Cholan: sparring V/E/D 1/0/0 → 0/0/0"
-  },
-  {
-   "t": 1797987499930,
-   "tipo": "sparring",
-   "texto": "Jhan Cotrina: sparring V/E/D 0/0/1 → 0/0/0"
+   "t": 1798057370699,
+   "tipo": "resultado",
+   "texto": "Jhan Cotrina vs Max Castañeda · ganó Max Castañeda"
   }
  ],
  "novedades": [
+  {
+   "t": 1798057370699,
+   "tipo": "resultado",
+   "texto": "Jhan Cotrina vs Max Castañeda · ganó Max Castañeda"
+  },
+  {
+   "t": 1798057370699,
+   "tipo": "record",
+   "texto": "Jhan Cotrina: récord V/E/D 0/0/0 → 0/0/1"
+  },
+  {
+   "t": 1798057370699,
+   "tipo": "record",
+   "texto": "Max Castañeda: récord V/E/D 0/0/0 → 1/0/0"
+  },
   {
    "t": 1797987499930,
    "tipo": "sparring",
@@ -1250,23 +1298,6 @@
    "texto": "Yair +1",
    "nombre": "Yair Carrera",
    "pts": 1
-  },
-  {
-   "t": 1797108396270,
-   "tipo": "merito",
-   "texto": "Riky +1",
-   "nombre": "Riky Tirado",
-   "pts": 1
-  },
-  {
-   "t": 1797108402263,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
-  },
-  {
-   "t": 1797108402263,
-   "tipo": "cartelera",
-   "texto": "Combate o sparring cancelado o reemplazado"
   }
  ]
 }
